@@ -1171,9 +1171,178 @@
 "8aec5a67-c597-4543-a6b3-5f15624f4935",
 "c53520ae-c7bd-4eba-aa67-c25c99868ea1",
 "522eefbf-6878-4fcc-88ad-e0d1bd4301ad"
+],
+"2026-11-29": [
+"f08ac417-29a7-461c-a055-798ff37dd7a6",
+"6740b114-63cb-46d4-b451-c989d7a1cc55",
+"355e6390-80a1-4119-aa09-45995eb25718",
+"ebbaac45-0517-4248-ae70-08ff8d76c49b",
+"09ad6ad0-1a71-4df3-b730-ab9cc9e6109d",
+"d6b9d731-cca5-450d-9c86-a9ce35da6d91",
+"06668cee-7e92-4e91-969a-1205fedb6cff"
 ]
 },
 "facts": [
+{
+"id": "f08ac417-29a7-461c-a055-798ff37dd7a6",
+"slug": "a-schoolboys-5-doodle-became-mr-peanut-f08ac417",
+"date": "2026-11-29",
+"category": "business",
+"label": "Business & Brands",
+"headline": "A Schoolboy's $5 Doodle Became Mr. Peanut",
+"hook": "One of the most recognizable mascots in American advertising started as a schoolboy's sketch, and Planters paid him five dollars for it.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Downtown_Wilkes_Barre_along_the_Susquehanna_River.jpg/960px-Downtown_Wilkes_Barre_along_the_Susquehanna_River.jpg",
+"caption": null,
+"credit": "Umrok, CC BY-SA 4.0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Downtown_Wilkes_Barre_along_the_Susquehanna_River.jpg",
+"opening": [
+"In 1916, a peanut company in Suffolk, Virginia, asked local schoolchildren to draw a mascot. The winner was a boy named Antonio Gentile, usually described as 12 or 13 years old. He drew a peanut with arms, legs, and a cheerful face, and the company paid him $5. More than a century later, that peanut still wears a top hat and monocle on jars sold across the country. He has driven his own car, been voiced by movie stars, and been killed off and brought back to life in a Super Bowl ad."
+],
+"rest": [
+"Two Immigrants and a Peanut Stand",
+"The Contest",
+"Why a Mascot Mattered",
+"A Peanut on Parade",
+"Death and Rebirth",
+"The Boy Behind the Peanut"
+]
+},
+{
+"id": "6740b114-63cb-46d4-b451-c989d7a1cc55",
+"slug": "snow-white-nearly-sank-disney-before-anyone-saw-it-6740b114",
+"date": "2026-11-29",
+"category": "film",
+"label": "Film & TV",
+"headline": "Snow White Nearly Sank Disney Before Anyone Saw It",
+"hook": "Walt Disney's first feature cost six times its budget, and to finish it he had to screen an incomplete cut to a banker just to keep the lights on.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Walt_Disney_1946_%28cropped2%29.JPG/960px-Walt_Disney_1946_%28cropped2%29.JPG",
+"caption": null,
+"credit": "Boy Scouts of America, Public domain",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Walt_Disney_1946_%28cropped2%29.JPG",
+"opening": [
+"In 1934, Walt Disney estimated his first feature-length cartoon would cost about $250,000. By its premiere in December 1937, Snow White and the Seven Dwarfs had cost nearly $1.5 million. Hollywood insiders called it \"Disney's Folly,\" convinced no audience would sit through 83 minutes of animation."
+],
+"rest": [
+"Two Million Drawings",
+"Pitching an Unfinished Film"
+]
+},
+{
+"id": "355e6390-80a1-4119-aa09-45995eb25718",
+"slug": "the-game-show-puzzle-that-made-mathematicians-look-foolish-355e6390",
+"date": "2026-11-29",
+"category": "mathematics",
+"label": "Mathematics",
+"headline": "The Game Show Puzzle That Made Mathematicians Look Foolish",
+"hook": "When a magazine columnist said you should always switch doors, nearly 10,000 readers wrote in to call her wrong, about 1,000 of them holding PhDs, and they were the ones who had it backwards.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Monty_hall_abc_tv.JPG/960px-Monty_hall_abc_tv.JPG",
+"caption": null,
+"credit": "ABC Television Uploaded by We hope at en.wikipedia, Public domain",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Monty_hall_abc_tv.JPG",
+"opening": [
+"You're on a game show facing three closed doors. Behind one is a car; behind the other two, goats. You pick Door 1. The host, who knows where the car is, opens Door 3 to reveal a goat, then asks: do you want to switch to Door 2? Almost everyone's gut says it doesn't matter. Two doors left, so it's 50-50. The gut is wrong. Switching wins the car two times out of three.",
+"The puzzle takes its name from Monty Hall, the Canadian-born host of Let's Make a Deal, which debuted on NBC in 1963. The show never ran this exact game, but it trafficked in exactly this kind of agonizing choice between a sure thing and whatever was behind the curtain."
+],
+"rest": [
+"The Column That Started a War",
+"Why Switching Wins",
+"Even Erdős Doubted",
+"The Reverend's Rule"
+]
+},
+{
+"id": "ebbaac45-0517-4248-ae70-08ff8d76c49b",
+"slug": "the-ribbon-that-held-a-monster-wolf-was-made-of-nothing-ebbaac45",
+"date": "2026-11-29",
+"category": "mythology",
+"label": "Mythology & Folklore",
+"headline": "The Ribbon That Held a Monster Wolf Was Made of Nothing",
+"hook": "The chain that finally held the most dangerous wolf in Norse myth was made from six things that do not exist, which, the story slyly explains, is why you have never seen them.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Snorre_Sturluson-Christian_Krohg.jpg/960px-Snorre_Sturluson-Christian_Krohg.jpg",
+"caption": null,
+"credit": "Christian Krohg, Public domain",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Snorre_Sturluson-Christian_Krohg.jpg",
+"opening": [
+"The Norse gods knew trouble when they saw it. Fenrir, a wolf pup fathered by the trickster Loki on the giantess Angrboda, grew so fast and so fiercely that only the god Týr dared to feed him. Prophecies warned that the wolf would one day kill Odin, chief of the gods. Killing Fenrir outright would have defiled the gods' sanctuary, so they decided to tie him up instead. That turned out to be harder than it sounded."
+],
+"rest": [
+"Two chains, two failures",
+"A recipe of impossibilities",
+"The price of a hand",
+"Why the trick works"
+]
+},
+{
+"id": "09ad6ad0-1a71-4df3-b730-ab9cc9e6109d",
+"slug": "the-missing-thank-you-matters-even-if-the-bridgewater-09ad6ad0",
+"date": "2026-11-29",
+"category": "sociology",
+"label": "Sociology",
+"headline": "The Missing Thank-You Matters, Even If the Bridgewater Effect Isn't Real",
+"hook": "There is no scientific record of a 'Bridgewater Effect,' but a century of research shows that an unthanked gift really does leave a debt hanging in the air.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Traditional_Japanese_wrapping_cloth%2Churoshiki%2Ckatori-city%2Cjapan.JPG/960px-Traditional_Japanese_wrapping_cloth%2Churoshiki%2Ckatori-city%2Cjapan.JPG",
+"caption": null,
+"credit": "katorisi, CC BY 3.0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Traditional_Japanese_wrapping_cloth%2Churoshiki%2Ckatori-city%2Cjapan.JPG",
+"opening": [
+"The claim sounds tidy. Skip the thank-you message after a gift exchange, and you will feel measurable social strain for weeks. It even has a name, the \"Bridgewater Effect.\" But no study, researcher, or journal article seems to use that term, and no published experiment has tracked weeks of strain from one missing note. The name appears to be invented.",
+"What isn't invented is the instinct behind it. Social scientists have spent about a hundred years documenting how gifts create obligations. They have also shown that gratitude, or its absence, changes how people treat each other. The real findings are stranger and more useful than the myth."
+],
+"rest": [
+"Gifts were never free",
+"The norm that holds societies together",
+"What thanks actually does",
+"Why we skip it anyway"
+]
+},
+{
+"id": "d6b9d731-cca5-450d-9c86-a9ce35da6d91",
+"slug": "the-teenager-who-jumped-backward-and-changed-the-high-jump-d6b9d731",
+"date": "2026-11-29",
+"category": "sports",
+"label": "Sports & Athletics",
+"headline": "The Teenager Who Jumped Backward and Changed the High Jump Forever",
+"hook": "In 1968, a 21-year-old engineering student won Olympic gold by flinging himself over the bar backward, a move his coaches had spent years trying to talk him out of.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Dick_Fosbury_1968.jpg/960px-Dick_Fosbury_1968.jpg",
+"caption": null,
+"credit": "Unknown authorUnknown author, Public domain",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Dick_Fosbury_1968.jpg",
+"opening": [
+"In 1963, Dick Fosbury was a 16-year-old at Medford High School in Oregon who couldn't clear 5 feet 4 inches (1.63 m) using the standard straddle technique, which meant rolling over the bar face-down. Frustrated, he went back to the old-fashioned scissors kick and began leaning his shoulders farther back with each attempt. Within a single meet his body had rotated almost flat, back to the bar, and his personal best jumped by six inches (15 cm)."
+],
+"rest": [
+"Laughed At, Then Copied",
+"The Physics Trick"
+]
+},
+{
+"id": "06668cee-7e92-4e91-969a-1205fedb6cff",
+"slug": "the-hearing-aid-and-the-telephone-grew-up-together-06668cee",
+"date": "2026-11-29",
+"category": "technology",
+"label": "Technology",
+"headline": "The Hearing Aid and the Telephone Grew Up Together",
+"hook": "The first electric hearing aids were built from telephone microphones, but the telephone itself began as a project to help deaf people.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Alexander_Graham_Bell_1895_NPG_77_363.jpg/960px-Alexander_Graham_Bell_1895_NPG_77_363.jpg",
+"caption": null,
+"credit": "Unknown authorUnknown author, CC0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Alexander_Graham_Bell_1895_NPG_77_363.jpg",
+"opening": [
+"A popular version of this story says early carbon hearing aids inspired the first telephone microphones. The real history runs the other way, and it is more interesting. The carbon microphone was invented for the telephone in the late 1870s. About 20 years later, inventors shrank it, strapped on a battery, and created the first electric hearing aid. Deafness still sits at the root of the story, though. The telephone itself grew out of work with deaf people."
+],
+"rest": [
+"A Teacher of the Deaf",
+"Enter the Carbon Button",
+"From Telephone to Ear"
+]
+},
 {
 "id": "dc9836d8-5686-44aa-9761-9cdae497f735",
 "slug": "kumiko-turns-thin-strips-of-wood-into-light-without-a-dc9836d8",
