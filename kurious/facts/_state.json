@@ -1180,9 +1180,177 @@
 "09ad6ad0-1a71-4df3-b730-ab9cc9e6109d",
 "d6b9d731-cca5-450d-9c86-a9ce35da6d91",
 "06668cee-7e92-4e91-969a-1205fedb6cff"
+],
+"2026-11-30": [
+"13b91d4b-9c2c-401a-8413-e3bd9db175c4",
+"1b4123cd-dbb5-49af-92d6-2ca14ff5170a",
+"708f82ee-b285-4262-b8fc-05f4141292f8",
+"a27211fb-c362-4042-9635-6ef39bb63e5b",
+"9ec45cab-c5e4-4026-9fe7-26e9eb573a12",
+"8470302c-f559-45ce-8245-1eadf4dcb19d",
+"2e389fa4-0a78-4df9-9648-dcaf063ad2ca"
 ]
 },
 "facts": [
+{
+"id": "13b91d4b-9c2c-401a-8413-e3bd9db175c4",
+"slug": "the-dogon-sirius-mystery-has-a-more-human-answer-13b91d4b",
+"date": "2026-11-30",
+"category": "anthropology",
+"label": "Anthropology",
+"headline": "The Dogon Sirius Mystery Has a More Human Answer",
+"hook": "For decades, a West African people were said to know about a star no human eye can see, and the true story of how that claim arose is stranger and more revealing than the myth.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Alvan_Graham_Clark.jpg/960px-Alvan_Graham_Clark.jpg",
+"caption": null,
+"credit": "Thomas Rice Burnham (1834-1893), Boston, Public domain",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Alvan_Graham_Clark.jpg",
+"opening": [
+"Along the Bandiagara Escarpment in central Mali, a sandstone cliff running about 90 miles (150 km), the Dogon people have built villages into the rock for centuries. In the mid-20th century they became famous far beyond Mali for a remarkable claim. Supposedly, their oral traditions described Sirius B, a tiny white dwarf star that circles Sirius, the brightest star in the night sky. Sirius B cannot be seen without a telescope.",
+"The story has fueled books, documentaries and ancient-astronaut theories. It also deserves a hard look, because the best evidence suggests the Dogon never held this knowledge at all. The real story concerns how anthropology works, and how it can go wrong."
+],
+"rest": [
+"A star nobody can see",
+"What the anthropologists reported",
+"Going back to check",
+"Where the idea likely came from",
+"What the Dogon actually offer"
+]
+},
+{
+"id": "1b4123cd-dbb5-49af-92d6-2ca14ff5170a",
+"slug": "before-mario-nintendo-made-flower-cards-for-gamblers-1b4123cd",
+"date": "2026-11-30",
+"category": "business",
+"label": "Business & Brands",
+"headline": "Before Mario, Nintendo Made Flower Cards for Gamblers",
+"hook": "The company behind Super Mario spent most of its first century selling hand-painted paper cards that the yakuza used for gambling.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Hanafuda_Koi-Koi_Setup_1.jpg/960px-Hanafuda_Koi-Koi_Setup_1.jpg",
+"caption": null,
+"credit": "Marcus Richert, CC BY 2.0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Hanafuda_Koi-Koi_Setup_1.jpg",
+"opening": [
+"On September 23, 1889, a craftsman named Fusajiro Yamauchi opened a small shop in Kyoto to make hanafuda, or \"flower cards.\" He called it Nintendo Koppai. More than 80 years would pass before the company sold anything that plugged into a television."
+],
+"rest": [
+"Cards Born From a Ban",
+"Gamblers Were the Best Customers",
+"A Long Road to Electronics"
+]
+},
+{
+"id": "708f82ee-b285-4262-b8fc-05f4141292f8",
+"slug": "the-rare-russian-metal-hiding-inside-your-switches-708f82ee",
+"date": "2026-11-30",
+"category": "chemistry",
+"label": "Chemistry",
+"headline": "The Rare Russian Metal Hiding Inside Your Switches",
+"hook": "One of the rarest metals in Earth's crust carries the Latin name for Russia, and it may be keeping the electrical contacts around you clicking reliably.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Ruthenium_a_half_bar.jpg/960px-Ruthenium_a_half_bar.jpg",
+"caption": null,
+"credit": "Alchemist-hp (talk) (www.pse-mendelejew.de), FAL",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Ruthenium_a_half_bar.jpg",
+"opening": [
+"In 1844, a chemist named Karl Ernst Claus was picking through what most people considered waste: the residue left after platinum had been extracted from ore mined in Russia's Ural Mountains. Working at Kazan University, he isolated a new, hard, silvery metal. He named it ruthenium, after Ruthenia, the medieval Latin name for the lands of the Rus', in honor of his adopted homeland."
+],
+"rest": [
+"Scarcer than gold",
+"Built not to wear out"
+]
+},
+{
+"id": "8470302c-f559-45ce-8245-1eadf4dcb19d",
+"slug": "fossil-feathers-still-hold-the-colors-of-dinosaurs-8470302c",
+"date": "2026-11-30",
+"category": "paleontology",
+"label": "Dinosaurs & Fossils",
+"headline": "Fossil Feathers Still Hold the Colors of Dinosaurs",
+"hook": "Some dinosaurs died more than 100 million years ago, yet scientists can now say with some confidence that one had a rusty-orange striped tail and another wore iridescent black like a crow.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Microraptor_gui_holotype.png/960px-Microraptor_gui_holotype.png",
+"caption": null,
+"credit": "David W. E. Hone, Helmut Tischlinger, Xing Xu, Fucheng Zhang, CC BY 2.5",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Microraptor_gui_holotype.png",
+"opening": [
+"For most of paleontology's history, dinosaur color was pure guesswork. Skin and feathers rarely fossilize, and pigments were assumed to vanish long before rock formed around a carcass. Museum artists picked greens and browns because lizards looked that way. Then, starting in 2008, researchers peering at fossil feathers through electron microscopes found something that let them check the guesses."
+],
+"rest": [
+"Tiny packets of pigment",
+"The first colored dinosaurs",
+"What color tells us"
+]
+},
+{
+"id": "a27211fb-c362-4042-9635-6ef39bb63e5b",
+"slug": "most-cinnamon-in-america-isnt-really-cinnamon-a27211fb",
+"date": "2026-11-30",
+"category": "food",
+"label": "Food & Cuisine",
+"headline": "Most Cinnamon in America Isn't Really Cinnamon",
+"hook": "The spice in most US kitchens comes from a different tree than \"true\" cinnamon, and it carries up to hundreds of times more of a compound that can strain the liver.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Cinnamomum_verum_spices.jpg/960px-Cinnamomum_verum_spices.jpg",
+"caption": null,
+"credit": "Simon A. Eugster, CC BY-SA 3.0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Cinnamomum_verum_spices.jpg",
+"opening": [
+"Cinnamon is tree bark, but not the rough outer layer. In Sri Lanka, home of true cinnamon (Cinnamomum verum), harvesters cut young shoots during the rainy season, when the bark loosens. They scrape away the outer bark, then peel the thin inner layer in sheets. As it dries, it curls into quills. Skilled peelers nest dozens of paper-thin layers into a single quill up to about 3.5 feet (1 m) long, then cut it into the familiar sticks."
+],
+"rest": [
+"A spice worth fighting over",
+"The cheaper cousin"
+]
+},
+{
+"id": "9ec45cab-c5e4-4026-9fe7-26e9eb573a12",
+"slug": "nine-miles-of-water-divide-two-continents-and-endless-9ec45cab",
+"date": "2026-11-30",
+"category": "geography",
+"label": "Geography",
+"headline": "Nine Miles of Water Divide Two Continents and Endless Arguments",
+"hook": "At its narrowest, the gap between Europe and Africa is shorter than a half marathon, and for 1,300 years nearly every power that crossed it has fought to keep it.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/STS059-238-074_Strait_of_Gibraltar.jpg/960px-STS059-238-074_Strait_of_Gibraltar.jpg",
+"caption": null,
+"credit": "NASA, Public domain",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:STS059-238-074_Strait_of_Gibraltar.jpg",
+"opening": [
+"Stand on the beach at Tarifa, Spain's southernmost town, on a clear morning, and the mountains of Morocco rise across the water close enough to pick out villages on their slopes. The Strait of Gibraltar is only about 8.9 miles (14.3 km) wide at its narrowest point, between Punta de Tarifa and Point Cires. That is the whole distance between Europe and Africa at that spot. It is the only natural link between the Atlantic Ocean and the Mediterranean Sea, and that geography has made it one of the most fought-over stretches of water on Earth."
+],
+"rest": [
+"A Sea That Was Once Dry",
+"The Pillars and the Mountain of Tariq",
+"A Rock Changing Hands",
+"Borders on Both Shores"
+]
+},
+{
+"id": "2e389fa4-0a78-4df9-9648-dcaf063ad2ca",
+"slug": "the-typewriter-that-had-to-slow-down-before-it-could-speed-2e389fa4",
+"date": "2026-11-30",
+"category": "technology",
+"label": "Technology",
+"headline": "The Typewriter That Had to Slow Down Before It Could Speed Up",
+"hook": "The machine built to let people write faster than a pen kept jamming whenever they actually did, and it took nearly a century of engineering to fix it for good.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/MEK_II-371.jpg/960px-MEK_II-371.jpg",
+"caption": null,
+"credit": "GodeNehler, CC BY-SA 4.0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:MEK_II-371.jpg",
+"opening": [
+"A practiced hand with a steel pen manages about 30 words a minute. In the 1860s, that ceiling limited every clerk, lawyer, and reporter in the Western world. The writing machine promised to break it. But the first machines that worked well enough to sell hit a strange new limit. Their keys could move faster than their own mechanism could keep up.",
+"The story is often told as one invention. It is really two. First came a mechanical machine that had to be protected from its own speed. Decades later came the electric typewriter, which used a motor to make every keystroke identical. Engineers eventually removed the part that jammed altogether."
+],
+"rest": [
+"A Machine Shop in Milwaukee",
+"Why the Keys Jammed",
+"The Speed Race",
+"Handing the Stroke to a Motor",
+"Getting Rid of the Arms Entirely"
+]
+},
 {
 "id": "f08ac417-29a7-461c-a055-798ff37dd7a6",
 "slug": "a-schoolboys-5-doodle-became-mr-peanut-f08ac417",
