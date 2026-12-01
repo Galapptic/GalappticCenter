@@ -1189,9 +1189,157 @@
 "9ec45cab-c5e4-4026-9fe7-26e9eb573a12",
 "8470302c-f559-45ce-8245-1eadf4dcb19d",
 "2e389fa4-0a78-4df9-9648-dcaf063ad2ca"
+],
+"2026-12-01": [
+"e8e3cafd-89a2-44c8-a24f-1bfd0f7f22fd",
+"58192ac2-6e4a-427b-9303-64ececa32141",
+"355ba7c9-6718-4022-8113-2b8717b5859d",
+"806c5307-e29c-4b07-93f1-aa633e23fac6",
+"677a385f-798d-4098-8080-84273707f22b",
+"69bc651d-ee4f-4b17-a7da-32102c2a69cb"
 ]
 },
 "facts": [
+{
+"id": "e8e3cafd-89a2-44c8-a24f-1bfd0f7f22fd",
+"slug": "the-amazon-people-who-count-without-numbers-e8e3cafd",
+"date": "2026-12-01",
+"category": "anthropology",
+"label": "Anthropology",
+"headline": "The Amazon People Who Count Without Numbers",
+"hook": "The Pirahã have no word for \"one,\" yet they can match quantities exactly when the objects are in front of them.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Aqui_Mora_o_Povo_Ind%C3%ADgena_Pirah%C3%A3.jpg/960px-Aqui_Mora_o_Povo_Ind%C3%ADgena_Pirah%C3%A3.jpg",
+"caption": null,
+"credit": "Mariana PA Vasconcelos, CC BY-SA 4.0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Aqui_Mora_o_Povo_Ind%C3%ADgena_Pirah%C3%A3.jpg",
+"opening": [
+"Along the Maici River in Brazil's Amazonas state live a few hundred Pirahã, hunters and fishers whose language has puzzled linguists for decades. It has no words for numbers. The closest terms mean roughly \"small amount\" and \"larger amount.\" It has no simple color words either. Speakers describe a shade by comparison, saying something is \"like blood\" or \"not yet ripe.\""
+],
+"rest": [
+"Living in the immediate",
+"Precision without counting"
+]
+},
+{
+"id": "58192ac2-6e4a-427b-9303-64ececa32141",
+"slug": "the-clockwise-castle-staircase-story-is-mostly-a-myth-58192ac2",
+"date": "2026-12-01",
+"category": "architecture",
+"label": "Architecture",
+"headline": "The Clockwise Castle Staircase Story Is Mostly a Myth",
+"hook": "The tale that medieval builders twisted castle stairs to cripple right-handed swordsmen is repeated by tour guides everywhere, yet it traces back to a single book from 1902, and the stairs themselves don't support it.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Conwy_Castle%2C_water_view1.jpg/960px-Conwy_Castle%2C_water_view1.jpg",
+"caption": null,
+"credit": "Andrew Woodvine, CC BY-SA 2.0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Conwy_Castle%2C_water_view1.jpg",
+"opening": [
+"Climb the tower of almost any medieval castle in Britain or France and you will probably wind upward in a tight stone spiral, one hand brushing the central post. At some point a guide may tell you why it turns the way it does. Spiral staircases, the story goes, were built to rise clockwise so that an attacker coming up would have his sword arm jammed against the central column, while the defender above could swing freely.",
+"It is a wonderful story. It is tidy, clever and easy to check with your own body on the next landing. It is also, according to the historians who have looked hardest at the evidence, very probably wrong, or at best a modern explanation laid over a medieval habit that had other causes."
+],
+"rest": [
+"How the theory works",
+"Where the idea came from",
+"The left-handed Kerrs",
+"What the stairs actually show",
+"Why fighting on stairs was rare anyway",
+"So why do so many turn clockwise?"
+]
+},
+{
+"id": "355ba7c9-6718-4022-8113-2b8717b5859d",
+"slug": "castle-defenders-never-boiled-sand-but-they-did-heat-it-355ba7c9",
+"date": "2026-12-01",
+"category": "history",
+"label": "History",
+"headline": "Castle defenders never boiled sand, but they did heat it",
+"hook": "Sand can't boil until it's hotter than molten iron, yet the real story of what fell through a castle's murder holes is stranger and more practical than the legend.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/SubmergedEgyptianHarbour_TyreSour_Lebanon_RomanDeckert04112019.jpg/960px-SubmergedEgyptianHarbour_TyreSour_Lebanon_RomanDeckert04112019.jpg",
+"caption": null,
+"credit": "RomanDeckert, CC BY-SA 4.0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:SubmergedEgyptianHarbour_TyreSour_Lebanon_RomanDeckert04112019.jpg",
+"opening": [
+"Walk through the gatehouse of almost any big medieval castle, look up, and you may see them: square or round openings in the vaulted ceiling, staring down at the passage where attackers would have crowded. Tour guides call them murder holes, and the story usually told about them is vivid. Defenders poured boiling oil, boiling water or boiling sand on the men below.",
+"Part of that story holds up. Part of it is a mix-up between physics and folklore. The real history of murder holes says a lot about how sieges actually worked, which was less like a movie and more like a grim exercise in logistics."
+],
+"rest": [
+"The problem with boiling sand",
+"Older than any castle",
+"What the holes were really for",
+"Why boiling oil is mostly a myth",
+"From holes to overhangs"
+]
+},
+{
+"id": "806c5307-e29c-4b07-93f1-aa633e23fac6",
+"slug": "fold-a-sheet-of-paper-103-times-and-outgrow-the-universe-806c5307",
+"date": "2026-12-01",
+"category": "mathematics",
+"label": "Mathematics",
+"headline": "Fold a Sheet of Paper 103 Times and Outgrow the Universe",
+"hook": "A sheet of paper as thin as a page in this magazine would, after just 103 folds, stretch farther than the entire observable universe, and the reason is a doubling trick our brains are built to underestimate.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Burj_Khalifa_%28worlds_tallest_building%29_and_the_Dubai_skyline_%2825781049892%29.jpg/960px-Burj_Khalifa_%28worlds_tallest_building%29_and_the_Dubai_skyline_%2825781049892%29.jpg",
+"caption": null,
+"credit": "imran shahabuddin, CC BY 2.0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Burj_Khalifa_%28worlds_tallest_building%29_and_the_Dubai_skyline_%2825781049892%29.jpg",
+"opening": [
+"Take an ordinary sheet of printer paper, about 0.004 inches (0.1 mm) thick. Fold it in half and it is twice as thick. Fold it again and it is four times as thick. Each fold doubles the stack, and that one simple rule is enough to carry the paper past the Moon, past the Sun, beyond the galaxy, and finally past the edge of everything astronomers can see. It takes only 103 folds.",
+"You could never actually do it, for reasons we'll get to. But as a thought experiment, paper folding is one of the cleanest demonstrations of exponential growth ever devised, and it shows how badly human intuition handles repeated doubling."
+],
+"rest": [
+"The slow start",
+"Leaving Earth behind",
+"Why your gut gets it wrong",
+"The real limit, and the girl who beat it"
+]
+},
+{
+"id": "677a385f-798d-4098-8080-84273707f22b",
+"slug": "crowds-follow-leaders-they-cant-even-see-677a385f",
+"date": "2026-12-01",
+"category": "sociology",
+"label": "Sociology",
+"headline": "Crowds Follow Leaders They Can't Even See",
+"hook": "In a 1968 Bay Area experiment, people cheerfully fell in behind a stranger they had no way of seeing, for no better reason than that everyone around them was already doing it.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Image-Grand_central_Station_Outside_Night_2.jpg/960px-Image-Grand_central_Station_Outside_Night_2.jpg",
+"caption": null,
+"credit": "Fcb981 ; Eric Baetscher (attribution required), CC BY-SA 3.0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Image-Grand_central_Station_Outside_Night_2.jpg",
+"opening": [
+"In 1968, researchers in the San Francisco Bay Area found something unsettling about crowds. People would happily trail after a leader they could not see. They had no idea where that person was heading or why. The only signal they needed was that other people were already following.",
+"The finding sounds absurd until you notice how often you do it yourself. You join the longest line at a food truck. You exit a stadium through whichever gate the people ahead of you choose. You stop on a sidewalk because a cluster of strangers has stopped. In each case you are trusting a chain of people whose first link you never inspect."
+],
+"rest": [
+"The same year, on 42nd Street",
+"Why we borrow other people's eyes",
+"The upside of the herd"
+]
+},
+{
+"id": "69bc651d-ee4f-4b17-a7da-32102c2a69cb",
+"slug": "a-silk-loom-in-lyon-taught-machines-to-follow-instructions-69bc651d",
+"date": "2026-12-01",
+"category": "technology",
+"label": "Technology",
+"headline": "A Silk Loom in Lyon Taught Machines to Follow Instructions",
+"hook": "The first programmable machine wasn't a computer at all. It was a loom that wove silk portraits from thousands of punched cards, decades before anyone built a calculating engine.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Babbages_Analytical_Engine%2C_1834-1871._%289660574685%29.jpg/960px-Babbages_Analytical_Engine%2C_1834-1871._%289660574685%29.jpg",
+"caption": null,
+"credit": "Charles Babbage, CC BY-SA 2.0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Babbages_Analytical_Engine%2C_1834-1871._%289660574685%29.jpg",
+"opening": [
+"In 1804, Joseph Marie Jacquard, the son of a silk weaver from Lyon, France, demonstrated a loom attachment that changed weaving forever. Until then, elaborate brocades required a \"draw boy\" perched atop the loom, lifting individual warp threads by hand for every pass of the shuttle. It was slow, exhausting, and error-prone."
+],
+"rest": [
+"Holes as instructions",
+"From silk to software"
+]
+},
 {
 "id": "13b91d4b-9c2c-401a-8413-e3bd9db175c4",
 "slug": "the-dogon-sirius-mystery-has-a-more-human-answer-13b91d4b",
