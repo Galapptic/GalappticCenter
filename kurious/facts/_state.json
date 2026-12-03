@@ -1206,9 +1206,177 @@
 "47bebb59-b517-4d49-91f4-79a3b35cfb6b",
 "cf2df51c-a4b0-4b83-b601-c5a54c97842e",
 "e2a0cafc-c104-42e4-a1d5-f7dbcc4ec810"
+],
+"2026-12-03": [
+"749e1a60-bfbd-4ff1-8a72-2063fd9ff0c4",
+"1b47c048-7984-4a8b-b4fe-74dbc7fb7d0d",
+"0e53649c-190b-4855-815a-9ab82829c844",
+"7baa5d2f-5abf-4515-8b94-36c1f2d2e183",
+"de0d24f7-c3a7-4136-ac3d-d2f15fd6551d",
+"8aa5e637-131f-4ab8-9b0e-2b2dfdb5caa3",
+"9d481329-de40-4e12-90cd-d6f3d9febe9a"
 ]
 },
 "facts": [
+{
+"id": "749e1a60-bfbd-4ff1-8a72-2063fd9ff0c4",
+"slug": "dead-stars-are-slowly-freezing-into-earth-sized-crystals-749e1a60",
+"date": "2026-12-03",
+"category": "astronomy",
+"label": "Astronomy",
+"headline": "Dead Stars Are Slowly Freezing Into Earth-Sized Crystals",
+"hook": "Across the Milky Way, billions of dead stars are turning solid from the inside out, growing cores of crystallized carbon and oxygen that can be as wide as our planet.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Subrahmanyan_Chandrasekhar.jpg/960px-Subrahmanyan_Chandrasekhar.jpg",
+"caption": null,
+"credit": "AIP Emilio Segrè Visual Archives, Gift of Kameshwar Wali",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Subrahmanyan_Chandrasekhar.jpg",
+"opening": [
+"About 97 percent of all the stars in the Milky Way, including the Sun, will end their lives the same quiet way. They will not explode. They will shed their outer layers, and each will leave behind a white dwarf: a hot, exposed core about the size of Earth but holding roughly half a Sun's worth of mass. Then, over billions of years, many of these stellar embers will do something strange. They will freeze.",
+"Freezing here does not mean turning cold the way water does. It means the star's carbon and oxygen nuclei lock into a rigid crystal lattice under crushing pressure. In the heaviest white dwarfs, astronomers now have strong evidence that this is happening right now, which has earned these objects a popular nickname: cosmic diamonds."
+],
+"rest": [
+"A teaspoon weighing tons",
+"How a star freezes",
+"Gaia finds the pileup",
+"Diamond, or something stranger?",
+"The Sun's future"
+]
+},
+{
+"id": "1b47c048-7984-4a8b-b4fe-74dbc7fb7d0d",
+"slug": "steel-floats-on-mercury-the-metal-that-refuses-to-be-solid-1b47c048",
+"date": "2026-12-03",
+"category": "chemistry",
+"label": "Chemistry",
+"headline": "Steel Floats on Mercury, the Metal That Refuses to Be Solid",
+"hook": "Drop a steel ball bearing into a dish of mercury and it bobs on the surface like a cork, because this liquid metal is denser than iron itself.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Pouring_liquid_mercury_bionerd.jpg/960px-Pouring_liquid_mercury_bionerd.jpg",
+"caption": null,
+"credit": "Bionerd, CC BY 3.0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Pouring_liquid_mercury_bionerd.jpg",
+"opening": [
+"Mercury is the only metal that stays liquid at room temperature. It melts at −38°F (−39°C) and weighs about 13.5 times as much as the same volume of water. A gallon of it tips the scales at roughly 113 pounds (51 kg). Steel comes in at about 7.8 times water's density, so a steel ball dropped into mercury floats with most of its body riding high above the surface. Lead floats too. Only denser metals such as gold and platinum sink."
+],
+"rest": [
+"Why so heavy?",
+"Mirrors and thermometers"
+]
+},
+{
+"id": "0e53649c-190b-4855-815a-9ab82829c844",
+"slug": "the-giants-causeway-is-what-cracking-lava-looks-like-0e53649c",
+"date": "2026-12-03",
+"category": "earthspace",
+"label": "Earth & Space",
+"headline": "The Giant's Causeway Is What Cracking Lava Looks Like",
+"hook": "The roughly 40,000 interlocking stone columns on Northern Ireland's coast weren't carved by giants or by the sea. They formed as a lake of lava cooled and split itself apart.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Causeway-code_poet-4.jpg/960px-Causeway-code_poet-4.jpg",
+"caption": null,
+"credit": "code poet on flickr., CC BY-SA 2.0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Causeway-code_poet-4.jpg",
+"opening": [
+"On the north coast of County Antrim, about 40,000 basalt columns step down into the sea like a staircase built by surveyors. Most have five or six sides, and the tallest stand about 39 feet (12 m) high. In 1693 a paper read to the Royal Society in London set off a fierce debate over whether the columns were natural at all. The answer is stranger than any giant: the shape comes from simple physics acting on a vast sheet of molten rock."
+],
+"rest": [
+"A Continent Tearing Open",
+"Why Hexagons",
+"Giants and Geologists"
+]
+},
+{
+"id": "7baa5d2f-5abf-4515-8b94-36c1f2d2e183",
+"slug": "rome-sweetened-its-wine-with-a-syrup-cooked-in-lead-7baa5d2f",
+"date": "2026-12-03",
+"category": "food",
+"label": "Food & Cuisine",
+"headline": "Rome Sweetened Its Wine With a Syrup Cooked in Lead",
+"hook": "For centuries, Romans boiled grape juice in lead pots to make a beloved sweetener called sapa, and a single teaspoon of the stuff could carry enough lead to poison someone who ate it every day.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Grande_Illustrazione_del_Lombardo_Veneto_Vol_3_Plinio_Secondo_300dpi.jpg/960px-Grande_Illustrazione_del_Lombardo_Veneto_Vol_3_Plinio_Secondo_300dpi.jpg",
+"caption": null,
+"credit": "Geoffrey, Public domain",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Grande_Illustrazione_del_Lombardo_Veneto_Vol_3_Plinio_Secondo_300dpi.jpg",
+"opening": [
+"Roman cooks had no cane sugar. For sweetness they relied on honey, dried fruit and a thick, amber syrup called sapa, made by slowly boiling down unfermented grape juice. They poured it into wine to soften sour vintages, used it to preserve fruit and stirred it into sauces for meat and fish. Roman agricultural writers gave clear instructions on how to make it, and they had a strong preference for the pot."
+],
+"rest": [
+"The recipe called for lead",
+"How much lead was in it?",
+"Did lead bring down the elite?",
+"A sweetener that outlived the empire"
+]
+},
+{
+"id": "de0d24f7-c3a7-4136-ac3d-d2f15fd6551d",
+"slug": "the-jade-thumb-rings-behind-the-ottoman-empires-record-de0d24f7",
+"date": "2026-12-03",
+"category": "history",
+"label": "History",
+"headline": "The Jade Thumb Rings Behind the Ottoman Empire's Record-Breaking Arrows",
+"hook": "In 1798 a Turkish envoy in London shot an arrow 482 yards with a bow he called a toy, and the secret sat on his thumb.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Archer%27s_Thumb_Ring_%28zihgir%29_LACMA_AC1995.168.1.jpg/960px-Archer%27s_Thumb_Ring_%28zihgir%29_LACMA_AC1995.168.1.jpg",
+"caption": null,
+"credit": "Public domain",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Archer%27s_Thumb_Ring_%28zihgir%29_LACMA_AC1995.168.1.jpg",
+"opening": [
+"In 1795, Mahmud Effendi, secretary to the Ottoman embassy in London, walked into a field behind the Bedford Square home of the Toxophilite Society, England's leading archery club. Using a short, sharply curved Turkish bow, he sent an arrow 415 yards (379 m). He apologized that the bow was weak and that he was out of practice. The English longbowmen watching could barely reach 300 yards (274 m).",
+"Two things made his shot possible. One was the bow, a laminated marvel of horn, wood and sinew. The other was the ring on his right thumb, often carved from jade. That ring let him release the string in a way European archers did not use."
+],
+"rest": [
+"A Different Way to Pull a String",
+"Why Jade",
+"An Engineered Bow",
+"The Sultans' Shooting Field",
+"From Battlefield to Brotherhood"
+]
+},
+{
+"id": "8aa5e637-131f-4ab8-9b0e-2b2dfdb5caa3",
+"slug": "workers-got-more-productive-whenever-anyone-changed-8aa5e637",
+"date": "2026-12-03",
+"category": "sociology",
+"label": "Sociology",
+"headline": "Workers Got More Productive Whenever Anyone Changed Anything at All",
+"hook": "In a Chicago-area factory in the 1920s, researchers brightened the lights and output rose, then dimmed them almost to moonlight and output rose again.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Hawthorne_Works_aerial_view_ca_1920_pg_2.jpg/960px-Hawthorne_Works_aerial_view_ca_1920_pg_2.jpg",
+"caption": null,
+"credit": "Western Electric Company, Public domain",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Hawthorne_Works_aerial_view_ca_1920_pg_2.jpg",
+"opening": [
+"Between 1924 and 1932, Western Electric's Hawthorne Works in Cicero, Illinois, hosted some of the most famous experiments in workplace history. The plant made telephone equipment for the Bell System and employed about 40,000 people. Engineers wanted to know a simple thing: does better lighting make workers faster?"
+],
+"rest": [
+"The lights that didn't matter",
+"Watched, and working harder"
+]
+},
+{
+"id": "9d481329-de40-4e12-90cd-d6f3d9febe9a",
+"slug": "the-vacuum-tube-that-still-carries-signals-across-space-9d481329",
+"date": "2026-12-03",
+"category": "technology",
+"label": "Technology",
+"headline": "The Vacuum Tube That Still Carries Signals Across Space",
+"hook": "Long after transistors replaced almost every vacuum tube on Earth, a glass-and-metal tube invented in a wartime British lab still beams TV, data and deep-space science through the sky.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/John_Robinson_Pierce.jpg/960px-John_Robinson_Pierce.jpg",
+"caption": null,
+"credit": "NASA, Public domain",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:John_Robinson_Pierce.jpg",
+"opening": [
+"Inside many communications satellites sits a component that looks as if it belongs in a 1940s radio set: a vacuum tube. It is a traveling-wave tube, or TWT, and it does one job extremely well. It takes a faint microwave signal and makes it thousands of times stronger, across a far wider band of frequencies than most rival amplifiers can manage."
+],
+"rest": [
+"A wire spring and a beam of electrons",
+"Born in a wartime radar lab",
+"Why it never retired"
+]
+},
 {
 "id": "38dc4e21-aa65-4771-abd3-d2c25179003e",
 "slug": "twelve-thousand-years-alone-at-the-edge-of-the-world-38dc4e21",
