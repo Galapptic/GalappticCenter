@@ -1197,9 +1197,177 @@
 "806c5307-e29c-4b07-93f1-aa633e23fac6",
 "677a385f-798d-4098-8080-84273707f22b",
 "69bc651d-ee4f-4b17-a7da-32102c2a69cb"
+],
+"2026-12-02": [
+"38dc4e21-aa65-4771-abd3-d2c25179003e",
+"b71d850e-2f5b-42fe-abef-01f89e8fbfc6",
+"0d4d053d-0512-47ec-8acf-082badae184b",
+"39c42886-2215-41d8-9633-351dd9cfd1ba",
+"47bebb59-b517-4d49-91f4-79a3b35cfb6b",
+"cf2df51c-a4b0-4b83-b601-c5a54c97842e",
+"e2a0cafc-c104-42e4-a1d5-f7dbcc4ec810"
 ]
 },
 "facts": [
+{
+"id": "38dc4e21-aa65-4771-abd3-d2c25179003e",
+"slug": "twelve-thousand-years-alone-at-the-edge-of-the-world-38dc4e21",
+"date": "2026-12-02",
+"category": "anthropology",
+"label": "Anthropology",
+"headline": "Twelve Thousand Years Alone at the Edge of the World",
+"hook": "For roughly 400 generations, the people of Tasmania lived on an island no other humans knew existed, and they built a culture that outlasted the rise and fall of Egypt, Rome and everything in between.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Cradle_Mountain_Behind_Dove_Lake.jpg/960px-Cradle_Mountain_Behind_Dove_Lake.jpg",
+"caption": null,
+"credit": "Bjørn Christian Tørrissen, CC BY-SA 3.0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Cradle_Mountain_Behind_Dove_Lake.jpg",
+"opening": [
+"Around 40,000 years ago, people walked into Tasmania. They didn't need boats. During the last ice age, so much of the world's water was locked up in glaciers that sea levels sat roughly 400 feet (120 m) lower than today, and Tasmania was simply the southern tip of a larger continent that geologists call Sahul. A broad, grassy plain connected it to what is now Victoria.",
+"Then the ice melted. Between about 14,000 and 8,000 years ago, rising seas flooded that plain and created Bass Strait, a stretch of rough water about 150 miles (240 km) wide. The people living on the southern side were cut off. As far as anyone can tell, they had no contact with any other human beings until European ships appeared in the 1600s."
+],
+"rest": [
+"Ice age hunters at the bottom of the world",
+"A culture of its own",
+"The fish puzzle",
+"Contact and catastrophe",
+"Still here"
+]
+},
+{
+"id": "b71d850e-2f5b-42fe-abef-01f89e8fbfc6",
+"slug": "every-grain-of-table-salt-is-a-tiny-nearly-perfect-cube-b71d850e",
+"date": "2026-12-02",
+"category": "chemistry",
+"label": "Chemistry",
+"headline": "Every Grain of Table Salt Is a Tiny, Nearly Perfect Cube",
+"hook": "Pour salt onto a dark plate and look through a magnifying glass: nearly every grain is a little box, because billions of atoms inside it are stacked like perfectly aligned building blocks.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Halit_%28NaCl%29_-_Kopalnia_soli_Wieliczka%2C_Polska.jpg/960px-Halit_%28NaCl%29_-_Kopalnia_soli_Wieliczka%2C_Polska.jpg",
+"caption": null,
+"credit": "Lech Darski, CC BY-SA 4.0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Halit_%28NaCl%29_-_Kopalnia_soli_Wieliczka%2C_Polska.jpg",
+"opening": [
+"Most people shake salt without ever looking at it. Put a few grains under a cheap magnifier, though, and you'll see something startling: tiny translucent cubes, many with crisp right-angled corners. The shape isn't an accident of the factory. Sodium chloride builds itself into cubes, and the reason lies in how its atoms fit together."
+],
+"rest": [
+"A checkerboard in three dimensions",
+"Why the outside matches the inside",
+"Seeing atoms without seeing them",
+"When the cube goes hollow",
+"Try it at home"
+]
+},
+{
+"id": "0d4d053d-0512-47ec-8acf-082badae184b",
+"slug": "when-a-single-tulip-bulb-cost-more-than-an-amsterdam-house-0d4d053d",
+"date": "2026-12-02",
+"category": "economics",
+"label": "Economics",
+"headline": "When a Single Tulip Bulb Cost More Than an Amsterdam House",
+"hook": "In the winter of 1637, a bulb you could hold in your palm sold for enough guilders to buy a canal house, and within weeks the market for it had vanished.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Carolus_Clusius00.jpg/960px-Carolus_Clusius00.jpg",
+"caption": null,
+"credit": "Attributed to Jacob de Monte, Public domain",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Carolus_Clusius00.jpg",
+"opening": [
+"In early February 1637, buyers in the Dutch Republic were paying astonishing sums for flowers that were still underground. A single bulb of the Semper Augustus, a white tulip streaked with crimson, was reportedly offered for around 10,000 guilders. That was enough to buy one of the finer houses along an Amsterdam canal, at a time when a skilled craftsman earned perhaps 300 guilders a year."
+],
+"rest": [
+"A rich country falls for a flower",
+"Trading the wind",
+"How mad was the mania?"
+]
+},
+{
+"id": "39c42886-2215-41d8-9633-351dd9cfd1ba",
+"slug": "the-ship-sank-in-antarctic-ice-and-every-man-came-home-39c42886",
+"date": "2026-12-02",
+"category": "exploration",
+"label": "Explorers & Expeditions",
+"headline": "The Ship Sank in Antarctic Ice and Every Man Came Home",
+"hook": "Shackleton's ship was crushed by ice, his crew was stranded at the edge of the known world, and the rescue depended on a 22-foot lifeboat.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Elephant_Island_by_Landsat_8_%28cropped%29.jpeg/960px-Elephant_Island_by_Landsat_8_%28cropped%29.jpeg",
+"caption": null,
+"credit": "NASA Earth Observatory image by Joshua Stevens, using Landsat data from the U.S., Public domain",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Elephant_Island_by_Landsat_8_%28cropped%29.jpeg",
+"opening": [
+"Ernest Shackleton set out to cross Antarctica on foot. His ship, Endurance, left South Georgia on December 5, 1914, with 28 men aboard. By January 1915 the Weddell Sea had frozen around it. For ten months the ship drifted, locked in pack ice. On October 27, 1915, the ice crushed its hull, and the crew abandoned ship. Endurance sank in November."
+],
+"rest": [
+"Life on a Floe",
+"The Boat Journey"
+]
+},
+{
+"id": "47bebb59-b517-4d49-91f4-79a3b35cfb6b",
+"slug": "marco-polo-didnt-bring-pasta-to-italy-sicily-already-had-it-47bebb59",
+"date": "2026-12-02",
+"category": "food",
+"label": "Food & Cuisine",
+"headline": "Marco Polo Didn't Bring Pasta to Italy, Sicily Already Had It",
+"hook": "Nearly a century before Marco Polo was born, an Arab geographer watched Sicilians making dried noodles by the cartload and shipping them across the Mediterranean.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Al-Idrisi%2C_Sayr_mulhimah_min_al-Sharq_wa-al-Gharb.png/960px-Al-Idrisi%2C_Sayr_mulhimah_min_al-Sharq_wa-al-Gharb.png",
+"caption": null,
+"credit": "Unknown authorUnknown author, Public domain",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Al-Idrisi%2C_Sayr_mulhimah_min_al-Sharq_wa-al-Gharb.png",
+"opening": [
+"For generations, a popular story held that Marco Polo returned from China in 1295 carrying noodles, and Italy was never the same. It's a charming tale. It's also wrong, and the evidence against it was written down before Polo was even born."
+],
+"rest": [
+"A Geographer's Report from Sicily",
+"Where the Myth Came From"
+]
+},
+{
+"id": "cf2df51c-a4b0-4b83-b601-c5a54c97842e",
+"slug": "the-word-robot-began-as-a-czech-word-for-forced-labor-cf2df51c",
+"date": "2026-12-02",
+"category": "language",
+"label": "Language",
+"headline": "The Word Robot Began as a Czech Word for Forced Labor",
+"hook": "Before robots were machines, they were a punishment: the word comes from robota, the unpaid labor that Central European peasants were forced to give their lords, and a Czech playwright turned it into a word the whole world now uses.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Josef_Capek_1937.jpg/960px-Josef_Capek_1937.jpg",
+"caption": null,
+"credit": "AnonymousUnknown author, Public domain",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Josef_Capek_1937.jpg",
+"opening": [
+"Few words have a birth certificate. \"Robot\" almost does. It first appeared in R.U.R., a play the Czech writer Karel Čapek finished in 1920. The play opened in Prague in January 1921, and within a few years the word had crossed into English, German, French, Russian and Japanese. It is one of the rare cases where linguists can name the person, the work and nearly the moment a word entered the world."
+],
+"rest": [
+"A word with serfdom in its bones",
+"The brother who named it",
+"Not metal, but flesh",
+"How a Czech word went global",
+"The warning inside the word"
+]
+},
+{
+"id": "e2a0cafc-c104-42e4-a1d5-f7dbcc4ec810",
+"slug": "babylons-surgeons-faced-a-price-list-and-a-penalty-e2a0cafc",
+"date": "2026-12-02",
+"category": "law",
+"label": "Law & Justice",
+"headline": "Babylon's Surgeons Faced a Price List and a Penalty",
+"hook": "Nearly 4,000 years ago, a Babylonian surgeon could earn a year's wages from one successful operation, or lose his hand if the patient died.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/P1050763_Louvre_code_Hammurabi_face_rwk.JPG/960px-P1050763_Louvre_code_Hammurabi_face_rwk.JPG",
+"caption": null,
+"credit": "Mbzt, CC BY 3.0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:P1050763_Louvre_code_Hammurabi_face_rwk.JPG",
+"opening": [
+"Around 1754 BC, King Hammurabi of Babylon had nearly 300 laws carved into a black stone pillar more than 7 feet (2.25 m) tall. Most cover the expected subjects: theft, marriage, debt and property. Tucked among them, in laws 215 through 223, is something far more surprising: the world's oldest known schedule of medical fees, paired with the harshest malpractice rules ever written down."
+],
+"rest": [
+"A fee for every patient",
+"When the knife slipped",
+"Law on paper, or in practice?"
+]
+},
 {
 "id": "e8e3cafd-89a2-44c8-a24f-1bfd0f7f22fd",
 "slug": "the-amazon-people-who-count-without-numbers-e8e3cafd",
