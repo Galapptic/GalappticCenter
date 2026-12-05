@@ -1224,9 +1224,177 @@
 "5015cb9f-9497-4d32-872a-0693a922f95a",
 "7778b00a-41a5-4e08-bfe7-d2cc50151135",
 "b154c45b-e26a-4116-96ec-98966ba28a5a"
+],
+"2026-12-05": [
+"1892fbc8-dc98-4cf1-b6ee-bf34697dfc6f",
+"35230ef1-bbf3-4c16-882b-ee36db661491",
+"7dc223ec-9123-4232-b66a-b07f15e9064f",
+"ad9d7394-3f2c-42d9-aa25-a9eaad4e93d4",
+"5fe05f17-310b-44d4-9638-4bdcc56bd790",
+"1531f6bd-16a6-46d6-9974-045b06597b03",
+"b578a0b2-61a2-4365-a183-280ed6a4aa65"
 ]
 },
 "facts": [
+{
+"id": "1892fbc8-dc98-4cf1-b6ee-bf34697dfc6f",
+"slug": "six-men-nine-balsa-logs-and-a-theory-the-ocean-couldnt-prove-1892fbc8",
+"date": "2026-12-05",
+"category": "exploration",
+"label": "Explorers & Expeditions",
+"headline": "Six Men, Nine Balsa Logs, and a Theory the Ocean Couldn't Prove",
+"hook": "In 1947 a Norwegian zoologist drifted 4,300 miles across the Pacific on a raft built like an ancient Peruvian boat, and the voyage worked while the theory behind it did not.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Fatu-Hiva.png/960px-Fatu-Hiva.png",
+"caption": null,
+"credit": "Godefroy, CC BY-SA 3.0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Fatu-Hiva.png",
+"opening": [
+"On April 28, 1947, a tug towed a strange craft out of the harbor at Callao, Peru, and cut it loose about 50 miles (80 km) offshore. It was nine balsa logs lashed together with hemp rope, topped with a bamboo cabin and a square sail painted with the bearded face of an Inca-era sun god. Aboard were five Norwegians and a Swede. None of them was an experienced sailor. Their leader, Thor Heyerdahl, could barely swim.",
+"One hundred and one days later, the raft smashed onto a reef in the Tuamotu Islands of French Polynesia. It had drifted roughly 4,300 miles (6,900 km). The crew waded ashore alive, and the voyage became one of the most famous adventures of the 20th century."
+],
+"rest": [
+"A zoologist with a heresy",
+"Building a raft from Spanish sketches",
+"Life on a floating island",
+"A bestseller and an Oscar",
+"Where the theory sank"
+]
+},
+{
+"id": "35230ef1-bbf3-4c16-882b-ee36db661491",
+"slug": "the-first-latkes-were-made-of-cheese-not-potatoes-35230ef1",
+"date": "2026-12-05",
+"category": "food",
+"label": "Food & Cuisine",
+"headline": "The First Latkes Were Made of Cheese, Not Potatoes",
+"hook": "For most of Jewish history, the Hanukkah latke had no potato in it at all, because the potato was growing in the Andes, an ocean away from every Jewish kitchen.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Latkas.jpg/960px-Latkas.jpg",
+"caption": null,
+"credit": "Jonathunder, GFDL 1.2",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Latkas.jpg",
+"opening": [
+"Every December, millions of households grate potatoes, squeeze out the water and fry the shreds in hot oil until the edges turn lacy and brown. The latke feels ancient, as old as Hanukkah itself. But the potato pancake is a relative newcomer. For centuries, the fried food Jews ate to mark the holiday was more likely to be made from cheese, and the potato did not reach any Jewish kitchen until long after Columbus sailed."
+],
+"rest": [
+"Why fried food at all",
+"The cheese connection",
+"Enter the potato",
+"How Eastern Europe rewrote the recipe"
+]
+},
+{
+"id": "7dc223ec-9123-4232-b66a-b07f15e9064f",
+"slug": "in-baarle-your-front-door-decides-your-country-7dc223ec",
+"date": "2026-12-05",
+"category": "geography",
+"label": "Geography",
+"headline": "In Baarle, Your Front Door Decides Your Country",
+"hook": "In one small town on the Belgian-Dutch frontier, the border cuts through kitchens and cafés, and a family can cross an international line on the way to bed.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Exterieur_Kasteel_van_Breda_P1060336.jpg/960px-Exterieur_Kasteel_van_Breda_P1060336.jpg",
+"caption": null,
+"credit": "G.Lanting, CC BY 4.0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Exterieur_Kasteel_van_Breda_P1060336.jpg",
+"opening": [
+"On a map, Baarle looks like spilled confetti. The town is really two municipalities: Baarle-Nassau, which is Dutch, and Baarle-Hertog, which is Belgian. They are knotted together so tightly that white crosses and lines set into the sidewalks mark where one country ends and the other begins."
+],
+"rest": [
+"Pockets Within Pockets",
+"Living on the Line"
+]
+},
+{
+"id": "ad9d7394-3f2c-42d9-aa25-a9eaad4e93d4",
+"slug": "the-boy-who-was-deliberately-exposed-to-smallpox-ad9d7394",
+"date": "2026-12-05",
+"category": "medicine",
+"label": "Medicine",
+"headline": "The Boy Who Was Deliberately Exposed to Smallpox",
+"hook": "In 1796 a country doctor scratched cowpox pus into an eight-year-old's arm, then six weeks later tried to give him smallpox, and the experiment worked.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Berkeley_town_hall.JPG/960px-Berkeley_town_hall.JPG",
+"caption": null,
+"credit": "My another account (talk), CC0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Berkeley_town_hall.JPG",
+"opening": [
+"On May 14, 1796, in the village of Berkeley, Gloucestershire, the physician Edward Jenner made two small cuts on the arm of James Phipps, the eight-year-old son of his gardener. Into them he rubbed matter taken from a cowpox sore on the hand of a milkmaid named Sarah Nelmes, who had caught the disease from a cow called Blossom."
+],
+"rest": [
+"A hunch from the dairy",
+"From one boy to the world"
+]
+},
+{
+"id": "5fe05f17-310b-44d4-9638-4bdcc56bd790",
+"slug": "the-hanukkah-oil-miracle-appears-nowhere-in-the-books-of-5fe05f17",
+"date": "2026-12-05",
+"category": "mythology",
+"label": "Mythology & Folklore",
+"headline": "The Hanukkah Oil Miracle Appears Nowhere in the Books of Maccabees",
+"hook": "The most famous part of the Hanukkah story, a single day's oil burning for eight days, shows up in writing only centuries after the events it describes.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Hanukkah_Lamp_-_Lemberg_F_5119.jpg/960px-Hanukkah_Lamp_-_Lemberg_F_5119.jpg",
+"caption": null,
+"credit": "The Jewish Museum New York, CC BY-SA 3.0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Hanukkah_Lamp_-_Lemberg_F_5119.jpg",
+"opening": [
+"In 167 BCE, the Seleucid king Antiochus IV Epiphanes outlawed core Jewish practices in Judea and turned the Temple in Jerusalem into a site of Greek worship. A priestly family from the village of Modi'in, led by Mattathias and then his son Judah, nicknamed Maccabee (probably \"the hammer\"), launched a guerrilla revolt. In December 164 BCE, on the 25th of the Hebrew month of Kislev, they retook the Temple and rededicated it. Hanukkah means \"dedication.\""
+],
+"rest": [
+"The war came first",
+"Enter the Talmud",
+"Nine branches, not seven"
+]
+},
+{
+"id": "1531f6bd-16a6-46d6-9974-045b06597b03",
+"slug": "the-two-box-puzzle-that-splits-philosophers-down-the-middle-1531f6bd",
+"date": "2026-12-05",
+"category": "philosophy",
+"label": "Philosophy",
+"headline": "The Two-Box Puzzle That Splits Philosophers Down the Middle",
+"hook": "A physicist's simple game with two boxes and a million dollars has divided brilliant minds for over 50 years, and each side thinks the other is obviously wrong.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/IMAG3049-livermore-lab_cropped.jpg/960px-IMAG3049-livermore-lab_cropped.jpg",
+"caption": null,
+"credit": "Alfred Twu, CC0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:IMAG3049-livermore-lab_cropped.jpg",
+"opening": [
+"Two boxes sit on a table. Box A is transparent and holds $1,000. Box B is opaque. It contains either $1 million or nothing. You may take both boxes, or only Box B. The twist is that a Predictor, a being with a nearly flawless record of forecasting human choices, has already decided what goes in Box B. If it predicted you would take only Box B, it put in the million. If it predicted you would take both, it left Box B empty.",
+"The money was placed yesterday. Nothing you do now can change it. So what do you choose?"
+],
+"rest": [
+"A physicist's puzzle",
+"The case for one box",
+"The case for two boxes",
+"Free will in a box",
+"Why it still matters"
+]
+},
+{
+"id": "b578a0b2-61a2-4365-a183-280ed6a4aa65",
+"slug": "the-jewish-olympics-honor-rebels-who-fought-greek-athletics-b578a0b2",
+"date": "2026-12-05",
+"category": "sports",
+"label": "Sports & Athletics",
+"headline": "The Jewish Olympics Honor Rebels Who Fought Greek Athletics",
+"hook": "The Maccabiah Games, one of the world's largest multi-sport events, are named after rebels whose story includes a protest against a Greek-style gymnasium in Jerusalem.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Ramat_Gan_Ramat_Gan_Stadium_1.jpg/960px-Ramat_Gan_Ramat_Gan_Stadium_1.jpg",
+"caption": null,
+"credit": "Валерий Дед, CC BY 3.0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Ramat_Gan_Ramat_Gan_Stadium_1.jpg",
+"opening": [
+"Hanukkah has latkes, dreidels and candles, but no sports. Its heroes, though, lent their name to one of the largest athletic gatherings on Earth: the Maccabiah Games, often called the Jewish Olympics. The name honors Judah Maccabee, who led a revolt against the Seleucid Greek empire in the 160s BCE. That revolt is the victory Hanukkah commemorates, along with the rededication of the Temple in Jerusalem."
+],
+"rest": [
+"A strange namesake",
+"Tel Aviv, 1932",
+"Stars and tragedy"
+]
+},
 {
 "id": "962d06c7-c02e-4f05-a4e4-565c40cdff41",
 "slug": "every-time-you-look-up-you-see-the-past-962d06c7",
