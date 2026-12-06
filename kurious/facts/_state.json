@@ -1233,9 +1233,178 @@
 "5fe05f17-310b-44d4-9638-4bdcc56bd790",
 "1531f6bd-16a6-46d6-9974-045b06597b03",
 "b578a0b2-61a2-4365-a183-280ed6a4aa65"
+],
+"2026-12-06": [
+"2d515383-9d61-41fc-b12b-6de527e46b9b",
+"0473080d-71c9-4b6a-b31a-8681f341e8ae",
+"47ca687b-398d-488f-a9b3-37fd523de1b6",
+"625479ca-0427-4729-a5ec-75c7a3ad693f",
+"78aba17b-1808-49a3-84cc-fdda9f735ca0",
+"ce2f0bd8-f738-4170-b616-1479b05c17c0",
+"5558b22e-6bba-411d-a315-a9d0a98cf69d"
 ]
 },
 "facts": [
+{
+"id": "2d515383-9d61-41fc-b12b-6de527e46b9b",
+"slug": "maltas-giant-temples-are-older-than-stonehenge-and-the-2d515383",
+"date": "2026-12-06",
+"category": "anthropology",
+"label": "Anthropology",
+"headline": "Malta's Giant Temples Are Older Than Stonehenge and the Pyramids",
+"hook": "Centuries before anyone stacked a stone at Stonehenge or Giza, farmers on a tiny Mediterranean island were raising walls taller than a two-story house.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Sudika_Mnajdra_porthole.jpg/960px-Sudika_Mnajdra_porthole.jpg",
+"caption": null,
+"credit": "Sudika, CC BY-SA 3.0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Sudika_Mnajdra_porthole.jpg",
+"opening": [
+"On the Maltese island of Gozo, two temples stand side by side behind a single curved facade. They were built around 3600 BCE. That makes Ġgantija roughly a thousand years older than the Great Pyramid of Giza and centuries older than the first stone phase of Stonehenge. It is among the oldest free-standing monumental buildings on Earth."
+],
+"rest": [
+"Built by island farmers",
+"A whole temple culture"
+]
+},
+{
+"id": "0473080d-71c9-4b6a-b31a-8681f341e8ae",
+"slug": "how-a-dry-goods-merchant-and-a-tailor-invented-blue-jeans-0473080d",
+"date": "2026-12-06",
+"category": "business",
+"label": "Business & Brands",
+"headline": "How a Dry Goods Merchant and a Tailor Invented Blue Jeans",
+"hook": "The most famous trousers on Earth weren't Levi Strauss's idea at all: they began with a Nevada tailor, a desperate customer and a handful of copper rivets.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Jeans.jpg/960px-Jeans.jpg",
+"caption": null,
+"credit": "uploaded by Juanmak, Public domain",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Jeans.jpg",
+"opening": [
+"Levi Strauss never mined for gold, and he didn't invent the riveted jeans that carry his name. He was a dry goods wholesaler who sold fabric, thread and clothing to the shops that served miners. The product that made him famous came from one of his customers, a tailor in Nevada with a practical problem and not enough money to protect his solution."
+],
+"rest": [
+"A Bavarian immigrant goes west",
+"The tailor with the rivets",
+"Denim, indigo and the 501",
+"From mine shafts to movie screens"
+]
+},
+{
+"id": "47ca687b-398d-488f-a9b3-37fd523de1b6",
+"slug": "antarcticas-blood-falls-bleeds-from-a-million-year-old-47ca687b",
+"date": "2026-12-06",
+"category": "earthspace",
+"label": "Earth & Space",
+"headline": "Antarctica's Blood Falls Bleeds From a Million-Year-Old Trapped Ocean",
+"hook": "A rust-red waterfall pours out of a glacier in the coldest desert on Earth, and its source is a salty lake sealed beneath the ice for over a million years, teeming with life that has never seen the sun.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Lake_Bonney_2015_02.jpg/960px-Lake_Bonney_2015_02.jpg",
+"caption": null,
+"credit": "Peter Rejcek, NSF, Public domain",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Lake_Bonney_2015_02.jpg",
+"opening": [
+"At the snout of Taylor Glacier in East Antarctica, a stain the color of dried blood spills down a wall of white ice and spreads across the frozen surface of Lake Bonney. Geologist Griffith Taylor saw it in 1911 during Robert Falcon Scott's ill-fated Terra Nova Expedition. He guessed that red algae caused the color. He was wrong, and the real explanation took another century to piece together."
+],
+"rest": [
+"Rust, Not Algae",
+"A Sea Sealed Under Ice",
+"Life in the Dark"
+]
+},
+{
+"id": "625479ca-0427-4729-a5ec-75c7a3ad693f",
+"slug": "quarantine-was-born-in-venice-as-a-forty-day-wait-625479ca",
+"date": "2026-12-06",
+"category": "language",
+"label": "Language",
+"headline": "Quarantine Was Born in Venice as a Forty-Day Wait",
+"hook": "The first quarantine wasn't forty days at all: it was thirty, and it was invented in a small Adriatic port before Venice made the number famous.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/View_of_the_Grand_Canal_from_Rialto_to_Ca%27Foscari.jpg/960px-View_of_the_Grand_Canal_from_Rialto_to_Ca%27Foscari.jpg",
+"caption": null,
+"credit": "Didier Descouens, CC BY-SA 4.0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:View_of_the_Grand_Canal_from_Rialto_to_Ca%27Foscari.jpg",
+"opening": [
+"When the Black Death reached Europe in 1347, it killed perhaps a third of the continent within five years. Port cities suffered first, because plague arrived on ships, carried by sick sailors and the fleas riding on rats in the cargo holds. No one understood germs, but merchants and city councils noticed a pattern: if you kept a ship's crew apart long enough, the disease showed itself or burned out."
+],
+"rest": [
+"Thirty Days First",
+"Venice Adds Ten"
+]
+},
+{
+"id": "78aba17b-1808-49a3-84cc-fdda9f735ca0",
+"slug": "the-math-proof-that-turns-one-ball-into-two-78aba17b",
+"date": "2026-12-06",
+"category": "mathematics",
+"label": "Mathematics",
+"headline": "The Math Proof That Turns One Ball Into Two",
+"hook": "A solid ball can be cut into just five pieces and reassembled, with no stretching, into two balls exactly the same size as the first, and mathematicians have proved it.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/27_Prospekt_Shevchenka%2C_Lviv.jpg/960px-27_Prospekt_Shevchenka%2C_Lviv.jpg",
+"caption": null,
+"credit": "Сергій, CC BY 3.0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:27_Prospekt_Shevchenka%2C_Lviv.jpg",
+"opening": [
+"In 1924, two Polish mathematicians, Stefan Banach and Alfred Tarski, published a result that sounds like a magic trick. Take a solid ball, the size of an orange or the size of the sun. Split it into a finite number of pieces, then move those pieces around using only rotations and sliding, never stretching or squeezing. You can end up with two solid balls, each identical to the original. Later work showed that five pieces are enough.",
+"Nobody has done this with a real orange, and nobody ever will. The pieces involved are not chunks you could carve with a knife. They are infinitely intricate scatterings of points, so strange that they have no well-defined volume at all. That loophole is where the paradox lives."
+],
+"rest": [
+"Where the extra ball comes from",
+"The axiom that makes it possible",
+"Why it only works in 3D"
+]
+},
+{
+"id": "ce2f0bd8-f738-4170-b616-1479b05c17c0",
+"slug": "the-doctor-who-told-surgeons-to-wash-their-hands-and-was-ce2f0bd8",
+"date": "2026-12-06",
+"category": "medicine",
+"label": "Medicine",
+"headline": "The Doctor Who Told Surgeons to Wash Their Hands and Was Mocked",
+"hook": "In 1847 a young doctor in Vienna cut deaths in his maternity ward by roughly 90 percent with a basin of chlorine water, and his colleagues responded by driving him out of the profession.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Clorox_Bleach_products.jpg/960px-Clorox_Bleach_products.jpg",
+"caption": null,
+"credit": "Adina Firestone, CC BY-SA 2.0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Clorox_Bleach_products.jpg",
+"opening": [
+"Ignaz Semmelweis is often remembered as a misunderstood genius of modern medicine, and the story is sometimes misdated to the 1950s. It actually unfolded a full century earlier, in the 1840s. That timing is what makes it remarkable. Semmelweis showed that doctors' hands were killing new mothers before anyone knew germs existed. He had numbers, a clear fix, and dramatic results, and the medical establishment still rejected him."
+],
+"rest": [
+"Two Clinics, Two Fates",
+"A Scalpel and a Clue",
+"Chlorine and a Collapse in Deaths",
+"Why the Doctors Refused",
+"A Lonely End",
+"Vindicated Too Late"
+]
+},
+{
+"id": "5558b22e-6bba-411d-a315-a9d0a98cf69d",
+"slug": "why-your-brain-wont-let-go-of-unfinished-business-5558b22e",
+"date": "2026-12-06",
+"category": "psychology",
+"label": "Psychology",
+"headline": "Why Your Brain Won't Let Go of Unfinished Business",
+"hook": "A Berlin waiter who could recall every unpaid order, then forgot each one the moment the bill was settled, inspired one of psychology's most famous ideas, and a century later it is still being argued over.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Caf%C3%A9_de_Flore.jpg/960px-Caf%C3%A9_de_Flore.jpg",
+"caption": null,
+"credit": "Arnaud 25, Public domain",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Caf%C3%A9_de_Flore.jpg",
+"opening": [
+"Sometime in the mid-1920s, a group of psychologists from the University of Berlin sat in a café near their institute and watched a waiter do something remarkable. He took orders from a crowded table without writing anything down and kept every item straight. Then, the story goes, someone asked him later what that same table had ordered. He had no idea. The bill had been paid, and the memory was gone.",
+"Among the people at the table were the psychologist Kurt Lewin and a young student from Lithuania named Bluma Zeigarnik. The waiter's odd talent became her doctoral project. Her conclusion, published in 1927, gave its name to an experience nearly everyone recognizes: the task you haven't finished is the one you can't stop thinking about."
+],
+"rest": [
+"A student, a theory and 22 small tasks",
+"The sister effect: we want to go back",
+"Is it actually true?",
+"Why the nagging stops when you make a plan",
+"Cliffhangers and procrastination"
+]
+},
 {
 "id": "1892fbc8-dc98-4cf1-b6ee-bf34697dfc6f",
 "slug": "six-men-nine-balsa-logs-and-a-theory-the-ocean-couldnt-prove-1892fbc8",
