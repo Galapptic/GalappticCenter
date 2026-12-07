@@ -1242,9 +1242,178 @@
 "78aba17b-1808-49a3-84cc-fdda9f735ca0",
 "ce2f0bd8-f738-4170-b616-1479b05c17c0",
 "5558b22e-6bba-411d-a315-a9d0a98cf69d"
+],
+"2026-12-07": [
+"a3cae604-7507-44a3-ae5f-da2ffd943831",
+"b4b750a1-332e-405c-ab05-3394f24e7ba4",
+"0cb7859c-9581-496e-a684-2009c71cab0a",
+"eff8a977-a506-4dc3-9899-adeef5b09092",
+"e9f53691-25e3-4d09-9c81-479ecaf432ed",
+"45299a39-9352-4ea4-bfad-9d320b4d977b",
+"8043269d-66ec-4cfd-b767-c0ecd32ce5b5"
 ]
 },
 "facts": [
+{
+"id": "a3cae604-7507-44a3-ae5f-da2ffd943831",
+"slug": "the-roman-dome-that-modern-engineers-still-cant-quite-beat-a3cae604",
+"date": "2026-12-07",
+"category": "architecture",
+"label": "Architecture",
+"headline": "The Roman Dome That Modern Engineers Still Can't Quite Beat",
+"hook": "For nearly 1,900 years, no one has built a larger dome out of plain, unreinforced concrete than the one Roman workers poured over the Pantheon around 125 AD.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/M%C3%BCnchen_SMAEK_2019-03-23n.jpg/960px-M%C3%BCnchen_SMAEK_2019-03-23n.jpg",
+"caption": null,
+"credit": "Djehouty, CC BY-SA 4.0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:M%C3%BCnchen_SMAEK_2019-03-23n.jpg",
+"opening": [
+"Step through the bronze doors of the Pantheon in Rome and the floor opens into a single round room, 142 feet (43.3 m) across. The dome overhead is exactly as high as it is wide, so a perfect sphere would fit inside the building and just touch the floor. At the top is a hole, the oculus, nearly 27 feet (8.2 m) wide and open to the sky. Rain falls through it onto a gently sloped marble floor that drains through small holes still in use today.",
+"The dome contains no steel, no rebar and no hidden iron frame. It is mass concrete, poured by hand in the 120s AD under the emperor Hadrian. Many larger domes have been built since, but they rely on steel, ribs or reinforcement. Among domes made of unreinforced concrete, the Pantheon's is still the largest in the world."
+],
+"rest": [
+"A temple rebuilt by an emperor",
+"Why concrete, and why Roman concrete",
+"Lighter as it rises",
+"The secret in the mix",
+"The dome everyone copied"
+]
+},
+{
+"id": "b4b750a1-332e-405c-ab05-3394f24e7ba4",
+"slug": "the-night-a-quiet-lake-in-cameroon-exhaled-and-killed-b4b750a1",
+"date": "2026-12-07",
+"category": "earthspace",
+"label": "Earth & Space",
+"headline": "The Night a Quiet Lake in Cameroon Exhaled and Killed Thousands",
+"hook": "On August 21, 1986, a lake in northwestern Cameroon released an invisible cloud of carbon dioxide that rolled down into nearby valleys and suffocated nearly 1,800 people without a sound or a flame.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Nyos_Lake.jpg/960px-Nyos_Lake.jpg",
+"caption": null,
+"credit": "Jack Lockwood, USGS, Public domain",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Nyos_Lake.jpg",
+"opening": [
+"Lake Nyos is a crater lake high on the flank of an extinct volcano in Cameroon's Northwest Region. It is about a mile across (1.6 km) and more than 600 feet (180 m) deep, with steep walls and calm, blue-green water. Herders grazed cattle on the surrounding hills, and villages like Nyos, Cha and Subum lay in the valleys below it.",
+"On the evening of August 21, 1986, people in those villages heard a low rumble. Many went to sleep. By morning, roughly 1,746 people and about 3,500 cattle were dead across an area stretching up to 15 miles (25 km) from the lake. Birds and insects were dead too. The houses, crops and trees were untouched."
+],
+"rest": [
+"A lake that held its breath",
+"The overturn",
+"A warning that was missed",
+"Draining the danger"
+]
+},
+{
+"id": "0cb7859c-9581-496e-a684-2009c71cab0a",
+"slug": "the-moroccan-who-out-traveled-marco-polo-three-times-over-0cb7859c",
+"date": "2026-12-07",
+"category": "exploration",
+"label": "Explorers & Expeditions",
+"headline": "The Moroccan Who Out-Traveled Marco Polo Three Times Over",
+"hook": "A 21-year-old law student left Tangier for a pilgrimage in 1325 and came home 24 years later, having covered roughly 75,000 miles (120,000 km), about three times Marco Polo's distance.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Qutb_Minar_2022.jpg/960px-Qutb_Minar_2022.jpg",
+"caption": null,
+"credit": "Wasir kasab, CC BY 4.0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Qutb_Minar_2022.jpg",
+"opening": [
+"In June 1325, Ibn Battuta set out alone from Tangier, Morocco, to perform the hajj in Mecca. He reached it, then kept going. Over the next three decades he crossed roughly 44 modern countries, from West Africa to China, and logged an estimated 75,000 miles (120,000 km). Marco Polo, by comparison, covered perhaps 15,000 miles (24,000 km)."
+],
+"rest": [
+"A passport made of faith",
+"The book that almost didn't happen"
+]
+},
+{
+"id": "eff8a977-a506-4dc3-9899-adeef5b09092",
+"slug": "why-honey-outlasts-empires-eff8a977",
+"date": "2026-12-07",
+"category": "food",
+"label": "Food & Cuisine",
+"headline": "Why Honey Outlasts Empires",
+"hook": "Honey sealed in Egyptian tombs more than 3,000 years ago has been found still recognizably honey, and Rome accepted bee products in place of cash.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Runny_hunny.jpg/960px-Runny_hunny.jpg",
+"caption": null,
+"credit": "Scott Bauer, USDA ARS, Public domain",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Runny_hunny.jpg",
+"opening": [
+"Most foods begin to fail within days. Honey can sit in a sealed jar for centuries. That durability made it valuable in the ancient world, both as food and as wealth that could be stored and handed over to rulers."
+],
+"rest": [
+"Sweetness in the tomb",
+"Paying Rome in bee products",
+"The chemistry of forever"
+]
+},
+{
+"id": "e9f53691-25e3-4d09-9c81-479ecaf432ed",
+"slug": "renaissance-travelers-carried-the-sun-in-their-pockets-e9f53691",
+"date": "2026-12-07",
+"category": "inventions",
+"label": "Inventions",
+"headline": "Renaissance Travelers Carried the Sun in Their Pockets",
+"hook": "Centuries before the wristwatch, Europe's merchants and scholars checked the time by unfolding a palm-sized ivory box, finding north with a needle, and reading a shadow cast by a single taut string.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/N%C3%BCrnberger_Burg_im_Herbst_2013.jpg/960px-N%C3%BCrnberger_Burg_im_Herbst_2013.jpg",
+"caption": null,
+"credit": "DALIBRI, CC BY-SA 3.0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:N%C3%BCrnberger_Burg_im_Herbst_2013.jpg",
+"opening": [
+"In the 1500s, a mechanical clock was a church tower or a rich man's prize, and early spring-driven watches were notoriously unreliable, often drifting by many minutes a day. Yet a traveler crossing the Alps could know the hour to within about a quarter of an hour. The secret was a folding pocket sundial, often called a diptych dial, paired with a tiny magnetic compass."
+],
+"rest": [
+"Two leaves and a string",
+"Made in Nuremberg",
+"More than a clock"
+]
+},
+{
+"id": "45299a39-9352-4ea4-bfad-9d320b4d977b",
+"slug": "how-a-torres-strait-islander-overturned-two-centuries-of-45299a39",
+"date": "2026-12-07",
+"category": "law",
+"label": "Law & Justice",
+"headline": "How a Torres Strait Islander Overturned Two Centuries of Legal Fiction",
+"hook": "For 204 years, Australian law insisted the continent had belonged to no one when the British arrived, until a gardener from a tiny island proved otherwise.",
+"image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG/960px-European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG",
+"caption": null,
+"credit": "Adrian Grycuk, CC BY-SA 3.0 pl",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG",
+"opening": [
+"When Britain claimed eastern Australia in 1770 and began settling it in 1788, its legal system treated the land as terra nullius: \"land belonging to no one.\" Hundreds of thousands of Aboriginal and Torres Strait Islander people had lived there for more than 60,000 years, yet in the eyes of the courts they held no title to it. The Crown owned everything outright."
+],
+"rest": [
+"A man and his island",
+"June 3, 1992"
+]
+},
+{
+"id": "8043269d-66ec-4cfd-b767-c0ecd32ce5b5",
+"slug": "rosewood-burned-because-it-was-doing-too-well-8043269d",
+"date": "2026-12-07",
+"category": "sociology",
+"label": "Sociology",
+"headline": "Rosewood Burned Because It Was Doing Too Well",
+"hook": "In 1923 a white mob erased a Black Florida town that owned more than the mill town next door, and seventy years later the same land records decided who could be paid for it.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Rosewood_Florida_rc12408.jpg/960px-Rosewood_Florida_rc12408.jpg",
+"caption": null,
+"credit": "Unknown authorUnknown author, Public domain",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Rosewood_Florida_rc12408.jpg",
+"opening": [
+"On New Year's Day 1923, Fannie Taylor of Sumner, Florida, said a Black man had attacked her in her home. Within a week, the nearby town of Rosewood had been burned to the ground. Its Black residents were dead, hiding in swamps or fleeing on a train. The official toll was six Black and two white people killed. Survivors and descendants have long said the real number was higher.",
+"The trigger was an accusation. Underneath it was something less visible: Rosewood owned things, and the white town next door mostly did not."
+],
+"rest": [
+"Two towns, three miles apart",
+"A week of terror",
+"Who got blamed",
+"Seventy years of silence, then a bill",
+"The wealth gap, again"
+]
+},
 {
 "id": "2d515383-9d61-41fc-b12b-6de527e46b9b",
 "slug": "maltas-giant-temples-are-older-than-stonehenge-and-the-2d515383",
