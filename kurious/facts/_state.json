@@ -1251,9 +1251,177 @@
 "e9f53691-25e3-4d09-9c81-479ecaf432ed",
 "45299a39-9352-4ea4-bfad-9d320b4d977b",
 "8043269d-66ec-4cfd-b767-c0ecd32ce5b5"
+],
+"2026-12-08": [
+"2e5a3632-1085-4238-956a-b200d6cef170",
+"0efe5973-8fb9-47d2-ac34-b2d7d1eca0e0",
+"d3d78b4e-8364-441b-aaf2-665c357c1ada",
+"1d6557c8-5c2b-4df3-89d4-8abb7acb4236",
+"220e8b1e-950f-4963-88d6-ab5f9b3a6c57",
+"f99bc6d0-5c7b-4cd0-8984-7b9eece87b55",
+"6be82d19-cf75-4a0e-b14b-fcb0476a5fcf"
 ]
 },
 "facts": [
+{
+"id": "2e5a3632-1085-4238-956a-b200d6cef170",
+"slug": "the-seashell-that-bought-slaves-salt-and-empires-2e5a3632",
+"date": "2026-12-08",
+"category": "economics",
+"label": "Economics",
+"headline": "The Seashell That Bought Slaves, Salt, and Empires",
+"hook": "For over 2,000 years, a small snail shell from the Maldives was legal tender from China to West Africa, and it helped finance the Atlantic slave trade.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Map_of_Bengal_region.png/960px-Map_of_Bengal_region.png",
+"caption": null,
+"credit": "Lancepark, CC0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Map_of_Bengal_region.png",
+"opening": [
+"The money cowrie, Monetaria moneta, is a sea snail whose glossy shell is about an inch (2.5 cm) long. For centuries it was among the most widely used currencies on Earth. Traders used it in Bengal, Yunnan, Thailand, the Niger Valley, and parts of the Pacific. In China, the written character for money, 貝, began as a drawing of a cowrie."
+],
+"rest": [
+"Why a shell works as cash",
+"From the Indian Ocean to West Africa"
+]
+},
+{
+"id": "0efe5973-8fb9-47d2-ac34-b2d7d1eca0e0",
+"slug": "a-watchmakers-gear-taught-movies-how-to-stand-still-0efe5973",
+"date": "2026-12-08",
+"category": "film",
+"label": "Film & TV",
+"headline": "A Watchmaker's Gear Taught Movies How to Stand Still",
+"hook": "The illusion of motion at the movies depends on film that stops dead 24 times a second, and the part that makes it stop was borrowed from Swiss watches in the 1890s.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Projecteur_cin%C3%A9matographique_35mm.jpg/960px-Projecteur_cin%C3%A9matographique_35mm.jpg",
+"caption": null,
+"credit": "This photo was taken by Roman Bonnefoy ( Romanceor [parlons-en]). Feel free to u, CC BY-SA 3.0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Projecteur_cin%C3%A9matographique_35mm.jpg",
+"opening": [
+"A strip of movie film is never actually moving when you see it. Each frame sits perfectly still in front of the lamp, then jerks forward in a blur while a shutter blocks the light, then stops again. A standard 35mm projector repeats this 24 times every second. The part that produces this stop-and-go rhythm is a small star-shaped wheel called a Geneva drive. Because its four slots form a cross, projectionists have always called it the Maltese cross."
+],
+"rest": [
+"The problem with smooth motion",
+"Borrowed from the watchmakers",
+"Turned by hand",
+"Why your eye never notices",
+"Still running"
+]
+},
+{
+"id": "d3d78b4e-8364-441b-aaf2-665c357c1ada",
+"slug": "a-cuneiform-tablet-reveals-how-to-play-a-4-500-year-old-d3d78b4e",
+"date": "2026-12-08",
+"category": "games",
+"label": "Games & Puzzles",
+"headline": "A Cuneiform Tablet Reveals How to Play a 4,500-Year-Old Board Game",
+"hook": "The rules for the world's oldest known playable board game were hiding in plain sight on a clay tablet in the British Museum, misread for a century.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/British_Museum_Royal_Game_of_Ur.jpg/960px-British_Museum_Royal_Game_of_Ur.jpg",
+"caption": null,
+"credit": "CC0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:British_Museum_Royal_Game_of_Ur.jpg",
+"opening": [
+"In 1926 and 1927, archaeologist Leonard Woolley was digging through the Royal Cemetery at Ur, in what is now southern Iraq, when he found several game boards buried with the city's elite. The finest, now in the British Museum, is a wooden board inlaid with shell, red limestone and blue lapis lazuli, dating to about 2600 BCE. It had twenty squares, a set of pieces and a puzzle: nobody knew how to play it."
+],
+"rest": [
+"The rulebook on a tablet",
+"A game that traveled"
+]
+},
+{
+"id": "1d6557c8-5c2b-4df3-89d4-8abb7acb4236",
+"slug": "the-medieval-superpower-that-had-no-capital-no-king-and-no-1d6557c8",
+"date": "2026-12-08",
+"category": "history",
+"label": "History",
+"headline": "The Medieval Superpower That Had No Capital, No King and No Army",
+"hook": "For three centuries, a loose club of merchant towns dominated trade from London to Russia, waged war on a Scandinavian kingdom and won, all without ever becoming a country.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/L%C3%BCbeck_-_panoramio.jpg/960px-L%C3%BCbeck_-_panoramio.jpg",
+"caption": null,
+"credit": "Oleg Dejan, CC BY 3.0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:L%C3%BCbeck_-_panoramio.jpg",
+"opening": [
+"In 1370, the king of Denmark signed a peace treaty that handed control of his own coastal fortresses to his enemy for 15 years. The enemy was not a rival kingdom. It was a coalition of merchant towns with no ruler, no permanent army, no treasury of its own and no founding charter. Historians call it the Hanseatic League. At its peak it linked roughly 200 towns and controlled the flow of grain, fish, furs, timber and cloth across northern Europe."
+],
+"rest": [
+"A League Built From the Bottom Up",
+"From London to Novgorod",
+"Power Without a State",
+"Why It Faded, and What It Left"
+]
+},
+{
+"id": "220e8b1e-950f-4963-88d6-ab5f9b3a6c57",
+"slug": "grahams-number-is-too-big-for-the-universe-yet-perfectly-220e8b1e",
+"date": "2026-12-08",
+"category": "mathematics",
+"label": "Mathematics",
+"headline": "Graham's Number Is Too Big for the Universe, Yet Perfectly Exact",
+"hook": "There is a whole number so large that writing it out would collapse your head into a black hole, and mathematicians know exactly what its last digit is.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Hubble_ultra_deep_field_high_rez_edit1.jpg/960px-Hubble_ultra_deep_field_high_rez_edit1.jpg",
+"caption": null,
+"credit": "NASA and the European Space Agency. Edited by Noodle snacks, Public domain",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Hubble_ultra_deep_field_high_rez_edit1.jpg",
+"opening": [
+"In 1971, mathematicians Ronald Graham and Bruce Rothschild published a proof containing an upper bound for a puzzle about colored cubes. The bound was a number so enormous that, if you tried to store its decimal digits one per particle, the observable universe would run out of room long before you finished. Yet it is not infinity, not a vague \"very large,\" but one specific whole number, as definite as 7."
+],
+"rest": [
+"A puzzle about coloring lines",
+"Arrows on arrows",
+"Too big to see, easy to pin down",
+"Shrinking the answer"
+]
+},
+{
+"id": "f99bc6d0-5c7b-4cd0-8984-7b9eece87b55",
+"slug": "the-silent-choreography-strangers-perform-in-every-elevator-f99bc6d0",
+"date": "2026-12-08",
+"category": "sociology",
+"label": "Sociology",
+"headline": "The Silent Choreography Strangers Perform in Every Elevator",
+"hook": "Within seconds of the doors closing, a car full of strangers arranges itself as predictably as the spots on a die, and almost nobody notices they're doing it.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Spalding_Building%2C_Portland%2C_Oregon_%282012%29_-_15.JPG/960px-Spalding_Building%2C_Portland%2C_Oregon_%282012%29_-_15.JPG",
+"caption": null,
+"credit": "Another Believer, CC BY-SA 3.0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Spalding_Building%2C_Portland%2C_Oregon_%282012%29_-_15.JPG",
+"opening": [
+"Watch an elevator fill up and you'll see the same pattern almost everywhere. The first passenger takes a corner or a spot near the buttons. The second takes the diagonal corner. The third and fourth claim the remaining corners, and the fifth stands in the middle. Each newcomer slots into whatever gap keeps them farthest from everyone else, then turns to face the door. Nobody discusses it. Nobody has to."
+],
+"rest": [
+"The invisible bubble",
+"A rule we'll follow off a cliff",
+"Wired into the brain"
+]
+},
+{
+"id": "6be82d19-cf75-4a0e-b14b-fcb0476a5fcf",
+"slug": "inside-your-hard-drive-a-head-flies-closer-than-a-virus-is-6be82d19",
+"date": "2026-12-08",
+"category": "technology",
+"label": "Technology",
+"headline": "Inside Your Hard Drive, a Head Flies Closer Than a Virus Is Wide",
+"hook": "The read head in a modern hard drive skims over a platter moving at about 70 miles per hour, held up by a cushion of air just a few nanometers thick, a gap smaller than most viruses.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Seagate_ST33232A_hard_disk_head_and_platters_detail.jpg/960px-Seagate_ST33232A_hard_disk_head_and_platters_detail.jpg",
+"caption": null,
+"credit": "Eric Gaba (Sting - fr:Sting) This image was created with CombineZP by 23 ( It wa, CC BY-SA 3.0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Seagate_ST33232A_hard_disk_head_and_platters_detail.jpg",
+"opening": [
+"Open up an ordinary desktop hard drive and you find something that looks almost crude: a few shiny disks, a swinging metal arm, a magnet. The crudeness is misleading. That arm carries a slider about the size of a grain of sand, and it rides over the spinning disk at a height of roughly 3 to 5 nanometers. A human hair is about 70,000 nanometers across. If the gap were scaled up to a hair's width, the hair would be taller than a 10-story building.",
+"The head never touches the platter while it works. It flies. Getting it to do that reliably billions of times over, in drives that cost less than a dinner out, is one of the quieter triumphs of 20th-century engineering."
+],
+"rest": [
+"A plane over a runway",
+"Why fly so low?",
+"Reading magnetism a few atoms at a time",
+"Keeping the gap without a crash",
+"Helium, lasers and the road ahead"
+]
+},
 {
 "id": "a3cae604-7507-44a3-ae5f-da2ffd943831",
 "slug": "the-roman-dome-that-modern-engineers-still-cant-quite-beat-a3cae604",
