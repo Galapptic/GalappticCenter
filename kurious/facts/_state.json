@@ -1260,9 +1260,176 @@
 "220e8b1e-950f-4963-88d6-ab5f9b3a6c57",
 "f99bc6d0-5c7b-4cd0-8984-7b9eece87b55",
 "6be82d19-cf75-4a0e-b14b-fcb0476a5fcf"
+],
+"2026-12-09": [
+"84725c3c-7f42-4471-b2aa-5483ffe92eeb",
+"4b9f1180-69ab-49df-9fa1-982250d216f5",
+"02e5d8fd-0e40-48cc-81a1-7e5a0049cc0c",
+"5a82a9a7-ac14-4b19-bdf1-ef1dbca90afd",
+"ba67496b-9acb-4e09-9507-bfca88e3c0a5",
+"07020cef-2193-4499-ab33-40166fbefda6",
+"860bc11b-afbe-493e-96e8-20631704f44c"
 ]
 },
 "facts": [
+{
+"id": "84725c3c-7f42-4471-b2aa-5483ffe92eeb",
+"slug": "how-lego-nearly-went-broke-and-rebuilt-itself-brick-by-brick-84725c3c",
+"date": "2026-12-09",
+"category": "business",
+"label": "Business & Brands",
+"headline": "How Lego Nearly Went Broke and Rebuilt Itself Brick by Brick",
+"hook": "In 2003 the world's most beloved toy company was losing money so fast it might not have survived, and it was saved by doing less.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Jorgen_Knudstorp.JPG/960px-Jorgen_Knudstorp.JPG",
+"caption": null,
+"credit": "Hidden Isomorph, CC BY-SA 3.0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Jorgen_Knudstorp.JPG",
+"opening": [
+"By the end of 2003, Lego was in serious trouble. Sales had dropped by roughly a quarter in a single year, and the Danish company posted a pre-tax loss of about 1.4 billion kroner. Losses kept mounting in 2004. Insiders later admitted that the family-owned firm from Billund, maker of the plastic brick since 1958, was close to running out of cash."
+],
+"rest": [
+"Too Many Ideas",
+"The Outsider Who Cut Back",
+"Back to the Brick"
+]
+},
+{
+"id": "4b9f1180-69ab-49df-9fa1-982250d216f5",
+"slug": "the-acid-that-eats-glass-and-builds-computer-chips-4b9f1180",
+"date": "2026-12-09",
+"category": "chemistry",
+"label": "Chemistry",
+"headline": "The Acid That Eats Glass and Builds Computer Chips",
+"hook": "Hydrogen fluoride chews through glass so readily that chemists once had to keep it in bottles lined with wax, and today it helps carve the circuits inside your phone.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Hydrogen_fluoride.JPG/960px-Hydrogen_fluoride.JPG",
+"caption": null,
+"credit": "User:Dorgan, CC BY-SA 3.0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Hydrogen_fluoride.JPG",
+"opening": [
+"Most acids are kept in glass because glass shrugs them off. Hydrogen fluoride is the exception. Dissolved in water as hydrofluoric acid, it attacks silicon dioxide, the main ingredient of glass, and breaks it apart into silicon tetrafluoride gas and water. A glass bottle filled with it slowly becomes part of the reaction."
+],
+"rest": [
+"Wax, Lead and Plastic",
+"From Art Glass to Microchips"
+]
+},
+{
+"id": "5a82a9a7-ac14-4b19-bdf1-ef1dbca90afd",
+"slug": "dinosaur-parents-sat-on-their-nests-like-giant-chickens-5a82a9a7",
+"date": "2026-12-09",
+"category": "paleontology",
+"label": "Dinosaurs & Fossils",
+"headline": "Dinosaur Parents Sat on Their Nests Like Giant Chickens",
+"hook": "In the Gobi Desert, paleontologists found a feathered dinosaur frozen in the act of brooding its eggs, arms spread over the clutch, 75 million years after a sandstorm buried it.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Citipati_AMNH.jpg/960px-Citipati_AMNH.jpg",
+"caption": null,
+"credit": "Jonathan Chen, CC BY-SA 4.0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Citipati_AMNH.jpg",
+"opening": [
+"In 1993, an expedition from the American Museum of Natural History working at Ukhaa Tolgod in Mongolia's Gobi Desert uncovered a skeleton crouched on a ring of elongated eggs. Its legs were tucked beneath it and its arms swept back around the nest's edge. The pose was unmistakable to anyone who has watched a hen settle onto a clutch. The animal was Citipati, an oviraptorosaur about the size of an emu, and it had died guarding its eggs."
+],
+"rest": [
+"A reputation reversed",
+"Reading the nest"
+]
+},
+{
+"id": "02e5d8fd-0e40-48cc-81a1-7e5a0049cc0c",
+"slug": "the-sunday-night-nixon-cut-the-dollar-loose-from-gold-02e5d8fd",
+"date": "2026-12-09",
+"category": "economics",
+"label": "Economics",
+"headline": "The Sunday Night Nixon Cut the Dollar Loose From Gold",
+"hook": "On August 15, 1971, a president interrupted Bonanza to announce a change that quietly turned every dollar, euro and yen on Earth into a promise backed by nothing you can hold.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Richard_Nixon_presidential_portrait_%282%29.jpg/960px-Richard_Nixon_presidential_portrait_%282%29.jpg",
+"caption": null,
+"credit": "Department of Defense. Department of the Army. Office of the Deputy Chief of Sta, Public domain",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Richard_Nixon_presidential_portrait_%282%29.jpg",
+"opening": [
+"At 9 p.m. Eastern on Sunday, August 15, 1971, Richard Nixon preempted the most popular show on American television, the western Bonanza, to speak for about 18 minutes. Most viewers heard the parts about a 90-day freeze on wages and prices and a 10 percent tax on imports. The sentence that mattered most was drier: he had directed the Treasury to \"suspend temporarily the convertibility of the American dollar into gold.\"",
+"The suspension was never lifted. Since that night, no major currency has been tied to gold or any other physical thing. The money in your wallet and your bank account is worth something because people expect it to be, and because central banks promise to keep it that way."
+],
+"rest": [
+"A promise made in New Hampshire",
+"More dollars than gold",
+"The weekend at Camp David",
+"From \"temporary\" to permanent",
+"What backs money now"
+]
+},
+{
+"id": "ba67496b-9acb-4e09-9507-bfca88e3c0a5",
+"slug": "the-ship-that-became-two-ships-and-the-puzzle-that-wont-sink-ba67496b",
+"date": "2026-12-09",
+"category": "philosophy",
+"label": "Philosophy",
+"headline": "The Ship That Became Two Ships, and the Puzzle That Won't Sink",
+"hook": "Swap out every plank of a ship and it is arguably still the same ship, until someone builds a second vessel from the discarded wood and both have a claim to the name.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Greek_Galleys.jpg/960px-Greek_Galleys.jpg",
+"caption": null,
+"credit": "Tungsten, Public domain",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Greek_Galleys.jpg",
+"opening": [
+"Around 100 CE, the Greek biographer Plutarch recorded a curious fact about Athens. The ship that the hero Theseus had sailed home from Crete, after killing the Minotaur, was still being kept in the harbor centuries later. The Athenians preserved it for an annual sacred voyage to the island of Delos, and as its timbers rotted they pulled them out and fitted new ones in their place.",
+"Plutarch noted that the ship had become a standing example for philosophers arguing about growth and change. One side said it was plainly the same ship. The other said it was not. Nearly two thousand years later, nobody has settled the matter."
+],
+"rest": [
+"A boat made of replacements",
+"Hobbes builds a second ship",
+"How philosophers try to answer",
+"Why it is really about you"
+]
+},
+{
+"id": "07020cef-2193-4499-ab33-40166fbefda6",
+"slug": "every-arrow-you-shoot-has-to-bend-around-the-bow-07020cef",
+"date": "2026-12-09",
+"category": "sports",
+"label": "Sports & Athletics",
+"headline": "Every Arrow You Shoot Has to Bend Around the Bow",
+"hook": "An arrow aimed straight at a target from a traditional bow would miss, so archers choose arrows that flex sideways and swim around the bow mid-launch.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/ArcheryGermanyEarly1980s-2.jpg/960px-ArcheryGermanyEarly1980s-2.jpg",
+"caption": null,
+"credit": "derivative work: Saibo (Δ) Image-ArcheryGermanyEarly1980s-OriginalScan.jpg: RX-G, CC BY-SA 3.0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:ArcheryGermanyEarly1980s-2.jpg",
+"opening": [
+"Look closely at a traditional bow at full draw and something seems wrong. The arrow rests against the side of the handle, not through its middle. Its rear sits on the string, which is centered on the bow, and its tip sits off to one side. So the arrow points slightly away from where the archer is looking. Yet when the string is released, the arrow flies to the spot the archer was aiming at. Archers call this the archer's paradox."
+],
+"rest": [
+"An Arrow That Swims",
+"Caught on Camera",
+"Matching the Bend to the Bow",
+"Where the Margins Are Tiny"
+]
+},
+{
+"id": "860bc11b-afbe-493e-96e8-20631704f44c",
+"slug": "how-two-tilted-mirrors-let-submarines-spy-from-below-the-860bc11b",
+"date": "2026-12-09",
+"category": "technology",
+"label": "Technology",
+"headline": "How Two Tilted Mirrors Let Submarines Spy From Below the Waves",
+"hook": "A submarine captain sees ships on the horizon through a tube barely wider than a fist, thanks to two pieces of glass set at exactly 45 degrees.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Simon.Lake.jpg/960px-Simon.Lake.jpg",
+"caption": null,
+"credit": "Unknown authorUnknown author, Public domain",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Simon.Lake.jpg",
+"opening": [
+"A submerged submarine is nearly blind. Seawater swallows light quickly, and even in clear water a crew can see only a few dozen feet. Yet for most of the 20th century, captains hunted ships on the horizon while their hulls stayed hidden beneath the surface. They did it with a periscope, a thin vertical tube that carries an image down through as much as 60 feet (18 m) of steel and water."
+],
+"rest": [
+"The Trick of the Tilted Glass",
+"From Workshop to Warship",
+"Seeing Without Being Seen"
+]
+},
 {
 "id": "2e5a3632-1085-4238-956a-b200d6cef170",
 "slug": "the-seashell-that-bought-slaves-salt-and-empires-2e5a3632",
