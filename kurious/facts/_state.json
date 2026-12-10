@@ -1269,9 +1269,178 @@
 "ba67496b-9acb-4e09-9507-bfca88e3c0a5",
 "07020cef-2193-4499-ab33-40166fbefda6",
 "860bc11b-afbe-493e-96e8-20631704f44c"
+],
+"2026-12-10": [
+"225953b1-7a12-4a7d-b611-d108c4e6d906",
+"af4720f4-9a2a-4752-bdca-57d4b2f6a31a",
+"b3e299e2-210d-4610-b904-af598f3c594e",
+"d7335869-a0bb-45d4-85c6-d45c417ae34d",
+"f8c190d6-0c4a-447f-b626-bc0531e59e83",
+"b096ac58-b4c1-46e2-8f8a-9a1500397b66",
+"bd8a4562-3812-4b85-badc-1ea2774f4adc"
 ]
 },
 "facts": [
+{
+"id": "225953b1-7a12-4a7d-b611-d108c4e6d906",
+"slug": "japans-wooden-temples-survive-earthquakes-by-learning-to-225953b1",
+"date": "2026-12-10",
+"category": "artsculture",
+"label": "Arts & Culture",
+"headline": "Japan's Wooden Temples Survive Earthquakes by Learning to Sway",
+"hook": "Some of the oldest wooden buildings on Earth stand in one of its most earthquake-prone countries, and they have lasted 1,300 years largely because their joints are allowed to move.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Sh%C5%8Dtoku_Taishi_Sh%C5%8Dmanky%C5%8D_K%C5%8Dsan.jpg/960px-Sh%C5%8Dtoku_Taishi_Sh%C5%8Dmanky%C5%8D_K%C5%8Dsan.jpg",
+"caption": null,
+"credit": "Unknown authorUnknown author, Public domain",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Sh%C5%8Dtoku_Taishi_Sh%C5%8Dmanky%C5%8D_K%C5%8Dsan.jpg",
+"opening": [
+"Near the town of Ikaruga, in Nara Prefecture, a five-story pagoda has stood since about the year 700. It has outlasted wars, typhoons, and hundreds of earthquakes in a country that sits on four colliding tectonic plates. Its builders had no steel, no concrete, and no engineering formulas. What they had was a deep knowledge of wood and a sophisticated system of interlocking joints.",
+"Japanese temple carpentry is often described as building without nails. That is not quite literal. Hand-forged iron nails do appear in old temples, mostly to fasten floorboards, roof boards, and trim. The structural frame is different. Its posts, beams, and brackets are cut so precisely that they lock together and carry the load on their own. The joints can also shift slightly under stress, and that flexibility is a large part of the reason these buildings are still standing."
+],
+"rest": [
+"The Oldest Wooden Buildings in the World",
+"Joints Instead of Fasteners",
+"The Pagoda That Dances",
+"Reading the Tree",
+"A Craft Kept Alive by Rebuilding"
+]
+},
+{
+"id": "af4720f4-9a2a-4752-bdca-57d4b2f6a31a",
+"slug": "the-beetle-that-fires-boiling-chemical-spray-at-its-enemies-af4720f4",
+"date": "2026-12-10",
+"category": "biology",
+"label": "Biology",
+"headline": "The Beetle That Fires Boiling Chemical Spray at Its Enemies",
+"hook": "When a bombardier beetle is attacked, it detonates a chemical explosion inside its own body and sprays the result, at the boiling point of water, with pinpoint aim.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Brachinus_spPCCA20060328-2821B.jpg/960px-Brachinus_spPCCA20060328-2821B.jpg",
+"caption": null,
+"credit": "Patrick Coin (Patrick Coin), CC BY-SA 2.5",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Brachinus_spPCCA20060328-2821B.jpg",
+"opening": [
+"A frog that snaps up a bombardier beetle often spits it right back out. The reason is a scalding blast of chemicals, fired from the beetle's rear at about 212°F (100°C). More than 500 species of these ground beetles, found on every continent except Antarctica, carry this weapon."
+],
+"rest": [
+"A chemistry set in the abdomen",
+"Aim and fire"
+]
+},
+{
+"id": "b096ac58-b4c1-46e2-8f8a-9a1500397b66",
+"slug": "dinosaur-eggs-reveal-babies-curled-inside-and-parents-b096ac58",
+"date": "2026-12-10",
+"category": "paleontology",
+"label": "Dinosaurs & Fossils",
+"headline": "Dinosaur Eggs Reveal Babies Curled Inside and Parents Sitting on Top",
+"hook": "A 66-million-year-old egg from China holds a baby dinosaur tucked in the exact posture a chick takes just before it hatches, and nearby fossils show adults that died sitting on their nests.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Citipati_AMNH.jpg/960px-Citipati_AMNH.jpg",
+"caption": null,
+"credit": "Jonathan Chen, CC BY-SA 4.0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Citipati_AMNH.jpg",
+"opening": [
+"In 2000, the director of a stone company in Ganzhou, in southern China's Jiangxi Province, bought a block of rock holding a fossilized egg. It sat in a warehouse for more than a decade. When the Yingliang Stone Nature History Museum finally had it prepared, technicians found a complete baby dinosaur inside, head tucked beneath its body, back curled along the shell. Published in 2021 and nicknamed Baby Yingliang, it is one of the best-preserved dinosaur embryos ever found.",
+"Its pose was the surprise. Baby Yingliang, an oviraptorosaur about 10.6 inches (27 cm) long, lies in the position that bird embryos take in the final days before hatching, called tucking. Modern chicks use it to steady the head as they peck through the shell. Seeing it in a dinosaur suggested that this hatching behavior began long before birds existed."
+],
+"rest": [
+"The dinosaur wrongly accused of theft",
+"Big Mama and the brooding pose",
+"Who was sitting on the eggs?",
+"Not every dinosaur sat"
+]
+},
+{
+"id": "b3e299e2-210d-4610-b904-af598f3c594e",
+"slug": "how-foreign-kings-cracked-hieroglyphs-and-a-church-kept-b3e299e2",
+"date": "2026-12-10",
+"category": "language",
+"label": "Language",
+"headline": "How Foreign Kings Cracked Hieroglyphs and a Church Kept Egyptian Alive",
+"hook": "The key to reading the pharaohs' script turned out to be the names of their Greek conquerors, and the language itself never fully died: it is still chanted in Egyptian churches today.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Thomas_Young_by_Briggs_cropped.jpg/960px-Thomas_Young_by_Briggs_cropped.jpg",
+"caption": null,
+"credit": "Henry Perronet Briggs, CC BY-SA 4.0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Thomas_Young_by_Briggs_cropped.jpg",
+"opening": [
+"For roughly 1,400 years, nobody on Earth could read an Egyptian hieroglyph. The last known inscription was carved on August 24, 394 CE, at the temple of Philae near Aswan. Within a few generations the script that had recorded pharaohs, gods and grain accounts for more than three millennia became a beautiful mystery. Medieval and Renaissance scholars decided the signs must be mystical symbols, each one hiding a philosophical idea. They were wrong, and proving it took a broken slab of granite and a handful of foreign names."
+],
+"rest": [
+"A stone in three scripts",
+"Royal names in rings",
+"The secret weapon was a living church",
+"Dead in the street, alive at the altar"
+]
+},
+{
+"id": "d7335869-a0bb-45d4-85c6-d45c417ae34d",
+"slug": "the-1710-law-that-gave-writers-ownership-of-their-words-d7335869",
+"date": "2026-12-10",
+"category": "law",
+"label": "Law & Justice",
+"headline": "The 1710 Law That Gave Writers Ownership of Their Words",
+"hook": "Before 1710, the people who legally owned a book's text forever were not its authors but the London printers who sold it, until a short British statute flipped that around.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Palace_of_Westminster_as_seen_from_Westminster_Bridge.jpg/960px-Palace_of_Westminster_as_seen_from_Westminster_Bridge.jpg",
+"caption": null,
+"credit": "ThatsTheBoss, CC0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Palace_of_Westminster_as_seen_from_Westminster_Bridge.jpg",
+"opening": [
+"For more than 150 years, English publishing was a closed shop. The Stationers' Company, a London guild chartered in 1557, kept a register of titles, and whichever member entered a book owned the right to print it indefinitely. Authors sold a manuscript once and earned nothing more. The system doubled as censorship: the Crown let the guild police printing in exchange for its monopoly."
+],
+"rest": [
+"A Law Written for Learning",
+"Its American Echo"
+]
+},
+{
+"id": "f8c190d6-0c4a-447f-b626-bc0531e59e83",
+"slug": "when-surgeons-raced-the-clock-because-patients-felt-every-f8c190d6",
+"date": "2026-12-10",
+"category": "medicine",
+"label": "Medicine",
+"headline": "When Surgeons Raced the Clock Because Patients Felt Every Cut",
+"hook": "Robert Liston could take off a leg in under three minutes, and in an age without anesthesia, that speed was the kindest thing a surgeon could offer.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Flickr_-_The_U.S._Army_-_U.S._Army_World_Class_Athlete_Program_Paralympic.jpg/960px-Flickr_-_The_U.S._Army_-_U.S._Army_World_Class_Athlete_Program_Paralympic.jpg",
+"caption": null,
+"credit": "The U.S. Army, Public domain",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Flickr_-_The_U.S._Army_-_U.S._Army_World_Class_Athlete_Program_Paralympic.jpg",
+"opening": [
+"For most of human history, surgery meant being awake for all of it. Patients were strapped to wooden tables or pinned by assistants, sometimes after a slug of brandy or a dose of opium, which dulled almost nothing. Surgeons knew the pain could kill through shock, so they learned to work fast. In early 19th-century London, the fastest knife in the city drew crowds."
+],
+"rest": [
+"The theater of pain",
+"The fastest knife in the West End",
+"The day the screaming stopped",
+"Slower, and better"
+]
+},
+{
+"id": "bd8a4562-3812-4b85-badc-1ea2774f4adc",
+"slug": "the-2-300-year-old-dream-that-still-unsettles-philosophers-bd8a4562",
+"date": "2026-12-10",
+"category": "philosophy",
+"label": "Philosophy",
+"headline": "The 2,300-Year-Old Dream That Still Unsettles Philosophers",
+"hook": "A Chinese thinker woke from a nap and asked a question no one has managed to answer since: how do you know you're not the butterfly?",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Fesoj_-_Papilio_machaon_%28by%29.jpg/960px-Fesoj_-_Papilio_machaon_%28by%29.jpg",
+"caption": null,
+"credit": "fesoj, CC BY 2.0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Fesoj_-_Papilio_machaon_%28by%29.jpg",
+"opening": [
+"Sometime in the 4th century BCE, in the Warring States period of China, a minor official named Zhuang Zhou fell asleep and dreamed he was a butterfly, flitting about happily, with no idea he was Zhou. Then he woke up, solidly himself again. He was left with a question he never resolved: was he a man who had dreamed of being a butterfly, or a butterfly now dreaming of being a man?",
+"The story takes up only a few lines. It closes the second chapter of the Zhuangzi, a book of parables, jokes and arguments attributed to Zhuang Zhou, who lived roughly from 369 to 286 BCE. It has become one of the most quoted passages in Chinese literature."
+],
+"rest": [
+"A Daoist Who Laughed at Certainty",
+"What the Dream Actually Argues",
+"Still Fluttering"
+]
+},
 {
 "id": "84725c3c-7f42-4471-b2aa-5483ffe92eeb",
 "slug": "how-lego-nearly-went-broke-and-rebuilt-itself-brick-by-brick-84725c3c",
