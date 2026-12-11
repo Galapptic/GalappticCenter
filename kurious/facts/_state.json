@@ -1278,9 +1278,180 @@
 "f8c190d6-0c4a-447f-b626-bc0531e59e83",
 "b096ac58-b4c1-46e2-8f8a-9a1500397b66",
 "bd8a4562-3812-4b85-badc-1ea2774f4adc"
+],
+"2026-12-11": [
+"c385d026-1b5b-4a0f-99fe-29b7d63acd1d",
+"c1014fb4-c045-4662-a223-ad6bb9bf945c",
+"3155a94a-ec72-48de-894b-bb7a30c52dd4",
+"219e4022-9c9d-4444-8b3a-447f9fc07fdf",
+"87229b32-1b8d-4a19-8a21-b791d7d5aeaf",
+"c7c98d7c-a0df-4031-bdf7-9bbe398f2e55",
+"dcd9d859-3dd4-4606-9bf8-3639b79108b3"
 ]
 },
 "facts": [
+{
+"id": "c385d026-1b5b-4a0f-99fe-29b7d63acd1d",
+"slug": "how-ancient-persians-kept-ice-frozen-through-the-desert-c385d026",
+"date": "2026-12-11",
+"category": "history",
+"label": "History",
+"headline": "How Ancient Persians Kept Ice Frozen Through the Desert Summer",
+"hook": "In deserts where summer air tops 104°F (40°C), Persian villagers ate ice in August, with no electricity and no refrigerant, using nothing but mud, shade, and wind.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/%D8%B4%D9%87%D8%B1_%D9%82%D8%AF%DB%8C%D9%85%DB%8C_%D9%85%DB%8C%D8%A8%D8%AF.jpg/960px-%D8%B4%D9%87%D8%B1_%D9%82%D8%AF%DB%8C%D9%85%DB%8C_%D9%85%DB%8C%D8%A8%D8%AF.jpg",
+"caption": null,
+"credit": "Hesamkhandan, CC BY-SA 4.0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:%D8%B4%D9%87%D8%B1_%D9%82%D8%AF%DB%8C%D9%85%DB%8C_%D9%85%DB%8C%D8%A8%D8%AF.jpg",
+"opening": [
+"Across the dry plateau of central Iran, cone-shaped mud domes rise out of the desert like oversized beehives. Some stand more than 60 feet (18 m) tall. They are yakhchāls, Persian for \"ice pits,\" and for centuries they did something that still sounds impossible: they made ice in winter and kept it frozen through summers that regularly pass 104°F (40°C).",
+"The idea is old. A Persian clay tablet from around 400 BCE records ice being delivered to the royal court, and by the time of the Safavid dynasty in the 1500s and 1600s, ice houses were common features of towns and caravan routes. Hundreds once dotted Iran. Roughly 129 are still standing today, most of them in the provinces of Yazd, Kerman, and Semnan."
+],
+"rest": [
+"Making ice under a desert sky",
+"A refrigerator made of mud",
+"Catching the wind",
+"Ice for sherbet and ice for everyone",
+"Why they still matter"
+]
+},
+{
+"id": "c1014fb4-c045-4662-a223-ad6bb9bf945c",
+"slug": "a-17th-century-bone-cooker-helped-open-the-age-of-steam-c1014fb4",
+"date": "2026-12-11",
+"category": "inventions",
+"label": "Inventions",
+"headline": "A 17th-Century Bone Cooker Helped Open the Age of Steam",
+"hook": "The ancestor of your Instant Pot was built to turn beef bones into jelly, and its safety valve ended up inside the steam engine.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/The_Shannon_Portrait_of_the_Hon_Robert_Boyle.jpg/960px-The_Shannon_Portrait_of_the_Hon_Robert_Boyle.jpg",
+"caption": null,
+"credit": "Johann Kerseboom, Public domain",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:The_Shannon_Portrait_of_the_Hon_Robert_Boyle.jpg",
+"opening": [
+"In 1679, the French physicist Denis Papin showed London's Royal Society a heavy iron pot with a lid clamped tight. He called it a \"steam digester.\" Its purpose was humble: to make old, tough bones soft enough to eat. Sealed in, the steam could not escape, so pressure built up and the water's boiling point rose well above 212°F (100°C). At those temperatures, bones broke down into a nourishing jelly within hours.",
+"Papin had trained as a doctor and worked as an assistant to Robert Boyle, the chemist who studied how gases behave under pressure. He pitched the digester as a cheap way to feed the poor. He served a dinner cooked in it to Royal Society members, and the diarist John Evelyn reported that even the bones were edible."
+],
+"rest": [
+"The Valve That Mattered"
+]
+},
+{
+"id": "3155a94a-ec72-48de-894b-bb7a30c52dd4",
+"slug": "milton-invented-pandemonium-as-the-capital-city-of-hell-3155a94a",
+"date": "2026-12-11",
+"category": "language",
+"label": "Language",
+"headline": "Milton Invented Pandemonium as the Capital City of Hell",
+"hook": "Every time you call a chaotic room \"pandemonium,\" you're naming a demon metropolis that John Milton made up in 1667.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/John-milton.jpg/960px-John-milton.jpg",
+"caption": null,
+"credit": "anonymous, Public domain",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:John-milton.jpg",
+"opening": [
+"Before 1667, the word \"pandemonium\" did not exist. John Milton built it for Book I of Paradise Lost, his 10,000-line epic about the fall of Satan and of humankind. In the poem, the rebel angels have just been hurled out of Heaven into a burning lake. To regroup, they raise a palace that serves as the seat of their new kingdom, and Milton needed a name for it."
+],
+"rest": [
+"A word made from Greek parts",
+"From hell's capital to a noisy room",
+"Milton's other gifts to English"
+]
+},
+{
+"id": "219e4022-9c9d-4444-8b3a-447f9fc07fdf",
+"slug": "the-violin-that-grew-a-trumpet-horn-to-get-on-record-219e4022",
+"date": "2026-12-11",
+"category": "music",
+"label": "Music",
+"headline": "The Violin That Grew a Trumpet Horn to Get on Record",
+"hook": "Early recording studios had a violin problem, and the fix was to tear off the instrument's wooden body and bolt on a metal horn.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Viol%C3%AD_de_botzina%2C_MDMB_1120%2C_Museu_de_la_M%C3%BAsica_de_Barcelona.JPG/960px-Viol%C3%AD_de_botzina%2C_MDMB_1120%2C_Museu_de_la_M%C3%BAsica_de_Barcelona.JPG",
+"caption": null,
+"credit": "Sara Guasteví, CC BY-SA 3.0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Viol%C3%AD_de_botzina%2C_MDMB_1120%2C_Museu_de_la_M%C3%BAsica_de_Barcelona.JPG",
+"opening": [
+"Around 1900, recording music meant playing into a horn. There were no microphones and no electricity in the process. Sound waves traveled down a large cone, shook a thin diaphragm, and pushed a stylus that cut a groove into wax. Brass instruments and loud singers came through vividly. Violins came through as a faint, scratchy whisper.",
+"The violin's sound spreads out from its wooden body in every direction, and only a small share of it ever reached the recording horn. Studios tried crowding players right up to the cone, but a string section still struggled to hold its own against a cornet."
+],
+"rest": [
+"An engineer's solution",
+"A tinny, nasal voice",
+"Where the horn still sings"
+]
+},
+{
+"id": "87229b32-1b8d-4a19-8a21-b791d7d5aeaf",
+"slug": "if-you-swap-your-body-or-your-memories-are-you-still-you-87229b32",
+"date": "2026-12-11",
+"category": "philosophy",
+"label": "Philosophy",
+"headline": "If You Swap Your Body or Your Memories, Are You Still You",
+"hook": "Philosophers have spent 2,500 years arguing over a rebuilt ship, yet they still cannot agree whether you would survive a brain transplant, a perfect copy, or the slow loss of your own memories.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Greek_Galleys.jpg/960px-Greek_Galleys.jpg",
+"caption": null,
+"credit": "Tungsten, Public domain",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Greek_Galleys.jpg",
+"opening": [
+"Around 75 AD, the Greek biographer Plutarch recorded a curious fact about Athens. The ship that the hero Theseus had sailed home from Crete was kept in the harbor for centuries. As each plank rotted, workers replaced it with new timber. Plutarch noted that philosophers used it as a standing example of a puzzle about growth: was it still the same ship once every original board was gone?",
+"The question sounds like a riddle about carpentry, but it hides a much more personal one. Almost every atom in your body has been swapped out since childhood. Your memories fade and get rewritten. So what, exactly, makes the person reading this the same person who learned to ride a bike decades ago?"
+],
+"rest": [
+"The ship that wouldn't sink",
+"Locke's prince and cobbler",
+"The flogged boy and the general",
+"Team body",
+"Parfit's teleporter",
+"Something deeper?"
+]
+},
+{
+"id": "c7c98d7c-a0df-4031-bdf7-9bbe398f2e55",
+"slug": "why-bismuth-crystals-grow-like-rainbow-staircases-c7c98d7c",
+"date": "2026-12-11",
+"category": "physics",
+"label": "Physics",
+"headline": "Why Bismuth Crystals Grow Like Rainbow Staircases",
+"hook": "Melt a pound of bismuth on a kitchen stove, let it cool, and you can pull out hollow, stair-stepped cubes that look engineered by a machinist.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Halit_%28NaCl%29_-_Kopalnia_soli_Wieliczka%2C_Polska.jpg/960px-Halit_%28NaCl%29_-_Kopalnia_soli_Wieliczka%2C_Polska.jpg",
+"caption": null,
+"credit": "Lech Darski, CC BY-SA 4.0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Halit_%28NaCl%29_-_Kopalnia_soli_Wieliczka%2C_Polska.jpg",
+"opening": [
+"Bismuth is a heavy, slightly pinkish metal that melts at just 520°F (271°C), low enough for a home stove. When a pot of it cools slowly, crystals form beneath the surface and grow into nested squares with walls that meet at near-perfect right angles. Each one looks like a tiny Aztec pyramid turned inside out."
+],
+"rest": [
+"Edges outrun faces",
+"Color without paint"
+]
+},
+{
+"id": "dcd9d859-3dd4-4606-9bf8-3639b79108b3",
+"slug": "why-a-golf-ball-flies-twice-as-far-with-hundreds-of-tiny-dcd9d859",
+"date": "2026-12-11",
+"category": "sports",
+"label": "Sports & Athletics",
+"headline": "Why a Golf Ball Flies Twice as Far With Hundreds of Tiny Dents",
+"hook": "Smash a perfectly smooth golf ball off the tee and it dies around 130 yards out, while the same swing on a dimpled ball carries it past 250, all because a few hundred shallow dents trick the air into letting go later.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Palaquium_gutta_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-099.jpg/960px-Palaquium_gutta_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-099.jpg",
+"caption": null,
+"credit": "Franz Eugen Köhler, Köhler's Medizinal-Pflanzen, Public domain",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Palaquium_gutta_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-099.jpg",
+"opening": [
+"A modern golf ball carries somewhere between 300 and 500 dimples, each only about a hundredth of an inch (0.25 mm) deep. They look decorative. They are the main reason a professional drive travels nearly 300 yards (274 m) instead of stalling out at roughly half that. Wind-tunnel and launch tests have consistently found that a smooth ball hit identically flies only about half as far as a dimpled one."
+],
+"rest": [
+"Golfers found it by accident",
+"The wake is the enemy",
+"The drag crisis, on purpose",
+"Lift, too",
+"Tuning the dents"
+]
+},
 {
 "id": "225953b1-7a12-4a7d-b611-d108c4e6d906",
 "slug": "japans-wooden-temples-survive-earthquakes-by-learning-to-225953b1",
