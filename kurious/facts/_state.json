@@ -1287,9 +1287,176 @@
 "87229b32-1b8d-4a19-8a21-b791d7d5aeaf",
 "c7c98d7c-a0df-4031-bdf7-9bbe398f2e55",
 "dcd9d859-3dd4-4606-9bf8-3639b79108b3"
+],
+"2026-12-12": [
+"a1105cb5-5140-47ea-8fa8-41587000ec6a",
+"b8b9ce9e-b6e6-4de8-93ac-ac937d17872b",
+"6ecc602c-8d6e-404c-b44c-11247757b083",
+"16a8c63e-3acd-46a7-9c4c-7f50697a3846",
+"e1c050fa-c18b-4db3-8e8a-3fa9acc2ba85",
+"a18a4475-cb23-4161-8ead-cebd2f8da4cf",
+"8a2e3aee-40bc-4e5e-a61c-99e73aad7a7d"
 ]
 },
 "facts": [
+{
+"id": "a1105cb5-5140-47ea-8fa8-41587000ec6a",
+"slug": "tic-tac-toe-is-a-solved-game-and-every-perfect-match-ends-a1105cb5",
+"date": "2026-12-12",
+"category": "games",
+"label": "Games & Puzzles",
+"headline": "Tic-Tac-Toe Is a Solved Game, and Every Perfect Match Ends in a Draw",
+"hook": "The game you played on napkins as a kid was mathematically finished decades ago: if neither player blunders, nobody can ever win.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/EDSAC_%2819%29.jpg/960px-EDSAC_%2819%29.jpg",
+"caption": null,
+"credit": "CC BY 2.0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:EDSAC_%2819%29.jpg",
+"opening": [
+"Tic-tac-toe looks too simple to study. Nine squares, two symbols, three in a row. Yet it holds a distinction that chess, for all its grandeur, does not: it is completely solved. Mathematicians have mapped every possible game, and the verdict is final. If both players make no mistakes, the game always ends in a draw. Every win in tic-tac-toe history happened because somebody slipped."
+],
+"rest": [
+"Small Enough to Count",
+"The Machines That Learned It",
+"What a Draw Teaches"
+]
+},
+{
+"id": "b8b9ce9e-b6e6-4de8-93ac-ac937d17872b",
+"slug": "the-island-that-got-rich-on-bird-droppings-then-lost-b8b9ce9e",
+"date": "2026-12-12",
+"category": "geography",
+"label": "Geography",
+"headline": "The Island That Got Rich on Bird Droppings, Then Lost Everything",
+"hook": "In the 1970s, one of the richest countries per person on Earth was an 8-square-mile island whose fortune came from ancient bird droppings, and it spent that fortune in barely a generation.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Pinnacles_after_secondary_mining_%2815410829361%29.jpg/960px-Pinnacles_after_secondary_mining_%2815410829361%29.jpg",
+"caption": null,
+"credit": "Sean Kelleher from Melbourne, Australia, CC BY-SA 2.0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Pinnacles_after_secondary_mining_%2815410829361%29.jpg",
+"opening": [
+"Nauru is the world's smallest island republic, a raised ring of coral just 8.1 square miles (21 square km) in area, sitting about 26 miles (42 km) south of the equator in the central Pacific. Fewer than 13,000 people live there. Yet in the mid-1970s, Nauruans had one of the highest incomes per person on the planet, by some estimates rivaling Saudi Arabia. The source of that wealth was rock: phosphate, built up over millions of years by seabirds."
+],
+"rest": [
+"A Fortune Laid Down by Birds",
+"Feeding Distant Farms",
+"Independence and the Boom",
+"When the Rock Ran Out",
+"A Warning in Miniature"
+]
+},
+{
+"id": "6ecc602c-8d6e-404c-b44c-11247757b083",
+"slug": "a-dog-walk-full-of-burrs-gives-the-world-velcro-6ecc602c",
+"date": "2026-12-12",
+"category": "inventions",
+"label": "Inventions",
+"headline": "A Dog Walk Full of Burrs Gives the World Velcro",
+"hook": "The fastener on your sneakers began as an annoyance: prickly seeds a Swiss engineer had to pick off his dog after a hunting trip.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Velcro_Hooks.jpg/960px-Velcro_Hooks.jpg",
+"caption": null,
+"credit": "Alexander Klink, CC BY 3.0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Velcro_Hooks.jpg",
+"opening": [
+"In 1941, Swiss engineer George de Mestral came home from a hunting trip in the Jura Mountains with his dog. Both of them were covered in burdock burrs. Most people would have just pulled them off. De Mestral put one under a microscope."
+],
+"rest": [
+"Hooks Meet Loops"
+]
+},
+{
+"id": "16a8c63e-3acd-46a7-9c4c-7f50697a3846",
+"slug": "the-congressman-who-proved-pythagoras-right-with-a-trapezoid-16a8c63e",
+"date": "2026-12-12",
+"category": "mathematics",
+"label": "Mathematics",
+"headline": "The Congressman Who Proved Pythagoras Right With a Trapezoid",
+"hook": "Five years before he became president, Congressman James Garfield found a fresh proof of a 2,500-year-old theorem and published it in a math journal.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Plimpton_322.jpg/960px-Plimpton_322.jpg",
+"caption": null,
+"credit": "author unknown, Public domain",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Plimpton_322.jpg",
+"opening": [
+"In 1876, while serving as a Republican congressman from Ohio, James A. Garfield published a short geometry proof in the New England Journal of Education. His subject was the Pythagorean theorem, which says that in a right triangle with legs a and b and hypotenuse c, a² + b² = c². The result was already ancient. Garfield's argument was new, and it was short enough to fit in a few lines of algebra.",
+"He joined a very large club. The Pythagorean theorem has probably been proved in more distinct ways than any other statement in mathematics. One collection lists 371 proofs, and people are still adding to it."
+],
+"rest": [
+"A Theorem Older Than Its Name",
+"Garfield's Trapezoid",
+"Why So Many Proofs?",
+"Teenagers Rewrite the Record",
+"Truth That Keeps Growing"
+]
+},
+{
+"id": "e1c050fa-c18b-4db3-8e8a-3fa9acc2ba85",
+"slug": "the-only-sea-on-earth-with-no-shore-e1c050fa",
+"date": "2026-12-12",
+"category": "ocean",
+"label": "Oceans",
+"headline": "The Only Sea on Earth With No Shore",
+"hook": "The Sargasso Sea covers about 2 million square miles of the Atlantic, yet you could sail straight into it without seeing a single landmark, because its borders are drawn entirely by moving water.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Sargassum_weeds_closeup.jpg/960px-Sargassum_weeds_closeup.jpg",
+"caption": null,
+"credit": "Unknown authorUnknown author, Public domain",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Sargassum_weeds_closeup.jpg",
+"opening": [
+"Every other sea on Earth is held in place by land. The Mediterranean has Europe and Africa, the Caribbean has its island arc, and the Red Sea has the deserts on either side. The Sargasso Sea has nothing. It sits in the North Atlantic, roughly between 20° and 35° north latitude, and it is bounded only by ocean currents. On a map its edges drift with the seasons."
+],
+"rest": [
+"A sea drawn by currents",
+"The floating forest",
+"Where eels are born"
+]
+},
+{
+"id": "a18a4475-cb23-4161-8ead-cebd2f8da4cf",
+"slug": "the-2-400-year-old-argument-that-you-can-never-cross-a-room-a18a4475",
+"date": "2026-12-12",
+"category": "philosophy",
+"label": "Philosophy",
+"headline": "The 2,400-Year-Old Argument That You Can Never Cross a Room",
+"hook": "Around 450 BCE, a Greek thinker proved that walking is impossible, and it took mathematicians until the 1800s to explain cleanly why he was wrong.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Aristotle_Altemps_Inv8575.jpg/960px-Aristotle_Altemps_Inv8575.jpg",
+"caption": null,
+"credit": "After Lysippos, Public domain",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Aristotle_Altemps_Inv8575.jpg",
+"opening": [
+"Zeno of Elea lived in a Greek colony on Italy's southwest coast around 490 to 430 BCE. He defended his teacher Parmenides, who claimed that change and motion are illusions. Zeno's weapon was a set of paradoxes so sharp that Aristotle recorded them a century later, which is the only reason we still have them."
+],
+"rest": [
+"Halfway, forever",
+"The math catches up"
+]
+},
+{
+"id": "8a2e3aee-40bc-4e5e-a61c-99e73aad7a7d",
+"slug": "why-a-spinning-top-refuses-to-fall-over-8a2e3aee",
+"date": "2026-12-12",
+"category": "physics",
+"label": "Physics",
+"headline": "Why a Spinning Top Refuses to Fall Over",
+"hook": "Gravity pulls a spinning top down, yet it swings sideways instead, and the same stubborn physics keeps airplanes level, steers the Hubble Space Telescope, and knows which way your phone is facing.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/A_tough_gang_of_Spinning_Tops_%28cropped%29.jpg/960px-A_tough_gang_of_Spinning_Tops_%28cropped%29.jpg",
+"caption": null,
+"credit": "Davidturnswood, CC BY-SA 3.0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:A_tough_gang_of_Spinning_Tops_%28cropped%29.jpg",
+"opening": [
+"Set a top on a table without spinning it and it topples at once. Spin it fast and something strange happens. The top leans, gravity tugs on it, and instead of falling it begins to trace a slow circle around the vertical, its axis sweeping out a cone. Gravity is still pulling down the whole time. The top answers by moving sideways.",
+"This sideways drift is called precession, and it is one of the least intuitive results in classical physics. It explains a child's toy, and it also explains why the axis of Earth wobbles, how ships once navigated without magnetic compasses, and how a smartphone knows you have tilted it."
+],
+"rest": [
+"The quantity that resists change",
+"Why sideways, not down",
+"Foucault's spinning wheel",
+"From cockpits to pockets"
+]
+},
 {
 "id": "c385d026-1b5b-4a0f-99fe-29b7d63acd1d",
 "slug": "how-ancient-persians-kept-ice-frozen-through-the-desert-c385d026",
