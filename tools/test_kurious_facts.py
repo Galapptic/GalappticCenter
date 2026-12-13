@@ -131,6 +131,21 @@ class Pages(unittest.TestCase):
                          ['teaser', 'teaser', 'teaser', 'own'])
         self.assertTrue(all(len(i) == 8 and i == i.lower() for i in k.STORIES))
 
+    def test_a_corrected_page_says_so_once_and_keeps_its_article(self):
+        old = k.entry_for(dict(TOPIC, id='670e7446-1'))
+        new = dict(old, id='355ba7c9-1', slug='newer-355ba7c9', headline='Not <Boiled>')
+        page = k.fact_page(old, [old], date(2026, 12, 13), [old], k.article_sections(TOPIC))
+        note = k.correction(old, {'355ba7c9': new})
+        fixed = k.with_correction(k.with_correction(page, note), note)      # every run sets it again
+        self.assertEqual(fixed.count('class="fix"'), 1)
+        self.assertIn('Hold Walls Down</h1>\n<aside class="fix">', fixed)
+        self.assertIn('href="/kurious/facts/newer-355ba7c9">Not &lt;Boiled&gt;</a>', fixed)
+        self.assertIn('SECRET body text.', fixed)
+        self.assertEqual(k.with_correction(fixed, ''), page)                # and taking it out leaves the page as it was
+        self.assertEqual(k.correction(new, {}), '')
+        self.assertIn('never boiled sand', k.correction(old, {}))
+        self.assertIn(".querySelector('.fix')", k.SCRIPT)
+
     def test_story_names(self):
         self.assertEqual(k.story_of({'id': 'x', 'subject': 'Graph theory K\u00f6nigsberg'}), 'seven bridges of konigsberg')
         self.assertEqual(k.story_of({'id': 'x', 'subject': ''}), '')

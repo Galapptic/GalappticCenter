@@ -6,7 +6,7 @@
   document.querySelectorAll('a[data-store]').forEach(function(a){
     a.href = 'https://apps.apple.com/app/apple-store/id6766752682?pt=128866802&ct=' + ct + '&mt=8';
   });
-  if (!challenge || !document.getElementById('ask')) return;
+  if (!challenge || !document.getElementById('ask') || document.querySelector('.fix')) return;
   document.body.classList.add('ask');
   document.querySelectorAll('#ask button').forEach(function(b){
     b.addEventListener('click', function(){

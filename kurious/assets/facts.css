@@ -39,6 +39,10 @@ font-weight:800;border-radius:999px;padding:13px 22px;font-size:1rem;border:0;cu
 .body ul{margin:0 0 20px 20px}
 .body li{font-family:"Source Serif 4",Georgia,serif;font-size:1.1rem;line-height:1.65;color:var(--t2);margin-bottom:8px}
 .body li::marker{color:var(--green-hi)}
+.fix{border-left:3px solid var(--yellow);background:var(--panel);border-radius:0 14px 14px 0;padding:14px 18px;margin:0 0 22px}
+.fix b{font-size:.75rem;letter-spacing:.06em;text-transform:uppercase;color:var(--yellow)}
+.fix p{font-size:.98rem;line-height:1.55;margin-top:6px}
+.fix a{font-weight:700}
 .crumbs{font-size:.85rem;font-weight:600;color:var(--t3);margin-bottom:14px}
 .crumbs a,.meta a{text-decoration:none}
 .crumbs a:hover,.meta a:hover{color:var(--t1)}

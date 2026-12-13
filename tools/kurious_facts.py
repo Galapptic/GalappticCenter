@@ -207,6 +207,24 @@ STORIES = {
     'e14c0b6a': 'stained glass',
 }
 
+# Old facts a newer one corrects (owner, 2026-12-13): the first 8 characters of the id -> (the newer one's, what it
+# corrects). The note is at the top of the old page, and a challenge link to it doesn't ask "True or false?". Say only
+# what the newer article says.
+CORRECTIONS = {
+    '670e7446': ('355ba7c9',
+        "Castle defenders never boiled sand. Sand doesn't even melt below about 3,100\u00b0F (1,700\u00b0C). What they could do "
+        'was heat it until it was scorching hot.'),
+    '72798205': ('58192ac2',
+        'This is mostly a myth. The idea traces back to a 1902 book, and a study of many castles found that stairs turning '
+        'the other way were common.'),
+    'e4b15e81': ('5015cb9f',
+        'There is almost no evidence that Roman soldiers were paid in salt. No surviving Roman text describes it, and they '
+        'were paid in coin. The word "salary" does come from the Latin word for salt.'),
+    'ef30b76b': ('55fc6b23',
+        "Window glass doesn't flow the way this article says. By one calculation, old cathedral glass would need far longer "
+        'than the age of the universe to sag noticeably.'),
+}
+
 # Each category's own page: (its address under /kurious/facts/, the word people search with: "Fun <word> facts",
 # what's in it). The intros name only things the facts themselves say.
 HUBS = {
@@ -537,6 +555,10 @@ font-weight:800;border-radius:999px;padding:13px 22px;font-size:1rem;border:0;cu
 .body ul{margin:0 0 20px 20px}
 .body li{font-family:"Source Serif 4",Georgia,serif;font-size:1.1rem;line-height:1.65;color:var(--t2);margin-bottom:8px}
 .body li::marker{color:var(--green-hi)}
+.fix{border-left:3px solid var(--yellow);background:var(--panel);border-radius:0 14px 14px 0;padding:14px 18px;margin:0 0 22px}
+.fix b{font-size:.75rem;letter-spacing:.06em;text-transform:uppercase;color:var(--yellow)}
+.fix p{font-size:.98rem;line-height:1.55;margin-top:6px}
+.fix a{font-weight:700}
 .crumbs{font-size:.85rem;font-weight:600;color:var(--t3);margin-bottom:14px}
 .crumbs a,.meta a{text-decoration:none}
 .crumbs a:hover,.meta a:hover{color:var(--t1)}
@@ -580,7 +602,7 @@ SCRIPT = """
   document.querySelectorAll('a[data-store]').forEach(function(a){
     a.href = 'https://apps.apple.com/app/apple-store/id%(app)s?pt=%(pt)s&ct=' + ct + '&mt=8';
   });
-  if (!challenge || !document.getElementById('ask')) return;
+  if (!challenge || !document.getElementById('ask') || document.querySelector('.fix')) return;
   document.body.classList.add('ask');
   document.querySelectorAll('#ask button').forEach(function(b){
     b.addEventListener('click', function(){
@@ -720,6 +742,21 @@ def main_pages(entries, full_days):
 def with_canonical(page, slug):
     return re.sub(r'<link rel="canonical" href="[^"]*">',
                   lambda _: f'<link rel="canonical" href="{SITE}{FACTS_PATH}/{slug}">', page, count=1)
+
+
+def correction(e, by_id):
+    """The note for a fact that a newer one corrects, or ''. by_id: the first 8 characters of an id -> the fact."""
+    if e['id'][:8].lower() not in CORRECTIONS:
+        return ''
+    newer, text = CORRECTIONS[e['id'][:8].lower()]
+    new = by_id.get(newer)
+    link = (f'<p>Read the newer article: <a href="{FACTS_PATH}/{new["slug"]}">{E(new["headline"])}</a></p>') if new else ''
+    return f'<aside class="fix"><b>Correction</b><p>{E(text)}</p>{link}</aside>'
+
+
+def with_correction(page, note):
+    page = re.sub(r'<aside class="fix">.*?</aside>\n', '', page, flags=re.S)
+    return page.replace('</h1>\n', f'</h1>\n{note}\n', 1) if note else page
 
 
 def fact_page(e, same_day, today, in_category=(), sections=None):
@@ -943,12 +980,14 @@ def run(root, today, rebuild_all=False, fetch=day_topics, log=print):
             page.write_text(fact_page(e, by_day[e['date']], today, by_category[e['category']], articles.get(e['id'])),
                             encoding='utf-8')
             written += 1
-    # Which page is the main one changes on older pages too, whose whole article isn't kept here: only that line is set
+    # The main page and the corrections change on older pages too, whose whole article isn't kept here: only those lines
+    # are set
     main, moved = main_pages(ordered, full_days), 0
+    by_id = {e['id'][:8].lower(): e for e in ordered}
     for e in ordered:
         page = facts / f'{e["slug"]}.html'
         was = page.read_text(encoding='utf-8')
-        now = with_canonical(was, main[e['id']])
+        now = with_correction(with_canonical(was, main[e['id']]), correction(e, by_id))
         if now != was:
             page.write_text(now, encoding='utf-8')
             moved += 1
@@ -970,7 +1009,7 @@ def run(root, today, rebuild_all=False, fetch=day_topics, log=print):
         'facts': [{k: e[k] for k in PUBLIC_KEYS} for e in ordered],
     }, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
     log(f'Wrote {written} page(s); {len(ordered)} facts in all; '
-        f'{sum(main[e["id"]] != e["slug"] for e in ordered)} point to a newer page ({moved} set now)')
+        f'{sum(main[e["id"]] != e["slug"] for e in ordered)} point to a newer page ({moved} page(s) updated)')
     return ordered
 
 
