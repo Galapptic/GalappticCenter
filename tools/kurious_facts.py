@@ -20,7 +20,8 @@ category. No ads (owner, 2026-12-12).
 
 The same story told again (owner, 2026-12-13): every page stays up, but the older ones name the newest one that shows
 its whole article as the main page (rel=canonical), and only main pages are in the sitemap, so they don't compete with
-each other on Google. "The same story" is the same subject, except for the facts in OTHER_STORIES. Link previews keep
+each other on Google. "The same story" is the same subject, or one SAME_SUBJECT says is the same, except for the
+facts in STORIES. Link previews keep
 each page's own address (og:url), or a challenge card would show another fact's headline.
 
 Other pages: /kurious/facts/<category>/ for each category in HUBS (every fact in it, newest first), and
@@ -69,10 +70,37 @@ LABELS = {
     'business': 'Business & Brands', 'games': 'Games & Puzzles',
 }
 
-# Facts that share their subject with others but tell a different story: the first 8 characters of the id -> what to
-# group them by instead. All 96 subjects with more than one fact were checked by hand on 2026-12-13. Add one here if a
-# new fact repeats a subject with a story of its own; otherwise its page takes over from the older ones on Google.
-OTHER_STORIES = {
+# A fact's subject is the backend's image search, so one story can have several. These always mean the same story
+# (written without accents). Broader ones ("arrow", "robert nozick") aren't here: their facts are in STORIES.
+SAME_SUBJECT = {
+    'koji': 'aspergillus oryzae',
+    'bioluminescent bay': 'dinoflagellate', 'bioluminescent dinoflagellate': 'dinoflagellate',
+    'dinoflagellate bioluminescence': 'dinoflagellate', 'bioluminescence plankton': 'dinoflagellate',
+    'tonal language': 'tone (linguistics)', 'tone language': 'tone (linguistics)',
+    'fiber optic cable': 'fiber optics', 'optical fiber': 'fiber optics',
+    'cowrie': 'cowrie shell',
+    'semper augustus': 'tulip mania',
+    'gallium metal': 'gallium',
+    'caesium metal': 'cesium',
+    'fullerene': 'buckminsterfullerene',
+    'liquid helium': 'superfluid helium',
+    'penicillin mold': 'penicillin',
+    'lobotomy': 'transorbital lobotomy',
+    'trepanation skull': 'trepanation',
+    'fever immune response': 'fever',
+    'stalactite stalagmite': 'stalactite',
+    'graph theory konigsberg': 'seven bridges of konigsberg',
+    'gideon wainwright supreme court': 'gideon v. wainwright',
+    'zimbabwean dollar hyperinflation': 'zimbabwean dollar',
+    'spotlight effect psychology': 'spotlight effect',
+    'sapa (condiment)': 'defrutum',
+}
+
+# Facts whose subject doesn't say which story they tell: the first 8 characters of the id -> the story's name.
+# Checked by hand on 2026-12-13, all pairs of facts that read alike. If a new fact repeats a subject with a story of its
+# own, add it to the first part; otherwise its page takes over from the older ones on Google.
+STORIES = {
+    # share a subject with others, but tell a different story
     '8b3364e2': 'neanderthal burials',
     'c53c53f0': 'prime numbers in atoms',
     '82a741b1': 'ukiyo-e in paris',
@@ -94,6 +122,89 @@ OTHER_STORIES = {
     '4e20bc2d': "zeno's arrow",
     '7ffd0349': 'fiber optic speed',
     'a2cc1e56': 'flux pinning',
+    # tell the same story as others under a different subject, or under none
+    'a4832e01': 'endurance (ship, 1912)',
+    '91050d97': 'sloth moth',
+    '5a82a9a7': 'dinosaurs on their nests', 'b096ac58': 'dinosaurs on their nests',
+    '1e0db0d4': 'aspergillus oryzae',
+    '363be0dc': 'quantum tunneling',
+    '584becf1': 'vanilla pollination', 'c5e65406': 'vanilla pollination', '38dccea6': 'vanilla pollination',
+    '42ccf1ca': 'jury nullification',
+    'ce7f6afe': 'first juries', '13ec884b': 'first juries',
+    '94728c1c': 'tulip mania',
+    '8e9d480d': 'nintendo cards', '1b4123cd': 'nintendo cards',
+    '2d15b353': 'vampire finches', '8b542e44': 'vampire finches',
+    '8915ceb1': 'gallium',
+    '914d0c15': 'penicillin',
+    'a3e4926c': 'piraha people', '29180b70': 'piraha people',
+    '06006b9d': 'record grooves', '96bd0e7b': 'record grooves',
+    '8a6c6c48': 'record needle', 'e1b9b719': 'record needle',
+    '3a5c5dd9': 'dancing plague',
+    '584137fc': 'de beers',
+    '4f6728e1': 'fiber optics',
+    '08b2a4ab': 'diamonds are carbon', '6d1e0536': 'diamonds are carbon',
+    'e9c7ab5e': 'tardigrade', '31b2cce5': 'tardigrade',
+    'a9c3cb33': 'umami',
+    'e9ee8023': 'dead sea',
+    '4eebcff4': 'egyptian animal mummies', '7307837f': 'egyptian animal mummies',
+    '56efdee3': 'glowing mushrooms', 'f2ccd8b9': 'glowing mushrooms',
+    'af0456ab': 'libet experiment', 'b1f7547d': 'libet experiment', '0e419838': 'libet experiment',
+    'bd1c230a': 'experience machine', '1a2b3e20': 'experience machine', '86267407': 'experience machine',
+    '7060a6a3': 'bystander effect', 'eb212fe3': 'bystander effect',
+    '4ec3ab8e': 'dinoflagellate', 'c4421444': 'dinoflagellate',
+    'af64014d': 'antikythera mechanism',
+    'da1496f2': 'old faithful geyser',
+    '94e0b069': 'neanderthal burials',
+    '34c7331e': 'badminton shuttlecock',
+    '0c941da3': 'ukiyo-e',
+    '92390f85': 'knowledge argument',
+    '7f22eb55': 'cowrie shell', 'bd96e8ba': 'cowrie shell',
+    '9b05546f': 'social rejection', '0c3677e8': 'social rejection', '57400b9c': 'social rejection',
+    '964ed3bd': 'anansi in america',
+    '044a928c': 'fibonacci in nature', '7a0a645b': 'fibonacci in nature', '85c2d55d': 'fibonacci in nature',
+    'cf542140': 'magna carta',
+    '510a2a4f': 'copying voices', '8908837f': 'copying voices',
+    'c950b069': 'white phosphorus',
+    '9fc31b1d': 'hawking radiation',
+    '8aec5a67': 'old sunlight', '962d06c7': 'old sunlight',
+    '77fff52d': "archer's paradox", '07020cef': "archer's paradox", 'fc9c004c': "archer's paradox",
+    'e32b2003': 'hitting the wall', 'feead3dc': 'hitting the wall',
+    'f75d6157': 'printing press propaganda',
+    'b48c892e': 'zimbabwean dollar', '359789db': 'zimbabwean dollar',
+    '458ace17': 'neutron star',
+    '3d894502': 'archerfish',
+    'fae0b4fc': '1973 oil embargo', 'd1516e75': '1973 oil embargo',
+    'c0c4cfdf': 'roman concrete',
+    '98595e37': 'yam system', '12882841': 'yam system',
+    'fd630df8': 'axolotl',
+    '5bb93a66': 'periscope',
+    '906664e5': 'twisting in midair', '899384a0': 'twisting in midair',
+    '34bb0461': 'chinese room',
+    '8534fd6a': 'japanese joinery', 'd2420720': 'japanese joinery',
+    '2f892c34': 'brine pool',
+    'ba67496b': 'ship of theseus',
+    'e65c851e': 'library of alexandria',
+    'dd376315': 'hagfish',
+    'ad99bef6': 'focal-plane shutter',
+    '7ab684bf': 'prime number',
+    '7be6a554': 'losing money hurts', 'e95e935b': 'losing money hurts',
+    '974502b3': 'diamond-water paradox', 'b199edd6': 'diamond-water paradox',
+    'c1776570': 'multitasking', 'c3a9ec88': 'multitasking',
+    'f64da17d': 'paper folding',
+    '1483959e': 'rapid eye movement sleep',
+    '72798205': 'spiral staircase',
+    '15ed58fc': 'thumb ring',
+    'd1871a41': 'pedestrian lanes', '29bea23a': 'pedestrian lanes',
+    'f22efb5d': 'great fire of london',
+    '98584f31': 'riftia pachyptila',
+    '670e7446': 'murder hole',
+    'c6868210': 'elevator manners', 'f99bc6d0': 'elevator manners',
+    '09e104b9': 'honey',
+    'e443e38e': 'yakhchal',
+    'ab40d41e': 'watch hairspring', '18db7008': 'watch hairspring',
+    '5d979be4': 'problem of other minds',
+    'e1e459b1': 'perceptual asynchrony',
+    'e14c0b6a': 'stained glass',
 }
 
 # Each category's own page: (its address under /kurious/facts/, the word people search with: "Fun <word> facts",
@@ -586,9 +697,12 @@ def related(e, in_category, n=RELATED):
 
 def story_of(e):
     """What a fact is about, for finding the same story told again: '' when the backend gave no subject."""
-    name = OTHER_STORIES.get(e['id'][:8].lower()) or e.get('subject') or ''
-    plain = unicodedata.normalize('NFD', name.lower())
-    return ''.join(c for c in plain if not unicodedata.combining(c)).strip()
+    told = STORIES.get(e['id'][:8].lower())
+    if told:
+        return told
+    plain = unicodedata.normalize('NFD', (e.get('subject') or '').lower())
+    subject = ''.join(c for c in plain if not unicodedata.combining(c)).strip()
+    return SAME_SUBJECT.get(subject, subject)
 
 
 def main_pages(entries, full_days):

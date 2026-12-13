@@ -129,7 +129,15 @@ class Pages(unittest.TestCase):
         full['2026-12-12'] = '2027-01-11'                                   # the newest one opens up and takes over
         self.assertEqual([k.main_pages(facts, full)[i] for i in ('teaser', 'newest', 'old', 'own')],
                          ['teaser', 'teaser', 'teaser', 'own'])
-        self.assertTrue(all(len(i) == 8 and i == i.lower() for i in k.OTHER_STORIES))
+        self.assertTrue(all(len(i) == 8 and i == i.lower() for i in k.STORIES))
+
+    def test_story_names(self):
+        self.assertEqual(k.story_of({'id': 'x', 'subject': 'Graph theory K\u00f6nigsberg'}), 'seven bridges of konigsberg')
+        self.assertEqual(k.story_of({'id': 'x', 'subject': ''}), '')
+        self.assertEqual(k.story_of({'id': '1E110F9E-1', 'subject': 'koji'}), 'aspergillus oryzae')
+        names = [*k.STORIES.values(), *k.SAME_SUBJECT, *k.SAME_SUBJECT.values()]
+        self.assertTrue(all(n.isascii() and n == n.lower().strip() for n in names))   # or they never match
+        self.assertFalse(set(k.SAME_SUBJECT) & {*k.SAME_SUBJECT.values(), *k.STORIES.values()})
 
     def test_an_older_page_is_pointed_at_the_newer_one_once_that_is_whole(self):
         again = dict(TOPIC, id='bbbbbbbb-0000', date='2026-11-20', headline='Buttresses Again', debug_image_query='Buttress')
