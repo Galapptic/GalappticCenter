@@ -1,5 +1,6 @@
 # Kurious fact pages (galapptic.com/kurious/facts/): adds each day's facts shortly after midnight Central, and turns
-# yesterday's pages from "today" pages into pages with the article's opening. See tools/kurious_facts.py.
+# yesterday's pages from "today" pages into pages with the article's opening, and the pages of 30 days ago into whole
+# articles. Also rewrites the category pages. See tools/kurious_facts.py.
 name: Kurious fact pages
 
 on:

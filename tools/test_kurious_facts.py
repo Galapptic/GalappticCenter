@@ -81,6 +81,99 @@ class Pages(unittest.TestCase):
             self.assertIn('ct=web', page)
             self.assertNotIn('SECRET', page)
 
+    def test_article_is_shown_in_full_only_with_its_sections(self):
+        topic = dict(TOPIC, blocks=TOPIC['blocks'] + [
+            {'type': 'quote', 'text': 'A <quote>', 'by': 'Someone'}, {'type': 'fact', 'text': 'A fact'},
+            {'type': 'list', 'items': ['One', None, 'Two']}])
+        e = k.entry_for(topic)
+        page = k.fact_page(e, [e], date(2026, 12, 13), [e], k.article_sections(topic))
+        for want in ('First paragraph.', '<h2>The problem</h2>', 'SECRET body text.', '<h2>Thrust</h2>', 'A &lt;quote&gt;',
+                     '<cite>Someone</cite>', 'Worth knowing', '<li>One</li><li>Two</li>', 's 7 facts in Kurious'):
+            self.assertIn(want, page)
+        self.assertNotIn('Read the rest in Kurious', page)
+
+    def test_older_articles_without_blocks(self):
+        topic = {'layer_1_title': 'Start', 'layer_1_body': 'One.\n\nTwo.', 'layer_2_title': 'Next', 'layer_2_body': 'Three.'}
+        sections = k.article_sections(topic)
+        self.assertEqual([t for t, _ in sections], ['Start', 'Next'])
+        html = k.article_html(sections)
+        self.assertEqual(html, '<div class="body"><p>One.</p><p>Two.</p><h2>Next</h2><p>Three.</p></div>')
+
+    def test_search_title_and_link_preview(self):
+        e = k.entry_for(TOPIC)
+        page = k.fact_page(e, [e], date(2026, 11, 14), [e])
+        self.assertIn('<title>Flying Buttresses Hold Walls Down \u2013 Architecture fact | Kurious</title>', page)
+        self.assertIn('name="description" content="Fun architecture fact: They push against', page)
+        # a challenge's preview asks, so it must not call the hook a fact
+        self.assertIn('property="og:title" content="True or false?"', page)
+        self.assertIn('property="og:description" content="They push against', page)
+        self.assertIn('href="/kurious/facts/architecture/"', page)
+        self.assertIn('s 7 facts in Kurious', page)
+
+    def test_related_skips_the_same_subject_and_prefers_older(self):
+        facts = [{'id': i, 'subject': s} for i, s in enumerate(['new', 'zeus', 'me', 'zeus', 'me', 'hera', '', ''])]
+        self.assertEqual([o['id'] for o in k.related(facts[2], facts)], [3, 5, 6])
+        self.assertEqual([o['id'] for o in k.related(facts[7], facts)], [6, 5, 4])
+        self.assertEqual([o['id'] for o in k.related(facts[6], facts)], [7, 5, 4])
+
+    def test_every_category_has_a_page_of_its_own(self):
+        self.assertEqual(set(k.HUBS), set(k.LABELS))
+        self.assertEqual(len({slug for slug, _, _ in k.HUBS.values()}), len(k.HUBS))
+        for slug, _, _ in k.HUBS.values():
+            self.assertEqual(slug, k.slugify(slug))
+
+    def test_whole_article_after_30_days_and_never_lost(self):
+        days = {'2026-11-13': [TOPIC]}
+        asked, down = [], set()
+
+        def fetch(d):
+            asked.append(d.isoformat())
+            if d.isoformat() in down:
+                raise RuntimeError('backend is down')
+            return days.get(d.isoformat(), [])
+
+        saved = k.FIRST_DAY
+        k.FIRST_DAY = date(2026, 11, 13)
+        try:
+            with tempfile.TemporaryDirectory() as root:
+                facts = Path(root) / 'kurious' / 'facts'
+                page = facts / 'flying-buttresses-hold-walls-down-f0a479e9.html'
+
+                def run(day, **how):
+                    asked.clear()
+                    k.run(root, day, fetch=fetch, log=lambda *_: None, **how)
+                    for kept in ('_state.json', 'index.json'):
+                        self.assertNotIn('SECRET', (facts / kept).read_text(encoding='utf-8'))
+                    return page.read_text(encoding='utf-8')
+
+                self.assertNotIn('SECRET', run(date(2026, 12, 12)))         # 29 days
+                down.add('2026-11-13')
+                self.assertNotIn('SECRET', run(date(2026, 12, 13)))         # 30 days, but it couldn't be fetched
+                down.clear()
+                self.assertIn('SECRET', run(date(2026, 12, 14)))            # so the next day tries again
+                self.assertIn('<lastmod>2026-12-14</lastmod>', (facts / 'sitemap.xml').read_text(encoding='utf-8'))
+                self.assertIn('SECRET', run(date(2026, 12, 15)))
+                self.assertNotIn('2026-11-13', asked)                       # done: not asked for again
+                self.assertIn('SECRET', run(date(2026, 12, 15), rebuild_all=True))
+                self.assertIn('2026-11-13', asked)
+                down.add('2026-11-13')
+                self.assertIn('SECRET', run(date(2026, 12, 16), rebuild_all=True))
+                down.clear()
+                days['2026-11-13'] = []                                     # an empty answer doesn't delete its pages
+                self.assertIn('SECRET', run(date(2026, 12, 16), rebuild_all=True))
+                hub = (facts / 'architecture' / 'index.html').read_text(encoding='utf-8')
+                self.assertIn('<h1>Fun architecture facts</h1>', hub)
+                self.assertIn('flying-buttresses-hold-walls-down-f0a479e9', hub)
+                self.assertNotIn('SECRET', hub)
+                sitemap = (facts / 'sitemap.xml').read_text(encoding='utf-8')
+                self.assertIn('/kurious/facts/architecture/</loc>', sitemap)
+                # more than 2 weeks old: on its category's page, not the front page
+                front = (facts / 'index.html').read_text(encoding='utf-8')
+                self.assertNotIn('flying-buttresses', front)
+                self.assertIn('href="/kurious/facts/architecture/"', front)
+        finally:
+            k.FIRST_DAY = saved
+
     def test_run_writes_pages_and_never_a_future_day(self):
         future = dict(TOPIC, id='aaaaaaaa-0000', date='2026-11-15', headline='Tomorrow')
         days = {'2026-11-13': [TOPIC], '2026-11-14': [], '2026-11-15': [future]}
