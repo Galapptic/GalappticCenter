@@ -29,10 +29,10 @@
 "b2a7b900-835f-444e-b5d3-eefc219bf116"
 ],
 "2026-07-24": [
-"9d2eb0c8-f9a2-4ac4-8910-b271f805e1e0",
 "1dba36a1-580a-4872-8c26-aa20b35a7e2e",
-"72798205-743b-4b72-92bb-2f6e951a8a3d",
 "54c03792-6f0a-466a-8e87-cd277d9ab1fa",
+"72798205-743b-4b72-92bb-2f6e951a8a3d",
+"9d2eb0c8-f9a2-4ac4-8910-b271f805e1e0",
 "f36ac7d6-db38-446f-b51f-360d25d07db0"
 ],
 "2026-07-25": [
@@ -128,16 +128,16 @@
 "f03bced1-8757-4d47-994d-6d991254cb4b"
 ],
 "2026-08-07": [
+"22e44de1-b811-42ab-aa6c-2ebc75b35140",
+"30e6caf1-4604-483d-8358-bc354244f445",
 "4eebcff4-2d2a-4b44-adef-37eb8032a9a8",
+"6aa7239b-c704-43d7-b571-f4e718df76c2",
+"74355a01-a484-46c8-9839-8f718575614b",
 "d2420720-afdd-4208-8b44-1a9984c0f7cc",
 "dd376315-0528-4837-b5c4-8d9ab475e80b",
-"30e6caf1-4604-483d-8358-bc354244f445",
-"22e44de1-b811-42ab-aa6c-2ebc75b35140",
-"f64da17d-4d10-4917-a5bc-3fca6e2b149c",
-"74355a01-a484-46c8-9839-8f718575614b",
+"e3527e54-e8c6-4067-a734-d71f62999aa7",
 "ef30b76b-71d3-45a7-9e6b-8cd08caaa5b2",
-"6aa7239b-c704-43d7-b571-f4e718df76c2",
-"e3527e54-e8c6-4067-a734-d71f62999aa7"
+"f64da17d-4d10-4917-a5bc-3fca6e2b149c"
 ],
 "2026-08-08": [
 "29180b70-166c-4cdf-96f5-5f7353bee500",
@@ -172,17 +172,17 @@
 "5bb93a66-c8b1-448c-aa6f-92db4a427c44"
 ],
 "2026-08-12": [
-"8e5a7492-89bf-4fea-a32c-9bdd8d08a28b",
-"7e87e9cd-94ec-4599-afbb-90f12e7a7d04",
 "1ac4bb98-4735-40d6-9d46-480531f83436",
+"2cc108d1-ce3c-4f00-9aa9-991c7be29730",
+"4e20bc2d-d511-47b3-abe1-1627ba6ba033",
 "670e7446-e8df-4cc2-aaf6-595e2ca756a3",
 "6b4aa85b-e1fe-4833-aa9b-6002a4d74525",
-"a4c0827d-d1e9-4662-907c-579eae13ab61",
 "79771b91-630f-4497-84cb-887bff025ee7",
-"4e20bc2d-d511-47b3-abe1-1627ba6ba033",
-"e95e935b-0e3f-4238-8c61-a4bd1f5d0b73",
-"2cc108d1-ce3c-4f00-9aa9-991c7be29730",
-"ad99bef6-f697-4ba3-a302-39cda386bc06"
+"7e87e9cd-94ec-4599-afbb-90f12e7a7d04",
+"8e5a7492-89bf-4fea-a32c-9bdd8d08a28b",
+"a4c0827d-d1e9-4662-907c-579eae13ab61",
+"ad99bef6-f697-4ba3-a302-39cda386bc06",
+"e95e935b-0e3f-4238-8c61-a4bd1f5d0b73"
 ],
 "2026-08-13": [
 "8534fd6a-7c82-44cc-b97e-abc21e18ccf1",
@@ -565,13 +565,13 @@
 "789c28a5-a4c0-457d-85da-24257becd40f"
 ],
 "2026-09-24": [
+"2a84dab8-fd11-4a5f-8e0d-6a9171a78546",
 "5e10dbce-b28a-4240-8619-6d2ec0252a5f",
-"e4b15e81-1f1a-42d6-bb71-17720ce7de94",
+"a3e821f4-5b3d-47af-8474-304d1afa4667",
 "c5300732-70a7-4961-af84-f5e4b62bd61f",
 "cbea3fa6-87e7-4f6e-b538-5355402e0863",
-"2a84dab8-fd11-4a5f-8e0d-6a9171a78546",
-"f2b4d69d-092b-4444-92bc-44d223c2095e",
-"a3e821f4-5b3d-47af-8474-304d1afa4667"
+"e4b15e81-1f1a-42d6-bb71-17720ce7de94",
+"f2b4d69d-092b-4444-92bc-44d223c2095e"
 ],
 "2026-09-25": [
 "c5e65406-f5a5-405a-9650-a100966d7f3d",
@@ -15177,12 +15177,12 @@
 },
 {
 "id": "e4b15e81-1f1a-42d6-bb71-17720ce7de94",
-"slug": "ancient-roman-soldiers-got-paid-in-salt-e4b15e81",
+"slug": "ancient-roman-soldiers-got-paid-in-coin-not-salt-e4b15e81",
 "date": "2026-09-24",
 "category": "food",
 "label": "Food & Cuisine",
-"headline": "Ancient Roman Soldiers Got Paid in Salt",
-"hook": "The word 'salary' literally comes from the Latin 'salarium,' meaning salt money, because Roman legionnaires received part of their wages in this precious mineral.",
+"headline": "Ancient Roman Soldiers Got Paid in Coin, Not Salt",
+"hook": "The word \"salary\" comes from the Latin word for salt, but there's almost no evidence that Roman soldiers were paid in it.",
 "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Good_Food_Display_-_NCI_Visuals_Online.jpg/330px-Good_Food_Display_-_NCI_Visuals_Online.jpg",
 "caption": null,
 "credit": "Unknown authorUnknown author, Public domain",
@@ -22193,12 +22193,12 @@
 },
 {
 "id": "670e7446-e8df-4cc2-aaf6-595e2ca756a3",
-"slug": "medieval-castles-rained-boiling-sand-through-murder-holes-670e7446",
+"slug": "medieval-castles-used-murder-holes-to-strike-invaders-from-670e7446",
 "date": "2026-08-12",
 "category": "history",
 "label": "History",
-"headline": "Medieval castles rained boiling sand through murder holes on invaders",
-"hook": "Castle defenders had a brutal trick waiting in the stone passages above where invaders foolishly gathered below.",
+"headline": "Medieval castles used murder holes to strike invaders from above",
+"hook": "Castle defenders never boiled sand, but they could heat it until it was scorching hot.",
 "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Bodiam_murder_holes.jpg/960px-Bodiam_murder_holes.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
 "caption": null,
 "credit": "Canadacow, CC BY 3.0",
@@ -23091,12 +23091,12 @@
 },
 {
 "id": "ef30b76b-71d3-45a7-9e6b-8cd08caaa5b2",
-"slug": "glass-flows-so-slowly-mountains-crumble-faster-ef30b76b",
+"slug": "glass-is-jumbled-like-a-liquid-but-rigid-like-a-solid-ef30b76b",
 "date": "2026-08-07",
 "category": "physics",
 "label": "Physics",
-"headline": "Glass flows so slowly mountains crumble faster",
-"hook": "The window you're looking through right now is technically flowing downward, just trillions of times slower than honey drips from a spoon.",
+"headline": "Glass is jumbled like a liquid but rigid like a solid",
+"hook": "Window glass isn't a slow liquid: at room temperature, it would need far longer than the age of the universe to sag noticeably.",
 "image": null,
 "caption": null,
 "credit": "",
@@ -24724,12 +24724,12 @@
 },
 {
 "id": "72798205-743b-4b72-92bb-2f6e951a8a3d",
-"slug": "medieval-spiral-staircases-twisted-clockwise-to-trap-right-72798205",
+"slug": "medieval-spiral-staircases-probably-werent-built-to-trap-72798205",
 "date": "2026-07-24",
 "category": "history",
 "label": "History",
-"headline": "Medieval spiral staircases twisted clockwise to trap right-handed attackers",
-"hook": "The direction of a staircase twist could mean the difference between life and death in castle warfare.",
+"headline": "Medieval spiral staircases probably weren't built to trap right-handed attackers",
+"hook": "Castle stairs that turn clockwise to trap right-handed attackers make a great story, but it's mostly a myth.",
 "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Opera_Garnier_Stairway_2008.JPG/960px-Opera_Garnier_Stairway_2008.JPG",
 "caption": null,
 "credit": "Manfred Heyde, CC BY-SA 4.0",

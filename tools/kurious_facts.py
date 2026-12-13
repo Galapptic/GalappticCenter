@@ -31,7 +31,7 @@ An article under 30 days old is never written to this public repo beyond its ope
 never hold a full article: the text comes from the backend on the day a page gets it. A day after today
 (America/Chicago) is never published, though the backend serves future days.
 
-Usage: python tools/kurious_facts.py [--rebuild-all] [--today YYYY-MM-DD] [--root DIR]
+Usage: python tools/kurious_facts.py [--rebuild-all] [--refetch YYYY-MM-DD ...] [--today YYYY-MM-DD] [--root DIR]
 Stdlib only.
 """
 import argparse
@@ -213,16 +213,20 @@ STORIES = {
 CORRECTIONS = {
     '670e7446': ('355ba7c9',
         "Castle defenders never boiled sand. Sand doesn't even melt below about 3,100\u00b0F (1,700\u00b0C). What they could do "
-        'was heat it until it was scorching hot.'),
+        'was heat it until it was scorching hot. This article first ran as "Medieval castles rained boiling sand '
+        'through murder holes on invaders".'),
     '72798205': ('58192ac2',
-        'This is mostly a myth. The idea traces back to a 1902 book, and a study of many castles found that stairs turning '
-        'the other way were common.'),
+        'The story that castle stairs turn clockwise to trap right-handed attackers is mostly a myth. It traces back to a '
+        '1902 book, and a study of many castles found that stairs turning the other way were common. This article first ran as "Medieval spiral staircases twisted clockwise to trap '
+        'right-handed attackers".'),
     'e4b15e81': ('5015cb9f',
         'There is almost no evidence that Roman soldiers were paid in salt. No surviving Roman text describes it, and they '
-        'were paid in coin. The word "salary" does come from the Latin word for salt.'),
+        'were paid in coin. The word "salary" does come from the Latin word for salt. This article first ran as "Ancient '
+        'Roman Soldiers Got Paid in Salt".'),
     'ef30b76b': ('55fc6b23',
         "Window glass doesn't flow the way this article says. By one calculation, old cathedral glass would need far longer "
-        'than the age of the universe to sag noticeably.'),
+        'than the age of the universe to sag noticeably. This article first ran as "Glass flows so slowly mountains '
+        'crumble faster".'),
 }
 
 # Each category's own page: (its address under /kurious/facts/, the word people search with: "Fun <word> facts",
@@ -754,9 +758,40 @@ def correction(e, by_id):
     return f'<aside class="fix"><b>Correction</b><p>{E(text)}</p>{link}</aside>'
 
 
+def without_correction(topic):
+    """The app shows a correction as the article's first section (kurious-backend sql/corrections_2026-12-13.sql); these
+    pages have their own note for it, so here the article is the original one."""
+    if str(topic.get('id'))[:8].lower() not in CORRECTIONS or topic.get('layer_1_title') != 'Correction':
+        return topic
+    layer = re.compile(r'layer_(\d)_(.+)')
+    out = {k: v for k, v in topic.items() if not layer.fullmatch(k)}
+    for k, v in topic.items():
+        m = layer.fullmatch(k)
+        if m and m[1] != '1':
+            out[f'layer_{int(m[1]) - 1}_{m[2]}'] = v
+    return out
+
+
 def with_correction(page, note):
     page = re.sub(r'<aside class="fix">.*?</aside>\n', '', page, flags=re.S)
     return page.replace('</h1>\n', f'</h1>\n{note}\n', 1) if note else page
+
+
+def moved_page(e):
+    """What stays at a fact's old address once its headline, and so its address, has changed: it forwards people (with
+    ?challenge=1 if it's there) and search engines to the new one."""
+    path = f'{FACTS_PATH}/{e["slug"]}'
+    go = f'<script>location.replace("{path}" + location.search)</script><meta http-equiv="refresh" content="0; url={path}">'
+    return '\n'.join(['<!doctype html><html lang="en"><head>',
+                      head(f'{e["headline"]} | Kurious', shorten(e['hook'] or e['headline']), SITE + path, e['image'], extra=go),
+                      '</head><body><main class="wrap">', f'<p>This page has moved: <a href="{path}">{E(e["headline"])}</a></p>',
+                      '</main></body></html>'])
+
+
+def with_new_headline(page, old, new):
+    """Another page's links to a fact whose headline changed."""
+    return re.sub(f'<a href="{FACTS_PATH}/{re.escape(old["slug"])}">(<span>[^<]*</span>)?{re.escape(E(old["headline"]))}</a>',
+                  lambda m: f'<a href="{FACTS_PATH}/{new["slug"]}">{m[1] or ""}{E(new["headline"])}</a>', page)
 
 
 def fact_page(e, same_day, today, in_category=(), sections=None):
@@ -909,11 +944,12 @@ def sitemap(entries, today, full_days=None):
 PUBLIC_KEYS = ('id', 'slug', 'date', 'category', 'label', 'headline', 'hook', 'image', 'cover', 'credit', 'credit_url')
 
 
-def run(root, today, rebuild_all=False, fetch=day_topics, log=print):
+def run(root, today, rebuild_all=False, fetch=day_topics, log=print, refetch=()):
     """Fetch the days that need it, write their pages, then the category pages, the list page, the sitemap, index.json
     (small: for the 404 redirect and the Friday Pinterest pins) and _state.json (for the next run; Jekyll leaves files
     starting with _ off the site). A day's pages get the whole article on the first run FULL_AFTER_DAYS later; if that
-    day can't be fetched then, its pages stay as they are and the next run tries again."""
+    day can't be fetched then, its pages stay as they are and the next run tries again. refetch: days (YYYY-MM-DD) to
+    fetch again because a fact was edited in the backend."""
     facts = Path(root) / 'kurious' / 'facts'
     facts.mkdir(parents=True, exist_ok=True)
     assets = Path(root) / 'kurious' / 'assets'     # shared by every page, so a design change rewrites two files
@@ -930,14 +966,14 @@ def run(root, today, rebuild_all=False, fetch=day_topics, log=print):
 
     all_days = [FIRST_DAY + timedelta(days=k) for k in range((today - FIRST_DAY).days + 1)]
     wanted = [d for d in all_days if d.isoformat() not in days or d >= today - timedelta(days=1)
-              or d.isoformat() in no_subject
+              or d.isoformat() in no_subject or d.isoformat() in refetch
               or (d <= cutoff and days[d.isoformat()] and (rebuild_all or d.isoformat() not in full_days))]
     log(f'Fetching {len(wanted)} day(s), up to {today}')
-    changed_days, articles = set(), {}
+    changed_days, articles, renamed = set(), {}, []
     for d in wanted:
         key = d.isoformat()
         try:
-            topics = [t for t in fetch(d) if t.get('id') and t.get('headline') and t.get('date') == key]
+            topics = [without_correction(t) for t in fetch(d) if t.get('id') and t.get('headline') and t.get('date') == key]
         except Exception as ex:     # noqa: BLE001 (leave that day as it was; the next run tries again)
             log(f'  {key}: {ex}')
             continue
@@ -953,7 +989,9 @@ def run(root, today, rebuild_all=False, fetch=day_topics, log=print):
         for e in new:
             old = entries.get(e['id'])
             if old and old['slug'] != e['slug']:
-                (facts / f'{old["slug"]}.html').unlink(missing_ok=True)
+                (facts / f'{old["slug"]}.html').write_text(moved_page(e), encoding='utf-8')
+            if old and (old['slug'], old['headline']) != (e['slug'], e['headline']):
+                renamed.append((old, e))
             entries[e['id']] = e
         days[key] = [e['id'] for e in new]
         changed_days.add(key)
@@ -988,6 +1026,8 @@ def run(root, today, rebuild_all=False, fetch=day_topics, log=print):
         page = facts / f'{e["slug"]}.html'
         was = page.read_text(encoding='utf-8')
         now = with_correction(with_canonical(was, main[e['id']]), correction(e, by_id))
+        for old, new in renamed:
+            now = with_new_headline(now, old, new)
         if now != was:
             page.write_text(now, encoding='utf-8')
             moved += 1
@@ -1017,11 +1057,13 @@ def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.split('\n')[0])
     ap.add_argument('--rebuild-all', action='store_true', help='rewrite every page (after a design change); the days '
                     'shown in full are fetched again, the others come from _state.json')
+    ap.add_argument('--refetch', nargs='+', default=(), metavar='YYYY-MM-DD', help='fetch these days again (after '
+                    'a fact was edited in the backend)')
     ap.add_argument('--today', help='YYYY-MM-DD (default: today in America/Chicago)')
     ap.add_argument('--root', default=str(Path(__file__).resolve().parent.parent))
     args = ap.parse_args(argv)
     today = date.fromisoformat(args.today) if args.today else chicago_today()
-    run(args.root, today, rebuild_all=args.rebuild_all)
+    run(args.root, today, rebuild_all=args.rebuild_all, refetch=args.refetch)
 
 
 if __name__ == '__main__':

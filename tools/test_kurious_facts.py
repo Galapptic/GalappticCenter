@@ -146,6 +146,42 @@ class Pages(unittest.TestCase):
         self.assertIn('never boiled sand', k.correction(old, {}))
         self.assertIn(".querySelector('.fix')", k.SCRIPT)
 
+    def test_a_changed_headline_moves_the_page_and_fixes_the_links_to_it(self):
+        fixed = dict(TOPIC, id='670e7446-1', date='2026-08-12', headline='Walls & <Old>', blocks=None, layer_1_title='One',
+                     layer_1_body='Original text.', layer_2_title='Two', layer_2_body='More.')
+        same_day = dict(TOPIC, id='aaaaaaaa-1', date='2026-08-12', tier='history', headline='Same day')
+        older = dict(TOPIC, id='bbbbbbbb-1', date='2026-08-01', headline='Same category', debug_image_query='other')
+        newer = dict(TOPIC, id='355ba7c9-1', date='2026-12-01', headline='The newer one')
+        db = [fixed, same_day, older, newer]
+        fetch = lambda d: [x for x in db if x['date'] == d.isoformat()]
+        quiet = dict(fetch=fetch, log=lambda *_: None)
+        with tempfile.TemporaryDirectory() as tmp:
+            facts, today = Path(tmp) / 'kurious' / 'facts', date(2026, 12, 13)
+            k.run(tmp, today, **quiet)
+            was = {f.name: f.read_text(encoding='utf-8') for f in facts.glob('*.html')}
+            self.assertIn('walls-old-670e7446">Walls &amp; &lt;Old&gt;</a>', was['same-category-bbbbbbbb.html'])
+            # the backend now has the new headline, and the correction as the first section
+            fixed.update(headline='Walls "New"', layer_1_title='Correction', layer_1_body='For the app.',
+                         layer_2_title='One', layer_2_body='Original text.', layer_3_title='Two', layer_3_body='More.')
+            k.run(tmp, today, **quiet)                                  # not seen until that day is fetched again
+            self.assertEqual(was, {f.name: f.read_text(encoding='utf-8') for f in facts.glob('*.html')})
+            k.run(tmp, today, refetch=['2026-08-12'], **quiet)
+            page = (facts / 'walls-new-670e7446.html').read_text(encoding='utf-8')
+            self.assertIn('<h1>Walls &quot;New&quot;</h1>\n<aside class="fix">', page)
+            self.assertIn('Original text.', page)
+            self.assertNotIn('For the app.', page)
+            moved = (facts / 'walls-old-670e7446.html').read_text(encoding='utf-8')
+            self.assertIn('url=/kurious/facts/walls-new-670e7446"', moved)
+            self.assertIn('<link rel="canonical" href="https://galapptic.com/kurious/facts/walls-new-670e7446">', moved)
+            self.assertNotIn('&lt;Old&gt;', moved)
+            for f in facts.rglob('*.html'):
+                if f.name != 'walls-old-670e7446.html':
+                    self.assertNotIn('walls-old-670e7446', f.read_text(encoding='utf-8'), f.name)
+            for name in ('same-day-aaaaaaaa.html', 'same-category-bbbbbbbb.html'):
+                self.assertIn('Walls &quot;New&quot;</a>', (facts / name).read_text(encoding='utf-8'))
+            self.assertNotIn('walls-old', (facts / 'sitemap.xml').read_text(encoding='utf-8') +
+                             (facts / 'index.json').read_text(encoding='utf-8'))
+
     def test_story_names(self):
         self.assertEqual(k.story_of({'id': 'x', 'subject': 'Graph theory K\u00f6nigsberg'}), 'seven bridges of konigsberg')
         self.assertEqual(k.story_of({'id': 'x', 'subject': ''}), '')
