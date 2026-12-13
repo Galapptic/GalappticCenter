@@ -18,6 +18,11 @@ category. No ads (owner, 2026-12-12).
 - With ?challenge=1 (the app's challenge cards), the page first asks "True or false?" about the hook, and the app
   button's campaign is ct=challenge. With ?ref=pinterest it is ct=pinterest. Otherwise it is ct=web.
 
+The same story told again (owner, 2026-12-13): every page stays up, but the older ones name the newest one that shows
+its whole article as the main page (rel=canonical), and only main pages are in the sitemap, so they don't compete with
+each other on Google. "The same story" is the same subject, except for the facts in OTHER_STORIES. Link previews keep
+each page's own address (og:url), or a challenge card would show another fact's headline.
+
 Other pages: /kurious/facts/<category>/ for each category in HUBS (every fact in it, newest first), and
 /kurious/facts/ (the categories, and the latest 2 weeks).
 
@@ -62,6 +67,33 @@ LABELS = {
     'ocean': 'Oceans', 'music': 'Music', 'literature': 'Books & Literature', 'architecture': 'Architecture',
     'film': 'Film & TV', 'inventions': 'Inventions', 'exploration': 'Explorers & Expeditions',
     'business': 'Business & Brands', 'games': 'Games & Puzzles',
+}
+
+# Facts that share their subject with others but tell a different story: the first 8 characters of the id -> what to
+# group them by instead. All 96 subjects with more than one fact were checked by hand on 2026-12-13. Add one here if a
+# new fact repeats a subject with a story of its own; otherwise its page takes over from the older ones on Google.
+OTHER_STORIES = {
+    '8b3364e2': 'neanderthal burials',
+    'c53c53f0': 'prime numbers in atoms',
+    '82a741b1': 'ukiyo-e in paris',
+    'b93d732a': 'ailsa craig curling stones',
+    '3d3af892': 'reading the rosetta stone', 'be009f5b': 'reading the rosetta stone',
+    '9bb27e39': 'anansi and death', '0dbbb513': 'anansi and death', 'b3635867': 'anansi and death',
+    'cae3bdf6': 'anansi in america',
+    '18517bc9': 'printing press propaganda',
+    '98108460': 'stained glass chemistry',
+    'e9a26aed': 'life in the atacama',
+    '5bc812d4': 'silk smuggling',
+    '79eca53f': 'pulsar',
+    'c40ce700': "stradivari's secret",
+    'fb33f324': 'life at hydrothermal vents',
+    'ca5f9483': 'garum', '0f824f66': 'aged fish sauce',
+    '8a54c659': 'the trolley dilemma',
+    'f9ffceeb': 'dolphin sonar',
+    'b8650403': 'tardigrades and radiation',
+    '4e20bc2d': "zeno's arrow",
+    '7ffd0349': 'fiber optic speed',
+    'a2cc1e56': 'flux pinning',
 }
 
 # Each category's own page: (its address under /kurious/facts/, the word people search with: "Fun <word> facts",
@@ -552,6 +584,30 @@ def related(e, in_category, n=RELATED):
     return out
 
 
+def story_of(e):
+    """What a fact is about, for finding the same story told again: '' when the backend gave no subject."""
+    name = OTHER_STORIES.get(e['id'][:8].lower()) or e.get('subject') or ''
+    plain = unicodedata.normalize('NFD', name.lower())
+    return ''.join(c for c in plain if not unicodedata.combining(c)).strip()
+
+
+def main_pages(entries, full_days):
+    """id -> the slug of the page search engines should show for it: the newest one with the same story that has its
+    whole article on the web, if that is newer, else its own. entries are newest first."""
+    main, newest = {}, {}
+    for e in entries:
+        story = story_of(e)
+        main[e['id']] = newest.get(story, e['slug']) if story else e['slug']
+        if story and story not in newest and e['date'] in full_days:
+            newest[story] = e['slug']
+    return main
+
+
+def with_canonical(page, slug):
+    return re.sub(r'<link rel="canonical" href="[^"]*">',
+                  lambda _: f'<link rel="canonical" href="{SITE}{FACTS_PATH}/{slug}">', page, count=1)
+
+
 def fact_page(e, same_day, today, in_category=(), sections=None):
     """sections (article_sections) is given only for a fact old enough to be shown in full."""
     d = date.fromisoformat(e['date'])
@@ -773,12 +829,22 @@ def run(root, today, rebuild_all=False, fetch=day_topics, log=print):
             page.write_text(fact_page(e, by_day[e['date']], today, by_category[e['category']], articles.get(e['id'])),
                             encoding='utf-8')
             written += 1
+    # Which page is the main one changes on older pages too, whose whole article isn't kept here: only that line is set
+    main, moved = main_pages(ordered, full_days), 0
+    for e in ordered:
+        page = facts / f'{e["slug"]}.html'
+        was = page.read_text(encoding='utf-8')
+        now = with_canonical(was, main[e['id']])
+        if now != was:
+            page.write_text(now, encoding='utf-8')
+            moved += 1
     for category, inside in by_category.items():
         hub = facts / hub_of(category)[0]
         hub.mkdir(exist_ok=True)
         (hub / 'index.html').write_text(hub_page(category, inside), encoding='utf-8')
     (facts / 'index.html').write_text(index_page(ordered, today), encoding='utf-8')
-    (facts / 'sitemap.xml').write_text(sitemap(ordered, today, full_days), encoding='utf-8')
+    (facts / 'sitemap.xml').write_text(sitemap([e for e in ordered if main[e['id']] == e['slug']], today, full_days),
+                                        encoding='utf-8')
     state_file.write_text(json.dumps({
         'about': 'Kurious fact pages (tools/kurious_facts.py). Openings and section titles; never the full articles.',
         'days': dict(sorted(days.items())),
@@ -789,7 +855,8 @@ def run(root, today, rebuild_all=False, fetch=day_topics, log=print):
         'updated': today.isoformat(),
         'facts': [{k: e[k] for k in PUBLIC_KEYS} for e in ordered],
     }, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
-    log(f'Wrote {written} page(s); {len(ordered)} facts in all')
+    log(f'Wrote {written} page(s); {len(ordered)} facts in all; '
+        f'{sum(main[e["id"]] != e["slug"] for e in ordered)} point to a newer page ({moved} set now)')
     return ordered
 
 

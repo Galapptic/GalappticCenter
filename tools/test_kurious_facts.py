@@ -116,6 +116,57 @@ class Pages(unittest.TestCase):
         self.assertEqual([o['id'] for o in k.related(facts[7], facts)], [6, 5, 4])
         self.assertEqual([o['id'] for o in k.related(facts[6], facts)], [7, 5, 4])
 
+    def test_the_same_story_points_to_the_newest_whole_article(self):
+        def fact(i, day, subject):
+            return {'id': i, 'slug': i, 'date': day, 'subject': subject}
+        facts = [fact('teaser', '2026-12-12', 'zeus'), fact('newest', '2026-11-01', 'zeus'), fact('own', '2026-10-30', ''),
+                 fact('old', '2026-10-01', 'z\u00e9us'), fact('4e20bc2d-1', '2026-09-30', 'zeus'),
+                 fact('also-own', '2026-09-29', ''), fact('oldest', '2026-09-01', 'Zeus')]
+        full = {f['date']: '2026-12-13' for f in facts[1:]}
+        self.assertEqual(k.main_pages(facts, full), {
+            'teaser': 'teaser', 'newest': 'newest', 'own': 'own', 'old': 'newest', '4e20bc2d-1': '4e20bc2d-1',
+            'also-own': 'also-own', 'oldest': 'newest'})
+        full['2026-12-12'] = '2027-01-11'                                   # the newest one opens up and takes over
+        self.assertEqual([k.main_pages(facts, full)[i] for i in ('teaser', 'newest', 'old', 'own')],
+                         ['teaser', 'teaser', 'teaser', 'own'])
+        self.assertTrue(all(len(i) == 8 and i == i.lower() for i in k.OTHER_STORIES))
+
+    def test_an_older_page_is_pointed_at_the_newer_one_once_that_is_whole(self):
+        again = dict(TOPIC, id='bbbbbbbb-0000', date='2026-11-20', headline='Buttresses Again', debug_image_query='Buttress')
+        days = {'2026-11-13': [dict(TOPIC, debug_image_query='Buttress')], '2026-11-20': [again]}
+        asked = []
+
+        def fetch(d):
+            asked.append(d.isoformat())
+            return days.get(d.isoformat(), [])
+
+        saved = k.FIRST_DAY
+        k.FIRST_DAY = date(2026, 11, 13)
+        try:
+            with tempfile.TemporaryDirectory() as root:
+                facts = Path(root) / 'kurious' / 'facts'
+                old, new = 'flying-buttresses-hold-walls-down-f0a479e9', 'buttresses-again-bbbbbbbb'
+
+                def run(day):
+                    asked.clear()
+                    k.run(root, day, fetch=fetch, log=lambda *_: None)
+                    return ((facts / f'{old}.html').read_text(encoding='utf-8'),
+                            (facts / 'sitemap.xml').read_text(encoding='utf-8'))
+
+                page, listed = run(date(2026, 12, 14))                      # only the older one is whole
+                self.assertIn(f'rel="canonical" href="{k.SITE}{k.FACTS_PATH}/{old}"', page)
+                self.assertIn(old, listed)
+                page, listed = run(date(2026, 12, 20))                      # both are: the older page isn't fetched again
+                self.assertNotIn('2026-11-13', asked)
+                self.assertIn(f'rel="canonical" href="{k.SITE}{k.FACTS_PATH}/{new}"', page)
+                self.assertIn(f'property="og:url" content="{k.SITE}{k.FACTS_PATH}/{old}"', page)
+                self.assertIn('SECRET', page)
+                self.assertNotIn(old, listed)
+                self.assertIn(new, listed)
+                self.assertIn(old, (facts / 'architecture' / 'index.html').read_text(encoding='utf-8'))
+        finally:
+            k.FIRST_DAY = saved
+
     def test_every_category_has_a_page_of_its_own(self):
         self.assertEqual(set(k.HUBS), set(k.LABELS))
         self.assertEqual(len({slug for slug, _, _ in k.HUBS.values()}), len(k.HUBS))
