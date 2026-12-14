@@ -1305,6 +1305,15 @@
 "d629a162-8538-40f4-b240-ed451876f958",
 "b15666e1-5f15-465a-97f1-6e1ffdc7319b",
 "26339692-e6b3-4e3e-ae51-93efc8ad9714"
+],
+"2026-12-14": [
+"aeab69ec-a98b-427d-a6c2-7054d1a1fc8b",
+"4ffc324e-032a-4293-b9e1-734b7dba8900",
+"a84bb39f-40b8-47e0-9a77-6f2ad7c562ed",
+"24580595-1421-4fe4-a7d5-aeb1c5f0214c",
+"bfea4a3f-7fd9-47d2-ab99-710e8e2e0fb8",
+"e34f3405-8464-44e6-9692-b6eb034c3397",
+"9baf7bc9-ace6-4a4d-a91e-93162206d416"
 ]
 },
 "full_days": {
@@ -1423,9 +1432,179 @@
 "2026-11-10": "2026-12-13",
 "2026-11-11": "2026-12-13",
 "2026-11-12": "2026-12-13",
-"2026-11-13": "2026-12-13"
+"2026-11-13": "2026-12-13",
+"2026-11-14": "2026-12-14"
 },
 "facts": [
+{
+"id": "aeab69ec-a98b-427d-a6c2-7054d1a1fc8b",
+"slug": "the-eiffel-tower-was-built-to-come-down-aeab69ec",
+"date": "2026-12-14",
+"category": "architecture",
+"label": "Architecture",
+"headline": "The Eiffel Tower Was Built to Come Down",
+"hook": "Paris owned the right to tear down the Eiffel Tower in 1909, and a radio antenna on its summit did more than any argument about beauty to keep it standing.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Gustave_Eiffel_1888_Nadar2.jpg/960px-Gustave_Eiffel_1888_Nadar2.jpg",
+"caption": null,
+"credit": "Nadar, Public domain",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Gustave_Eiffel_1888_Nadar2.jpg",
+"opening": [
+"When the Eiffel Tower opened in the spring of 1889, it was the tallest structure humans had ever built, at 984 feet (300 m). It was also meant to be temporary. Its permit ran for twenty years. After that, the City of Paris would take ownership and could dismantle the whole thing for scrap.",
+"The tower survived because of a technology that barely existed when it was designed. To understand how, start with why it was built at all."
+],
+"rest": [
+"A Centerpiece for a Centennial",
+"Iron, Rivets and Two Years",
+"Paris Hated It First",
+"Making Itself Useful",
+"The Antenna That Went to War"
+],
+"subject": "eiffel tower"
+},
+{
+"id": "bfea4a3f-7fd9-47d2-ab99-710e8e2e0fb8",
+"slug": "a-rainy-summer-on-lake-geneva-gives-birth-to-frankenstein-bfea4a3f",
+"date": "2026-12-14",
+"category": "literature",
+"label": "Books & Literature",
+"headline": "A Rainy Summer on Lake Geneva Gives Birth to Frankenstein",
+"hook": "An 18-year-old who couldn't think of a ghost story ended up writing the novel that invented science fiction.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Lake_Geneva_by_Sentinel-2.jpg/960px-Lake_Geneva_by_Sentinel-2.jpg",
+"caption": null,
+"credit": "Copernicus Sentinel-2, ESA, CC BY-SA 3.0 igo",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Lake_Geneva_by_Sentinel-2.jpg",
+"opening": [
+"In April 1815, Mount Tambora in what is now Indonesia exploded in the largest volcanic eruption in recorded history. Its ash and sulfur drifted around the globe and dimmed the sun. By the following year, Europe and North America were living through what New Englanders called \"Eighteen Hundred and Froze to Death.\" Snow fell in June, crops failed, and bread riots broke out across Europe. On the shore of Lake Geneva in Switzerland, the bad weather kept a small group of English writers indoors, and out of their boredom came one of the most influential novels ever written."
+],
+"rest": [
+"An Unlikely Houseparty",
+"The Challenge",
+"A Waking Dream",
+"From Ghost Story to Novel",
+"An Afterlife Nobody Predicted"
+],
+"subject": "villa diodati"
+},
+{
+"id": "4ffc324e-032a-4293-b9e1-734b7dba8900",
+"slug": "the-light-bulb-maker-that-invented-your-music-then-nearly-4ffc324e",
+"date": "2026-12-14",
+"category": "business",
+"label": "Business & Brands",
+"headline": "The Light Bulb Maker That Invented Your Music, Then Nearly Went Broke",
+"hook": "Philips gave the world the cassette tape and the CD, yet by 1990 it was losing billions and laying off tens of thousands of workers.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/2025_Prinses_Irenestraat_59%2C_Asd_%28D%29.jpg/960px-2025_Prinses_Irenestraat_59%2C_Asd_%28D%29.jpg",
+"caption": null,
+"credit": "Ceescamel, CC0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:2025_Prinses_Irenestraat_59%2C_Asd_%28D%29.jpg",
+"opening": [
+"In 1891, Frederik Philips and his son Gerard opened a small factory in a former textile building in Eindhoven, a quiet town in the southern Netherlands. Their product was the incandescent light bulb, still a novelty. The timing was rough. Dozens of European rivals were making bulbs too, and the young company nearly failed in its first years before Gerard's younger brother Anton, a gifted salesman, joined and started landing big orders, including from Russia."
+],
+"rest": [
+"From Bulbs to Everything",
+"Two Inventions That Changed Listening",
+"The Near Collapse",
+"A Different Company"
+],
+"subject": "philips"
+},
+{
+"id": "a84bb39f-40b8-47e0-9a77-6f2ad7c562ed",
+"slug": "life-on-tristan-da-cunha-the-loneliest-inhabited-island-on-a84bb39f",
+"date": "2026-12-14",
+"category": "geography",
+"label": "Geography",
+"headline": "Life on Tristan da Cunha, the Loneliest Inhabited Island on Earth",
+"hook": "About 240 people live on a volcano in the middle of the South Atlantic, nearly all of them share just seven or eight surnames, and the nearest neighbors they can visit live 1,500 miles away.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Tristan_da_Cunha_ASTER.jpg/960px-Tristan_da_Cunha_ASTER.jpg",
+"caption": null,
+"credit": "NASA ASTER volcano archive jpl, Public domain",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Tristan_da_Cunha_ASTER.jpg",
+"opening": [
+"Tristan da Cunha has no airport. To reach it, you board a fishing vessel or supply ship in Cape Town, South Africa, and sail for about six days across roughly 1,750 miles (2,800 km) of open ocean. The closest inhabited place, Saint Helena, lies about 1,510 miles (2,430 km) to the north. That makes this cluster of volcanic islands the most remote inhabited archipelago on Earth.",
+"The main island is essentially one mountain, Queen Mary's Peak, rising 6,765 feet (2,062 m) from the sea. Its roughly 240 residents live in a single settlement, Edinburgh of the Seven Seas, on a narrow coastal plain at its foot."
+],
+"rest": [
+"A Garrison, a Shipwreck, a Society",
+"The Year Everyone Left",
+"How a Tiny Island Runs Itself"
+],
+"subject": "tristan da cunha"
+},
+{
+"id": "24580595-1421-4fe4-a7d5-aeb1c5f0214c",
+"slug": "after-the-hindenburg-burned-germany-tried-to-fly-again-on-24580595",
+"date": "2026-12-14",
+"category": "history",
+"label": "History",
+"headline": "After the Hindenburg Burned, Germany Tried to Fly Again on Helium",
+"hook": "The fiery 1937 crash didn't end Germany's airship dreams; a single US official's refusal to sell helium did.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/LZ_130_Graf_Zeppelin_II_at_Lowenthal_1938.jpg/960px-LZ_130_Graf_Zeppelin_II_at_Lowenthal_1938.jpg",
+"caption": null,
+"credit": "Unknown authorUnknown author, No restrictions",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:LZ_130_Graf_Zeppelin_II_at_Lowenthal_1938.jpg",
+"opening": [
+"On May 6, 1937, the 804-foot (245 m) airship Hindenburg burst into flames while landing at Lakehurst, New Jersey. In about 34 seconds, the 7 million cubic feet of hydrogen inside it burned away. Of the 97 people aboard, 35 died, along with one member of the ground crew. Newsreels carried the images worldwide, and radio reporter Herbert Morrison's anguished narration became one of the most famous broadcasts in history."
+],
+"rest": [
+"The gas Germany couldn't get",
+"One signature short"
+],
+"subject": "hindenburg disaster"
+},
+{
+"id": "e34f3405-8464-44e6-9692-b6eb034c3397",
+"slug": "why-ramanujan-thought-taxi-number-1729-was-anything-but-dull-e34f3405",
+"date": "2026-12-14",
+"category": "mathematics",
+"label": "Mathematics",
+"headline": "Why Ramanujan Thought Taxi Number 1729 Was Anything but Dull",
+"hook": "A sick man in a London nursing home heard a taxi number called dull and instantly named its secret, one he had already found years earlier while hunting near misses to a famous equation.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Srinivasa_Ramanujan-Add._MS_a94_version2_%28cropped%29.jpg/960px-Srinivasa_Ramanujan-Add._MS_a94_version2_%28cropped%29.jpg",
+"caption": null,
+"credit": "Unknown authorUnknown author, CC BY 4.0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Srinivasa_Ramanujan-Add._MS_a94_version2_%28cropped%29.jpg",
+"opening": [
+"The story is usually told as a flash of genius at a bedside. The mathematician G. H. Hardy took a taxi to visit his sick friend Srinivasa Ramanujan, mentioned that the cab's number, 1729, seemed dull, and Ramanujan replied at once that it was the smallest number expressible as the sum of two cubes in two different ways. The anecdote is true. But it rests on a partnership that began with a letter, and the number had been waiting in Ramanujan's notebooks for years."
+],
+"rest": [
+"A letter from Madras",
+"An answer while stirring vegetables",
+"The taxi to Putney",
+"What the notebooks reveal",
+"A short life, a long shadow"
+],
+"subject": "srinivasa ramanujan"
+},
+{
+"id": "9baf7bc9-ace6-4a4d-a91e-93162206d416",
+"slug": "strangers-in-a-crowd-quietly-fall-into-step-9baf7bc9",
+"date": "2026-12-14",
+"category": "sociology",
+"label": "Sociology",
+"headline": "Strangers in a Crowd Quietly Fall Into Step",
+"hook": "Put enough strangers together and their footsteps, heartbeats, and even blinks begin to line up, without anyone deciding to.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Millenium_bridge_2015.jpg/960px-Millenium_bridge_2015.jpg",
+"caption": null,
+"credit": "Ibex73, CC BY-SA 4.0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Millenium_bridge_2015.jpg",
+"opening": [
+"Synchrony is one of the oddest habits of human crowds. In 2007, researchers Ari Zivotofsky and Jeffrey Hausdorff showed that two people walking side by side tend to match their steps, even when told nothing about rhythm. Scale that up, and the effect can become strong enough to move steel.",
+"On June 10, 2000, London's Millennium Bridge opened to thousands of pedestrians. It began to sway slightly, and walkers instinctively adjusted their gait to keep balance. That pushed them into lockstep, which made the bridge sway more. It closed two days later and stayed shut for nearly two years while engineers installed dampers."
+],
+"rest": [
+"Bodies in Rhythm",
+"Why It Bonds Us"
+],
+"subject": "social synchrony"
+},
 {
 "id": "41438f89-a301-47b9-928e-56472ca1d9f8",
 "slug": "the-tiny-skull-that-rewrote-the-human-story-then-waited-41438f89",
