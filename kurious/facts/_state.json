@@ -1314,6 +1314,15 @@
 "bfea4a3f-7fd9-47d2-ab99-710e8e2e0fb8",
 "e34f3405-8464-44e6-9692-b6eb034c3397",
 "9baf7bc9-ace6-4a4d-a91e-93162206d416"
+],
+"2026-12-15": [
+"3f2d1303-80d0-4760-b61f-172b96dd1515",
+"847cdf33-0a86-4dec-88e9-3d0512384e95",
+"5aadd774-95e6-4bc2-9a2b-16e189a483dc",
+"12c17aae-222a-4b01-954e-37de8dc6eb5d",
+"10f8473f-b1b6-4500-a46c-0ec96c4d4d24",
+"e5a954e3-889a-48b4-a1fe-e14efe1e1248",
+"c085e975-a988-40d5-9b2d-b3be4661ca3d"
 ]
 },
 "full_days": {
@@ -1433,9 +1442,179 @@
 "2026-11-11": "2026-12-13",
 "2026-11-12": "2026-12-13",
 "2026-11-13": "2026-12-13",
-"2026-11-14": "2026-12-14"
+"2026-11-14": "2026-12-14",
+"2026-11-15": "2026-12-15"
 },
 "facts": [
+{
+"id": "10f8473f-b1b6-4500-a46c-0ec96c4d4d24",
+"slug": "the-voynich-manuscript-still-defeats-every-codebreaker-who-10f8473f",
+"date": "2026-12-15",
+"category": "literature",
+"label": "Books & Literature",
+"headline": "The Voynich Manuscript Still Defeats Every Codebreaker Who Tries It",
+"hook": "A 600-year-old book full of unknown plants and an alphabet found nowhere else has beaten the cryptographers who cracked Japan's wartime codes, and nobody knows whether it says anything at all.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Voynich_Manuscript_%2832%29.jpg/960px-Voynich_Manuscript_%2832%29.jpg",
+"caption": null,
+"credit": "Unknown authorUnknown author, Public domain",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Voynich_Manuscript_%2832%29.jpg",
+"opening": [
+"In a climate-controlled vault at Yale University sits a small book, about 9 by 6 inches (23 by 16 cm), catalogued as MS 408. Its roughly 240 vellum pages are crowded with flowing script and strange drawings: plants that match no known species, circular star charts, and nude women bathing in green pools connected by tubes. Every word is written in an alphabet that appears nowhere else on Earth. More than a century after it resurfaced, no one has convincingly read a single sentence."
+],
+"rest": [
+"A Bookseller's Find",
+"Older Than Anyone Expected",
+"The Codebreakers Who Failed",
+"Why It Looks Like Language",
+"The Pictures Don't Help"
+],
+"subject": "voynich manuscript"
+},
+{
+"id": "3f2d1303-80d0-4760-b61f-172b96dd1515",
+"slug": "why-your-salt-shaker-needs-a-few-grains-of-rice-3f2d1303",
+"date": "2026-12-15",
+"category": "chemistry",
+"label": "Chemistry",
+"headline": "Why Your Salt Shaker Needs a Few Grains of Rice",
+"hook": "Every grain of table salt is a near-perfect crystal, and it begins to dissolve in plain air once the humidity climbs past about 75 percent.",
+"image": "https://upload.wikimedia.org/wikipedia/commons/2/26/Wh-bragg.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+"caption": null,
+"credit": "Nobel foundation, Public domain",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Wh-bragg.jpg",
+"opening": [
+"Look closely at table salt and you'll see tiny cubes. That shape reflects its atomic structure. Sodium chloride is a lattice of alternating sodium and chloride ions, with each ion surrounded by six neighbors of the opposite charge. Neighboring sodium and chloride ions sit about 0.28 nanometers apart, and the pattern repeats in every direction.",
+"In 1913, William Lawrence Bragg and his father, William Henry Bragg, aimed X-rays at salt crystals and worked out this arrangement. It was among the first crystal structures ever solved. It also showed that salt contains no distinct sodium chloride molecules, only a continuous grid of ions held together by electric attraction."
+],
+"rest": [
+"When the air wins",
+"The rice trick"
+],
+"subject": "sodium chloride"
+},
+{
+"id": "847cdf33-0a86-4dec-88e9-3d0512384e95",
+"slug": "captain-cook-chases-venus-and-redraws-the-map-of-the-world-847cdf33",
+"date": "2026-12-15",
+"category": "exploration",
+"label": "Explorers & Expeditions",
+"headline": "Captain Cook Chases Venus and Redraws the Map of the World",
+"hook": "The voyage that charted New Zealand and eastern Australia began as a trip to time a planet crossing the Sun, with orders to hunt a continent that did not exist sealed until the job was done.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Tahiti%2C_French_Polynesia_-_NASA_Earth_Observatory.jpg/960px-Tahiti%2C_French_Polynesia_-_NASA_Earth_Observatory.jpg",
+"caption": null,
+"credit": "NASA's Earth Observatory, CC BY 2.0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Tahiti%2C_French_Polynesia_-_NASA_Earth_Observatory.jpg",
+"opening": [
+"On June 3, 1769, three men stood with telescopes on a spit of black sand in Tahiti and watched a small dark disk creep across the face of the Sun. The disk was Venus. The men were Lieutenant James Cook, astronomer Charles Green and naturalist Daniel Solander. They had sailed more than half the world to spend about six hours staring at it.",
+"That was the official reason for the voyage. Cook also carried a second set of instructions from the Admiralty, sealed until the astronomy was finished. Those orders sent him into the empty southern Pacific to find a continent that European geographers were sure must be there. It wasn't. What Cook found instead, over three voyages, changed the map of the world."
+],
+"rest": [
+"Measuring the Solar System",
+"The Sealed Orders",
+"Killing a Continent",
+"The Last Voyage"
+],
+"subject": "james cook"
+},
+{
+"id": "5aadd774-95e6-4bc2-9a2b-16e189a483dc",
+"slug": "tetris-escapes-the-soviet-union-one-falling-block-at-a-time-5aadd774",
+"date": "2026-12-15",
+"category": "games",
+"label": "Games & Puzzles",
+"headline": "Tetris Escapes the Soviet Union One Falling Block at a Time",
+"hook": "The world's most widely ported video game was written by a Soviet researcher who, for years, earned nothing from it, because the state owned his work.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Game-Boy-FL.png/960px-Game-Boy-FL.png",
+"caption": null,
+"credit": "Transfrom JPEG version and remove white background. Original by Evan-Amos., Public domain",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Game-Boy-FL.png",
+"opening": [
+"In June 1984, Alexey Pajitnov, a 28-year-old researcher at the Dorodnitsyn Computing Center of the Soviet Academy of Sciences in Moscow, was testing a computer called the Electronika 60. It had no graphics, so he built a game out of text characters: brackets standing in for blocks."
+],
+"rest": [
+"A puzzle set in motion",
+"Rights behind the Iron Curtain"
+],
+"subject": "tetris"
+},
+{
+"id": "12c17aae-222a-4b01-954e-37de8dc6eb5d",
+"slug": "the-failed-glue-that-became-the-post-it-note-12c17aae",
+"date": "2026-12-15",
+"category": "inventions",
+"label": "Inventions",
+"headline": "The Failed Glue That Became the Post-it Note",
+"hook": "One of the most successful office products ever began as a lab failure, a glue too weak to do its job, and it sat unused for six years until a church choir member grew tired of losing his place in the hymnal.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/AdhesivesForHouseUse004.jpg/960px-AdhesivesForHouseUse004.jpg",
+"caption": null,
+"credit": "Babi Hijau, Public domain",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:AdhesivesForHouseUse004.jpg",
+"opening": [
+"In 1968, a chemist named Spencer Silver was working in the central research labs of 3M, the Minnesota company then best known for sandpaper and Scotch tape. His assignment was to develop stronger adhesives, the kind that might one day help hold aircraft together. One of his experiments went the other way. The glue that came out was so weak that a sheet coated with it could be peeled off a surface and stuck down again, over and over.",
+"By the standards of his project, Silver had failed. He was too curious to throw the result away."
+],
+"rest": [
+"A glue that refused to commit",
+"The choir loft problem",
+"Harder to make than to imagine",
+"The flop before the triumph",
+"Why the delay mattered"
+],
+"subject": "adhesive"
+},
+{
+"id": "e5a954e3-889a-48b4-a1fe-e14efe1e1248",
+"slug": "the-schoolboy-trick-that-adds-any-number-sequence-in-seconds-e5a954e3",
+"date": "2026-12-15",
+"category": "mathematics",
+"label": "Mathematics",
+"headline": "The Schoolboy Trick That Adds Any Number Sequence in Seconds",
+"hook": "Asked to add every number from 1 to 100, a 9- or 10-year-old in 1780s Germany wrote one answer on his slate almost at once, and the method behind it still works on any evenly spaced list of numbers.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Carl_Friedrich_Gauss_1840_by_Jensen.jpg/960px-Carl_Friedrich_Gauss_1840_by_Jensen.jpg",
+"caption": null,
+"credit": "Christian Albrecht Jensen, Public domain",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Carl_Friedrich_Gauss_1840_by_Jensen.jpg",
+"opening": [
+"Sometime in the mid-1780s, in a crowded schoolroom in Brunswick, Germany, a teacher named J. G. Büttner gave his pupils an assignment meant to keep them quiet for a long while: add up the whole numbers from 1 to 100. One boy, Carl Friedrich Gauss, wrote a single number on his slate and set it on the teacher's desk almost immediately. It was 5,050, and it was correct.",
+"Gauss would grow up to be one of the greatest mathematicians who ever lived. He shaped number theory, astronomy, magnetism and statistics. But this small classroom moment is the story people remember, because anyone can follow the idea that made it work."
+],
+"rest": [
+"Adding from both ends",
+"A legend that grew in the telling",
+"Why it works for any evenly spaced list"
+],
+"subject": "carl friedrich gauss"
+},
+{
+"id": "c085e975-a988-40d5-9b2d-b3be4661ca3d",
+"slug": "segregation-outlived-the-laws-that-built-it-c085e975",
+"date": "2026-12-15",
+"category": "sociology",
+"label": "Sociology",
+"headline": "Segregation Outlived the Laws That Built It",
+"hook": "Redlining was outlawed in 1968, yet the maps drawn in the 1930s still predict which neighborhoods are poorer, hotter and less diverse today, because housing markets learned to run the old rules on their own.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/BristolPA_PhineasPembertonHouse.jpg/960px-BristolPA_PhineasPembertonHouse.jpg",
+"caption": null,
+"credit": "User:Magicpiano, CC BY-SA 4.0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:BristolPA_PhineasPembertonHouse.jpg",
+"opening": [
+"In 1937, surveyors for the federal Home Owners' Loan Corporation colored American neighborhoods green, blue, yellow or red. Red meant hazardous for lending, and the presence of Black residents was often reason enough. The Fair Housing Act banned that kind of discrimination in 1968. A 2018 study by the National Community Reinvestment Coalition still found that about three in four neighborhoods graded red were low-to-moderate income decades later, and most remained majority-minority.",
+"The surprise is not that the old rules did damage. It's that segregation barely needed them once it was established. A handful of self-reinforcing loops in the housing market now do most of the work."
+],
+"rest": [
+"The loop that runs itself",
+"Tipping points",
+"Why school zones lock it in"
+],
+"subject": "redlining"
+},
 {
 "id": "aeab69ec-a98b-427d-a6c2-7054d1a1fc8b",
 "slug": "the-eiffel-tower-was-built-to-come-down-aeab69ec",
