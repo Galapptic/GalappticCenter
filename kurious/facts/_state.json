@@ -1323,6 +1323,15 @@
 "10f8473f-b1b6-4500-a46c-0ec96c4d4d24",
 "e5a954e3-889a-48b4-a1fe-e14efe1e1248",
 "c085e975-a988-40d5-9b2d-b3be4661ca3d"
+],
+"2026-12-16": [
+"6bc8998b-dc70-46d6-b1b9-50ab578047e9",
+"c6b535dc-58c6-493a-ab06-affbeaf16b1d",
+"c36a8d1a-10d3-4289-9b2f-d8ca73ef44a0",
+"dd0165af-169e-4e1f-8c97-c5f08feb47fa",
+"96bf945d-56f3-44d8-b46e-ed21ec5017af",
+"a9423aaa-c3fc-4d84-a8e0-30987da5e203",
+"1e2442ef-2da2-4191-8603-554c0a5e35f9"
 ]
 },
 "full_days": {
@@ -1443,9 +1452,175 @@
 "2026-11-12": "2026-12-13",
 "2026-11-13": "2026-12-13",
 "2026-11-14": "2026-12-14",
-"2026-11-15": "2026-12-15"
+"2026-11-15": "2026-12-15",
+"2026-11-16": "2026-12-16"
 },
 "facts": [
+{
+"id": "c36a8d1a-10d3-4289-9b2f-d8ca73ef44a0",
+"slug": "two-actors-saved-half-of-shakespeare-from-oblivion-c36a8d1a",
+"date": "2026-12-16",
+"category": "literature",
+"label": "Books & Literature",
+"headline": "Two Actors Saved Half of Shakespeare From Oblivion",
+"hook": "Without a book compiled by two of his fellow actors, we would have no Macbeth, no Tempest and no Twelfth Night.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Wenceslaus-Hollar-The-second-Globe-playhouse-detail.png/960px-Wenceslaus-Hollar-The-second-Globe-playhouse-detail.png",
+"caption": null,
+"credit": "en:Wenceslaus Hollar, Public domain",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Wenceslaus-Hollar-The-second-Globe-playhouse-detail.png",
+"opening": [
+"When William Shakespeare died in 1616, about half of his plays had never been printed. They survived only as working scripts and theater copies owned by his acting company, the King's Men. Paper burned, scripts wore out, and plays were not considered literature worth keeping."
+],
+"rest": [
+"A tribute from friends",
+"The 18 plays that nearly vanished"
+],
+"subject": "first folio"
+},
+{
+"id": "6bc8998b-dc70-46d6-b1b9-50ab578047e9",
+"slug": "an-out-of-work-architect-counted-newspaper-letters-and-6bc8998b",
+"date": "2026-12-16",
+"category": "games",
+"label": "Games & Puzzles",
+"headline": "An Out-of-Work Architect Counted Newspaper Letters and Built Scrabble",
+"hook": "Every Scrabble tile's point value traces back to one jobless man in Queens who sat with the front page of The New York Times and counted letters by hand.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Scrabble_game_in_progress.jpg/960px-Scrabble_game_in_progress.jpg",
+"caption": null,
+"credit": "thebarrowboy, CC BY 2.0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Scrabble_game_in_progress.jpg",
+"opening": [
+"Scrabble became a national craze in the early 1950s, but its story starts two decades earlier, in the worst years of the Great Depression. In 1931 Alfred Mosher Butts, a Poughkeepsie-born architect in his early thirties, found himself out of work in New York City. Construction had collapsed and architects were among the first to go. Butts had time on his hands and an analytical mind. He decided to invent a game."
+],
+"rest": [
+"A Game Built Like a Building",
+"Counting the Front Page",
+"Adding the Board",
+"The Macy's Moment",
+"A Snapshot of 1930s English"
+],
+"subject": "scrabble"
+},
+{
+"id": "c6b535dc-58c6-493a-ab06-affbeaf16b1d",
+"slug": "europes-oldest-living-language-has-no-family-at-all-c6b535dc",
+"date": "2026-12-16",
+"category": "language",
+"label": "Language",
+"headline": "Europe's Oldest Living Language Has No Family at All",
+"hook": "Long before Latin, Celtic or Germanic reached the western edge of Europe, people in the western Pyrenees were already speaking a language that survives today and is related to nothing else on Earth.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Pyrenees_aerial.jpg/960px-Pyrenees_aerial.jpg",
+"caption": null,
+"credit": "kallerna, CC BY-SA 4.0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Pyrenees_aerial.jpg",
+"opening": [
+"About 750,000 people speak Basque, or Euskara, in a corner of land straddling the border between Spain and France on the Bay of Biscay. Their language is the only survivor of the tongues spoken in Western Europe before the Indo-European expansion. Spanish, French, English, German, Irish and Portuguese all descend from one ancestral language. Basque does not, and linguists have never found a living or dead relative they can prove.",
+"Linguists call such a language an isolate: a family with only one member. Isolates exist elsewhere, such as Burushaski in Pakistan and Ainu in Japan. But Basque stands out because it sits in the middle of one of the most thoroughly studied language landscapes in the world. It has outlasted Roman legions, Visigoths, Moors and centuries of state pressure."
+],
+"rest": [
+"Older than the newcomers",
+"How Basque works",
+"The search for relatives",
+"Survival, then revival"
+],
+"subject": "basque language"
+},
+{
+"id": "dd0165af-169e-4e1f-8c97-c5f08feb47fa",
+"slug": "for-sixty-years-diabetics-survived-on-insulin-from-dd0165af",
+"date": "2026-12-16",
+"category": "medicine",
+"label": "Medicine",
+"headline": "For Sixty Years, Diabetics Survived on Insulin From Slaughterhouses",
+"hook": "Before 1982, nearly every dose of insulin on Earth came from the ground-up pancreases of cows and pigs, and the very first came from dogs.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/J.J.R._Macleod_ca._1928.png/960px-J.J.R._Macleod_ca._1928.png",
+"caption": null,
+"credit": "Unknown authorUnknown author, Public domain",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:J.J.R._Macleod_ca._1928.png",
+"opening": [
+"In 1920, a diagnosis of type 1 diabetes was a death sentence. Children who developed it typically lived a year or two. The leading treatment was starvation: diets of as few as 450 calories a day, which bought a little time while patients wasted away. Doctors knew the pancreas was involved, but no one had managed to isolate whatever it made that kept blood sugar in check."
+],
+"rest": [
+"A Hunch and a Lab Full of Dogs",
+"Leonard Thompson's Second Chance",
+"Tons of Pancreas",
+"Bacteria Take Over"
+],
+"subject": "insulin"
+},
+{
+"id": "96bf945d-56f3-44d8-b46e-ed21ec5017af",
+"slug": "the-glass-instrument-accused-of-driving-listeners-mad-96bf945d",
+"date": "2026-12-16",
+"category": "music",
+"label": "Music",
+"headline": "The Glass Instrument Accused of Driving Listeners Mad",
+"hook": "For a few decades in the 1700s, one of the most fashionable instruments in Europe was also suspected of shattering nerves, and a famous hypnotist played it to put patients into trances.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Joseph_Siffrein_Duplessis_-_Benjamin_Franklin_-_Google_Art_Project.jpg/960px-Joseph_Siffrein_Duplessis_-_Benjamin_Franklin_-_Google_Art_Project.jpg",
+"caption": null,
+"credit": "Joseph-Siffred Duplessis, Public domain",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Joseph_Siffrein_Duplessis_-_Benjamin_Franklin_-_Google_Art_Project.jpg",
+"opening": [
+"Anyone who has run a wet finger around the rim of a wine glass knows the sound: a pure, hovering tone that seems to come from nowhere. In 1761, Benjamin Franklin, then living in London, watched musicians play tuned water glasses and decided he could do better. His answer was the armonica, later called the glass harmonica, and within a few years it was the sensation of European salons."
+],
+"rest": [
+"Franklin's spinning bowls",
+"The hypnotist's soundtrack",
+"A reputation for madness"
+],
+"subject": "glass harmonica"
+},
+{
+"id": "a9423aaa-c3fc-4d84-a8e0-30987da5e203",
+"slug": "mesopotamian-myth-says-humans-were-molded-from-clay-and-a9423aaa",
+"date": "2026-12-16",
+"category": "mythology",
+"label": "Mythology & Folklore",
+"headline": "Mesopotamian Myth Says Humans Were Molded From Clay and Divine Blood",
+"hook": "Nearly 4,000 years ago, Babylonian scribes wrote that people exist because a god was executed, his blood was kneaded into mud, and the result was put to work so the gods could rest.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Chaos_Monster_and_Sun_God.png/960px-Chaos_Monster_and_Sun_God.png",
+"caption": null,
+"credit": "editor Austen Henry Layard , drawing by L. Gruner, Public domain",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Chaos_Monster_and_Sun_God.png",
+"opening": [
+"Most creation stories make humanity a gift or a centerpiece. The ancient Mesopotamians told a darker and stranger version. In their myths, people were made from ordinary clay mixed with the blood of a god who had been killed for the purpose. Humans were not the crown of creation. They were the gods' replacement workforce, and a trace of divinity ran through them only because a divine body had been sacrificed to make them."
+],
+"rest": [
+"The war in the heavens",
+"Blood for a new kind of worker",
+"An older story about a strike",
+"How the tablets resurfaced",
+"Why it mattered in Babylon"
+],
+"subject": "enuma elish"
+},
+{
+"id": "1e2442ef-2da2-4191-8603-554c0a5e35f9",
+"slug": "the-stanford-prison-experiment-was-shaped-by-its-own-jailers-1e2442ef",
+"date": "2026-12-16",
+"category": "sociology",
+"label": "Sociology",
+"headline": "The Stanford Prison Experiment Was Shaped by Its Own Jailers",
+"hook": "Psychology's most famous lesson about cruel guards may say more about the professor who coached them than about human nature.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/51_Professor_Zimbardo_in_Wroc%C5%82aw_2019_%28cropped%29.jpg/960px-51_Professor_Zimbardo_in_Wroc%C5%82aw_2019_%28cropped%29.jpg",
+"caption": null,
+"credit": "Celina Strzelecka, CC BY-SA 4.0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:51_Professor_Zimbardo_in_Wroc%C5%82aw_2019_%28cropped%29.jpg",
+"opening": [
+"A note on the date first: the experiment ran in August 1971, not 1968. Stanford psychologist Philip Zimbardo turned a basement hallway of Jordan Hall into a mock jail. He recruited 24 male college students at $15 a day and assigned them by coin flip to be guards or prisoners. The study was planned for two weeks. It was stopped after six."
+],
+"rest": [
+"Six days of escalation"
+],
+"subject": "stanford prison experiment"
+},
 {
 "id": "10f8473f-b1b6-4500-a46c-0ec96c4d4d24",
 "slug": "the-voynich-manuscript-still-defeats-every-codebreaker-who-10f8473f",
