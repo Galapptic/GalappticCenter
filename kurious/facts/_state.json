@@ -1332,6 +1332,15 @@
 "96bf945d-56f3-44d8-b46e-ed21ec5017af",
 "a9423aaa-c3fc-4d84-a8e0-30987da5e203",
 "1e2442ef-2da2-4191-8603-554c0a5e35f9"
+],
+"2026-12-17": [
+"f83c5967-c1de-4627-abd1-0c9fc18e4a90",
+"bc5dca44-9f3a-4311-9636-e5d121f9ac9b",
+"357d677a-5f41-400a-96b2-6e08bf86b0ef",
+"0a73bf99-f59d-43d7-952f-1cb59c2e0d1c",
+"a64921b3-f29c-48b5-8a86-081c2cbcf8e2",
+"819a6b9b-65c4-4565-8fb5-f01775535cbd",
+"c619ac94-d65b-4646-a935-fac44ab8297e"
 ]
 },
 "full_days": {
@@ -1453,9 +1462,178 @@
 "2026-11-13": "2026-12-13",
 "2026-11-14": "2026-12-14",
 "2026-11-15": "2026-12-15",
-"2026-11-16": "2026-12-16"
+"2026-11-16": "2026-12-16",
+"2026-11-17": "2026-12-17"
 },
 "facts": [
+{
+"id": "f83c5967-c1de-4627-abd1-0c9fc18e4a90",
+"slug": "blockbuster-once-passed-on-buying-netflix-for-50-million-f83c5967",
+"date": "2026-12-17",
+"category": "business",
+"label": "Business & Brands",
+"headline": "Blockbuster Once Passed on Buying Netflix for $50 Million",
+"hook": "In 2000, Netflix's founders flew to Dallas and offered to sell their company to Blockbuster for $50 million, and they say Blockbuster's executives could barely keep a straight face.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Marc_Randolph_by_Gage_Skidmore.jpg/960px-Marc_Randolph_by_Gage_Skidmore.jpg",
+"caption": null,
+"credit": "Gage Skidmore, CC BY-SA 3.0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Marc_Randolph_by_Gage_Skidmore.jpg",
+"opening": [
+"In the spring of 2000, three men from a struggling California startup walked into a conference room on the 27th floor of a Dallas skyscraper. Reed Hastings, Marc Randolph and their chief financial officer, Barry McCarthy, had come to see John Antioco, the CEO of Blockbuster, the most powerful name in home entertainment. They had one proposal: buy Netflix for $50 million, and let us run your online business. Blockbuster said no.",
+"Ten years later, Blockbuster filed for bankruptcy. Today Netflix is worth hundreds of billions of dollars. The meeting has become business folklore, a shorthand for corporate arrogance. The real story is more interesting, and more human, than the legend."
+],
+"rest": [
+"A Giant at Its Peak",
+"The Startup Nobody Feared",
+"The Meeting in Dallas",
+"Blockbuster Fights Back, Almost",
+"The Long Fade",
+"What the Refusal Really Means"
+],
+"subject": "blockbuster video"
+},
+{
+"id": "bc5dca44-9f3a-4311-9636-e5d121f9ac9b",
+"slug": "the-spice-that-makes-your-lips-buzz-at-50-hertz-bc5dca44",
+"date": "2026-12-17",
+"category": "food",
+"label": "Food & Cuisine",
+"headline": "The Spice That Makes Your Lips Buzz at 50 Hertz",
+"hook": "Sichuan peppercorns trick the touch sensors in your lips into firing as if they were vibrating about 50 times a second, and Chinese cooks have built a cuisine around the feeling.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/%E9%9B%AA%E5%B1%B1%E4%B8%8B%E7%9A%84%E6%88%90%E9%83%BD%E5%B8%82%E5%A4%A9%E9%99%85%E7%BA%BF_Chengdu_skyline_with_snow_capped_mountains.jpg/960px-%E9%9B%AA%E5%B1%B1%E4%B8%8B%E7%9A%84%E6%88%90%E9%83%BD%E5%B8%82%E5%A4%A9%E9%99%85%E7%BA%BF_Chengdu_skyline_with_snow_capped_mountains.jpg",
+"caption": null,
+"credit": "FISU, CC BY 3.0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:%E9%9B%AA%E5%B1%B1%E4%B8%8B%E7%9A%84%E6%88%90%E9%83%BD%E5%B8%82%E5%A4%A9%E9%99%85%E7%BA%BF_Chengdu_skyline_with_snow_capped_mountains.jpg",
+"opening": [
+"Bite into a Sichuan peppercorn and nothing happens for a few seconds. Then your lips start to fizz, as if a tiny battery were pressed against them, and your tongue goes pleasantly numb. Chinese cooks call this sensation ma. Paired with the fire of chili, called la, it forms mala, the signature flavor of Sichuan cuisine."
+],
+"rest": [
+"Not a Pepper at All",
+"A Molecule That Fakes a Vibration",
+"Centuries on the Table",
+"Banned, Then Back"
+],
+"subject": "sichuan pepper"
+},
+{
+"id": "357d677a-5f41-400a-96b2-6e08bf86b0ef",
+"slug": "mastermind-began-as-a-pencil-puzzle-played-with-bulls-and-357d677a",
+"date": "2026-12-17",
+"category": "games",
+"label": "Games & Puzzles",
+"headline": "Mastermind Began as a Pencil Puzzle Played with Bulls and Cows",
+"hook": "The colorful peg game that sold more than 50 million copies started as an old pencil-and-paper number puzzle, reworked by an Israeli postmaster and telecommunications expert.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Mastermind.jpg/960px-Mastermind.jpg",
+"caption": null,
+"credit": "taken by User:ZeroOne, CC BY-SA 2.0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Mastermind.jpg",
+"opening": [
+"In 1970, Mordecai Meirowitz, an Israeli postmaster and telecommunications expert, turned a familiar paper puzzle into plastic. The puzzle was Bulls and Cows, an old code-breaking game for two players. One player picks a secret number, and the other guesses. Each guess earns a \"bull\" for every right digit in the right place and a \"cow\" for every right digit in the wrong place. Meirowitz swapped the digits for colored pegs and the scoring for small black and white markers."
+],
+"rest": [
+"From Rejection to Toy of the Year",
+"The Math Behind the Pegs"
+],
+"subject": "mastermind (board game)"
+},
+{
+"id": "0a73bf99-f59d-43d7-952f-1cb59c2e0d1c",
+"slug": "the-paper-clip-nobody-could-improve-and-nobody-patented-0a73bf99",
+"date": "2026-12-17",
+"category": "inventions",
+"label": "Inventions",
+"headline": "The Paper Clip Nobody Could Improve, and Nobody Patented",
+"hook": "The world's most familiar paper clip was never patented, and more than a century of inventors who tried to beat its three-loop shape all failed.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Wanzijia.jpg/960px-Wanzijia.jpg",
+"caption": null,
+"credit": "Hawyih, Public domain",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Wanzijia.jpg",
+"opening": [
+"In 1867 a Massachusetts man named Samuel B. Fay received US Patent 64,088 for a bent-wire clip. He meant it mainly for fastening tickets to fabric, but his application noted it could also hold papers together. It was one of the first patents for a wire paper fastener. The clip that eventually won the world's desks, though, came from somewhere else, and its story is stranger."
+],
+"rest": [
+"The clip with no inventor",
+"Decades of would-be improvements",
+"A Norwegian legend"
+],
+"subject": "paper clip"
+},
+{
+"id": "a64921b3-f29c-48b5-8a86-081c2cbcf8e2",
+"slug": "how-nice-went-from-meaning-stupid-to-meaning-pleasant-a64921b3",
+"date": "2026-12-17",
+"category": "language",
+"label": "Language",
+"headline": "How Nice Went From Meaning Stupid to Meaning Pleasant",
+"hook": "Seven hundred years ago, calling someone \"nice\" meant calling them a fool, and the word passed through shy, fussy and precise before it settled on pleasant.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/John_Gower_world_Vox_Clamantis.jpg/960px-John_Gower_world_Vox_Clamantis.jpg",
+"caption": null,
+"credit": "Unknown authorUnknown author, Public domain",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:John_Gower_world_Vox_Clamantis.jpg",
+"opening": [
+"When a medieval English writer called someone nice, it was not a compliment. The word arrived in English around 1300, borrowed from Old French, where it meant silly, simple or ignorant. Its roots go deeper still, to the Latin nescius, \"not knowing,\" built from ne- (not) and scire (to know). The same scire gives us science. Nice began life as its opposite.",
+"Over the next five centuries the word wandered through so many meanings that the Oxford English Dictionary lists more than a dozen distinct senses, several of them contradicting one another. Following its path shows how ordinary words drift, one small step at a time, until they land somewhere their first speakers would never recognize."
+],
+"rest": [
+"A fool in Chaucer's England",
+"From shy to fussy to exact",
+"The pleasant takeover",
+"Why words drift"
+],
+"subject": "nice (word)"
+},
+{
+"id": "819a6b9b-65c4-4565-8fb5-f01775535cbd",
+"slug": "strangers-in-crowds-space-themselves-out-like-atoms-in-a-819a6b9b",
+"date": "2026-12-17",
+"category": "sociology",
+"label": "Sociology",
+"headline": "Strangers in Crowds Space Themselves Out Like Atoms in a Crystal",
+"hook": "Nobody tells you where to stand on a crowded beach or train platform, yet thousands of strangers settle into gaps so even they could have been measured with a ruler.",
+"image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Crowd_in_street.jpg/960px-Crowd_in_street.jpg",
+"caption": null,
+"credit": "CC BY 2.5",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Crowd_in_street.jpg",
+"opening": [
+"Watch a beach fill up on a summer morning and a pattern emerges. The first families spread far apart. Newcomers drop their towels roughly midway between existing groups. By noon the sand looks like a loose grid. The same thing happens at bus stops, urinals, park benches and elevator walls."
+],
+"rest": [
+"The Invisible Bubble",
+"Order Without a Planner"
+],
+"subject": "proxemics"
+},
+{
+"id": "c619ac94-d65b-4646-a935-fac44ab8297e",
+"slug": "the-marathons-famous-distance-came-from-a-royal-nursery-not-c619ac94",
+"date": "2026-12-17",
+"category": "sports",
+"label": "Sports & Athletics",
+"headline": "The Marathon's Famous Distance Came From a Royal Nursery, Not Ancient Greece",
+"hook": "The extra 1.2 miles that make marathon runners suffer have nothing to do with ancient Greece: they were added so the British royal family could get a good view of the start and finish in 1908.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/BSK_CSOB_MARATON046_%2833791445325%29.jpg/960px-BSK_CSOB_MARATON046_%2833791445325%29.jpg",
+"caption": null,
+"credit": "Bratislavská župa from Bratislava, Slovakia, CC BY 2.0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:BSK_CSOB_MARATON046_%2833791445325%29.jpg",
+"opening": [
+"Every year, more than a million people run exactly 26.2 miles (42.195 km). Many believe they are retracing the steps of a Greek soldier who ran from the battlefield at Marathon to Athens in 490 BC, gasped out news of victory, and died. That run is probably a myth. The distance has even less to do with Greece. It was settled on a summer afternoon in London, around a castle lawn and a royal box."
+],
+"rest": [
+"A legend that grew in the retelling",
+"Inventing a race for 1896",
+"Every Games, a different length",
+"How London added the awkward 385 yards",
+"Making it official"
+],
+"subject": "marathon"
+},
 {
 "id": "c36a8d1a-10d3-4289-9b2f-d8ca73ef44a0",
 "slug": "two-actors-saved-half-of-shakespeare-from-oblivion-c36a8d1a",
