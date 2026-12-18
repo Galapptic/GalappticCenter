@@ -1341,6 +1341,15 @@
 "a64921b3-f29c-48b5-8a86-081c2cbcf8e2",
 "819a6b9b-65c4-4565-8fb5-f01775535cbd",
 "c619ac94-d65b-4646-a935-fac44ab8297e"
+],
+"2026-12-18": [
+"15a2d213-aff5-417f-8080-85f4e5429ef7",
+"b93fe874-9f41-408b-88ba-f10a3e736ca6",
+"33620fc0-a447-4bfc-909c-2d68e3b1a13c",
+"ffc74398-7d4f-42d4-936c-976cc6599687",
+"f540fe8b-5d4f-4c73-9719-380be8d33f86",
+"9093e881-228a-4efb-8dcd-7809d17958c3",
+"b67382bb-94a4-451e-9e1c-4d40902ff009"
 ]
 },
 "full_days": {
@@ -1463,9 +1472,180 @@
 "2026-11-14": "2026-12-14",
 "2026-11-15": "2026-12-15",
 "2026-11-16": "2026-12-16",
-"2026-11-17": "2026-12-17"
+"2026-11-17": "2026-12-17",
+"2026-11-18": "2026-12-18"
 },
 "facts": [
+{
+"id": "15a2d213-aff5-417f-8080-85f4e5429ef7",
+"slug": "why-kalahari-hunters-mock-the-best-kills-15a2d213",
+"date": "2026-12-18",
+"category": "anthropology",
+"label": "Anthropology",
+"headline": "Why Kalahari Hunters Mock the Best Kills",
+"hook": "Among the Ju/'hoan San, a hunter who brings home a huge antelope can expect to hear that it is scrawny, worthless and barely worth the walk, and that insult is the whole point.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Namibian_Bushmen_Girls.JPG/960px-Namibian_Bushmen_Girls.JPG",
+"caption": null,
+"credit": "Velatrix, CC0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Namibian_Bushmen_Girls.JPG",
+"opening": [
+"In 1964, anthropologist Richard Lee wanted to thank the Ju/'hoan San of the Dobe area, on the border of Botswana and Namibia, for letting him study them. For Christmas he bought the fattest ox he could find, a 1,200-pound (540 kg) animal. The people he had lived with for months greeted the gift with scorn. It was bags of bones, they said. It would barely feed anyone. Some predicted fights would break out over the scraps.",
+"Lee was stung. Then the ox was slaughtered, layered with fat, and everyone feasted for days. Only afterward did his friends explain the joke. They hadn't been insulting the ox. They were doing to Lee what they did to every successful hunter."
+],
+"rest": [
+"Insulting the meat",
+"Whose arrow is it?",
+"Equality takes work"
+],
+"subject": "san people"
+},
+{
+"id": "b93fe874-9f41-408b-88ba-f10a3e736ca6",
+"slug": "the-bauhaus-weavers-who-built-walls-that-listened-b93fe874",
+"date": "2026-12-18",
+"category": "artsculture",
+"label": "Arts & Culture",
+"headline": "The Bauhaus Weavers Who Built Walls That Listened",
+"hook": "One of the most celebrated textiles of the modernist era was not designed to be admired but to swallow sound in a trade union auditorium.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/6265_Dessau.JPG/960px-6265_Dessau.JPG",
+"caption": null,
+"credit": "Spyrosdrakopoulos, CC BY-SA 4.0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:6265_Dessau.JPG",
+"opening": [
+"In 1930, a 31-year-old weaver named Anni Albers submitted her diploma project at the Bauhaus in Dessau, Germany. It was a wall covering, and it was meant to be judged on performance rather than looks. Woven from cotton chenille and cellophane, it was designed for the auditorium of a new trade union school outside Berlin. The back absorbed sound. The front reflected light. The fabric did a job, and that was the point.",
+"The project captures something easy to miss about the Bauhaus. The school is remembered for tubular steel chairs and white-cubed buildings, but its weaving workshop was one of its most productive laboratories. There, textiles were treated as building materials to be engineered and tested."
+],
+"rest": [
+"The workshop nobody wanted",
+"Needs, not luxuries",
+"Engineering on the loom",
+"Scattered by history",
+"Why it still matters"
+],
+"subject": "bauhaus"
+},
+{
+"id": "33620fc0-a447-4bfc-909c-2d68e3b1a13c",
+"slug": "the-plague-wall-that-still-crosses-the-hills-of-provence-33620fc0",
+"date": "2026-12-18",
+"category": "history",
+"label": "History",
+"headline": "The Plague Wall That Still Crosses the Hills of Provence",
+"hook": "When plague killed half of Marseille in 1720, France answered with soldiers, death sentences and 17 miles of stone wall, and you can still hike beside that wall today.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Nicolas_Roze_by_Simon_Charles_Miger.jpg/960px-Nicolas_Roze_by_Simon_Charles_Miger.jpg",
+"caption": null,
+"credit": "Simon-Charles Miger / After Charles-Nicolas Cochin, Public domain",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Nicolas_Roze_by_Simon_Charles_Miger.jpg",
+"opening": [
+"On May 25, 1720, the merchant ship Grand-Saint-Antoine dropped anchor off Marseille carrying Syrian silks, cotton and bubonic plague. Several crew members had already died at sea. Merchants wanted their cargo sold at the summer fair at Beaucaire, so the ship's quarantine was cut short. Within weeks the disease had escaped into the old city's crowded lanes.",
+"By the time it burned out, about 50,000 of Marseille's roughly 90,000 people were dead. Across Provence the toll reached perhaps 100,000 or more. No doctor of the era knew that fleas on rats carried the bacterium, so no treatment worked. What finally contained the outbreak was blunt and physical: isolation enforced at gunpoint."
+],
+"rest": [
+"A City of Corpses",
+"Sealing Off a Region",
+"The Wall in the Hills",
+"What It Left Behind"
+],
+"subject": "great plague of marseille"
+},
+{
+"id": "ffc74398-7d4f-42d4-936c-976cc6599687",
+"slug": "south-african-contracts-still-run-on-17th-century-dutch-law-ffc74398",
+"date": "2026-12-18",
+"category": "law",
+"label": "Law & Justice",
+"headline": "South African Contracts Still Run on 17th-Century Dutch Law",
+"hook": "The Netherlands abolished Roman-Dutch law two centuries ago, but in a South African courtroom today a lawyer can still win a contract case by citing a book written in 1631.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Table_Mountain_DanieVDM.jpg/960px-Table_Mountain_DanieVDM.jpg",
+"caption": null,
+"credit": "Danie van der Merwe from Cape Town, South Africa, CC BY 2.0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Table_Mountain_DanieVDM.jpg",
+"opening": [
+"In 1804 the Cape of Good Hope was, briefly, Dutch again. Britain had seized the colony in 1795, then handed it back under the 1802 Treaty of Amiens to the Batavian Republic, the French-backed successor state to the old Dutch Republic. The Batavian interlude lasted barely three years. Yet it helped cement something far more durable than any flag over Cape Town: a body of law that would outlive the Dutch empire, outlast British rule, and still govern how South Africans make and break promises."
+],
+"rest": [
+"A law built from Rome and Holland",
+"Why it survived the British",
+"Promises without a price",
+"A mixed system with a constitution on top"
+],
+"subject": "roman-dutch law"
+},
+{
+"id": "f540fe8b-5d4f-4c73-9719-380be8d33f86",
+"slug": "the-young-jew-amsterdam-cursed-forever-for-rethinking-god-f540fe8b",
+"date": "2026-12-18",
+"category": "philosophy",
+"label": "Philosophy",
+"headline": "The Young Jew Amsterdam Cursed Forever for Rethinking God",
+"hook": "In 1656, Amsterdam's Portuguese-Jewish congregation cursed a 23-year-old merchant \"by day and by night,\" and the ideas behind that curse would help ignite the Enlightenment.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Amsterdam%2C_Portugese_Synagoge%2C_%2817_januari_2015%29_131.JPG/960px-Amsterdam%2C_Portugese_Synagoge%2C_%2817_januari_2015%29_131.JPG",
+"caption": null,
+"credit": "A.A.W.J. Rietman, CC BY-SA 4.0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Amsterdam%2C_Portugese_Synagoge%2C_%2817_januari_2015%29_131.JPG",
+"opening": [
+"On July 27, 1656, the leaders of Amsterdam's Talmud Torah congregation issued a herem, a writ of expulsion, against Baruch de Spinoza. He was 23, the son of a respected merchant family that had fled the Portuguese Inquisition. The decree condemned his \"abominable heresies\" and \"monstrous deeds,\" barred anyone from speaking to him or reading his writings, and was never lifted."
+],
+"rest": [
+"What he believed",
+"A quiet, dangerous life"
+],
+"subject": "baruch spinoza"
+},
+{
+"id": "9093e881-228a-4efb-8dcd-7809d17958c3",
+"slug": "does-biting-a-pencil-really-make-cartoons-funnier-9093e881",
+"date": "2026-12-18",
+"category": "psychology",
+"label": "Psychology",
+"headline": "Does Biting a Pencil Really Make Cartoons Funnier",
+"hook": "In 1988, clenching a pen between the teeth seemed to make people find cartoons funnier, and the 30-year fight over whether that's true reveals how your face and your feelings talk to each other.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Laughing_boy_at_golden_hour.jpg/960px-Laughing_boy_at_golden_hour.jpg",
+"caption": null,
+"credit": "Basile Morin, CC BY-SA 4.0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Laughing_boy_at_golden_hour.jpg",
+"opening": [
+"In the mid-1980s, psychologist Fritz Strack and his colleagues Leonard Martin and Sabine Stepper ran an experiment with a clever disguise. They told volunteers the study was about how people with disabilities might learn to write or use tools without their hands. Some participants held a felt-tip pen between their teeth, which pulls the mouth into something close to a grin. Others held it with their lips, which makes smiling nearly impossible and produces a pout.",
+"Then everyone rated how funny they found a set of cartoons from Gary Larson's The Far Side, on a scale from 0 to 9. The teeth group gave an average of about 5.1. The lips group gave about 4.3. Nobody had been told to smile, and few realized their faces were arranged in any particular way. Yet the people whose faces were set into a smile seemed to enjoy the jokes more."
+],
+"rest": [
+"Faces that talk back",
+"Why the pen was so clever",
+"Then it failed to replicate",
+"The camera question, tested",
+"What the evidence says now",
+"A smaller, truer story"
+],
+"subject": "facial feedback hypothesis"
+},
+{
+"id": "b67382bb-94a4-451e-9e1c-4d40902ff009",
+"slug": "the-first-microprocessors-were-drawn-by-hand-line-by-line-b67382bb",
+"date": "2026-12-18",
+"category": "technology",
+"label": "Technology",
+"headline": "The First Microprocessors Were Drawn by Hand, Line by Line",
+"hook": "The chip that launched the computer age was a pencil drawing many feet across, and a single misplaced line could ruin it.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Federico_Faggin_%28cropped%29.jpg/960px-Federico_Faggin_%28cropped%29.jpg",
+"caption": null,
+"credit": "Intel Free Press, CC BY-SA 2.0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Federico_Faggin_%28cropped%29.jpg",
+"opening": [
+"Intel's 4004, released in 1971, packed about 2,300 transistors onto a sliver of silicon smaller than a fingernail. No software designed it. Engineers drew every transistor and wire by hand on huge sheets, at hundreds of times actual size, using colored pencils to separate the chip's layers. Each color stood for a different material that would later be etched into the silicon."
+],
+"rest": [
+"Checking by eye",
+"Why it ended"
+],
+"subject": "microprocessor"
+},
 {
 "id": "f83c5967-c1de-4627-abd1-0c9fc18e4a90",
 "slug": "blockbuster-once-passed-on-buying-netflix-for-50-million-f83c5967",
