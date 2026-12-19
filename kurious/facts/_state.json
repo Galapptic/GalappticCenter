@@ -1350,6 +1350,15 @@
 "f540fe8b-5d4f-4c73-9719-380be8d33f86",
 "9093e881-228a-4efb-8dcd-7809d17958c3",
 "b67382bb-94a4-451e-9e1c-4d40902ff009"
+],
+"2026-12-19": [
+"fbc15046-5e0a-4d02-befa-bf7d5cc56ebd",
+"9e4eec71-3a85-498c-be8b-03d1a8f04821",
+"87be0c33-5455-4ad5-bc7a-47ca0cef2203",
+"83b8de37-0008-4efc-9630-9164dfe68a7c",
+"6082141e-f3a4-4b63-bbd6-aded141727a8",
+"bd802b5e-abd1-4761-83f3-c22889107547",
+"7598de9b-0093-4d73-ba43-c15462a18d9e"
 ]
 },
 "full_days": {
@@ -1473,9 +1482,177 @@
 "2026-11-15": "2026-12-15",
 "2026-11-16": "2026-12-16",
 "2026-11-17": "2026-12-17",
-"2026-11-18": "2026-12-18"
+"2026-11-18": "2026-12-18",
+"2026-11-19": "2026-12-19"
 },
 "facts": [
+{
+"id": "fbc15046-5e0a-4d02-befa-bf7d5cc56ebd",
+"slug": "the-arrow-straight-roads-of-chaco-canyon-lead-somewhere-fbc15046",
+"date": "2026-12-19",
+"category": "anthropology",
+"label": "Anthropology",
+"headline": "The Arrow-Straight Roads of Chaco Canyon Lead Somewhere Strange",
+"hook": "A thousand years ago, people without wheels or draft animals built roads 30 feet wide that refuse to turn for cliffs, and some of them point at the sky.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Chaco_Culture_NHP_%288023723138%29.jpg/960px-Chaco_Culture_NHP_%288023723138%29.jpg",
+"caption": null,
+"credit": "Greg Willis from Denver, CO, usa, CC BY-SA 2.0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Chaco_Culture_NHP_%288023723138%29.jpg",
+"opening": [
+"Between about 850 and 1150 CE, the Ancient Puebloans of northwestern New Mexico turned a dry, windswept canyon into the center of a world. Chaco Canyon held a dozen or more 'great houses,' masonry buildings several stories tall with hundreds of rooms. Radiating from it ran something even stranger: a web of roads, many up to 30 feet (9 m) wide, laid out with a straightness that ignored the land they crossed.",
+"The people who built them had no wheels, no horses, and no oxen. Everything moved on foot. So why would anyone need a highway?"
+],
+"rest": [
+"A Capital in the Desert",
+"Roads That Refuse to Turn",
+"The Road to Nowhere",
+"Aligned With the Sky",
+"Why Build a Road for Walkers?",
+"After Chaco"
+],
+"subject": "chaco culture national historical park"
+},
+{
+"id": "9e4eec71-3a85-498c-be8b-03d1a8f04821",
+"slug": "ben-jerrys-begins-with-a-5-course-and-a-gas-station-9e4eec71",
+"date": "2026-12-19",
+"category": "business",
+"label": "Business & Brands",
+"headline": "Ben & Jerry's Begins With a $5 Course and a Gas Station",
+"hook": "One of America's best-known ice cream brands started with two friends who split the cost of a $5 correspondence course and opened shop in an old gas station.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Jerry_Greenfield.jpg/960px-Jerry_Greenfield.jpg",
+"caption": null,
+"credit": "Dismas, CC BY-SA 3.0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Jerry_Greenfield.jpg",
+"opening": [
+"Ben Cohen and Jerry Greenfield met in seventh-grade gym class on Long Island in 1963. More than a decade later, after a bagel business proved too expensive to start, they split the cost of a $5 correspondence course in ice cream making from Penn State. It was most of their formal training."
+],
+"rest": [
+"A Gas Station Scoop Shop",
+"Activism in Every Pint"
+],
+"subject": "ben & jerry's"
+},
+{
+"id": "87be0c33-5455-4ad5-bc7a-47ca0cef2203",
+"slug": "the-clouds-that-stand-still-in-a-hurricane-force-wind-87be0c33",
+"date": "2026-12-19",
+"category": "earthspace",
+"label": "Earth & Space",
+"headline": "The Clouds That Stand Still in a Hurricane-Force Wind",
+"hook": "A lenticular cloud can sit perfectly still over a mountain for hours while air races through it at 100 miles per hour.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Lenticular_Cloud_over_Harold%27s_Cross_Dublin_Ireland_30-6-15.jpg/960px-Lenticular_Cloud_over_Harold%27s_Cross_Dublin_Ireland_30-6-15.jpg",
+"caption": null,
+"credit": "Omnisource5, CC BY-SA 4.0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Lenticular_Cloud_over_Harold%27s_Cross_Dublin_Ireland_30-6-15.jpg",
+"opening": [
+"Lenticular clouds look like stacked dinner plates or flying saucers parked over a mountain peak. They can hold their shape and position for hours. The stillness is an illusion. The air inside them is often moving at 50 to 100 miles per hour (80 to 160 km/h). The cloud stays put because it is not really an object. It is a place where the air happens to turn visible."
+],
+"rest": [
+"Waves in the sky",
+"Beautiful, and a warning"
+],
+"subject": "lenticular cloud"
+},
+{
+"id": "83b8de37-0008-4efc-9630-9164dfe68a7c",
+"slug": "ketchup-began-as-a-chinese-fish-sauce-not-a-tomato-condiment-83b8de37",
+"date": "2026-12-19",
+"category": "language",
+"label": "Language",
+"headline": "Ketchup Began as a Chinese Fish Sauce, Not a Tomato Condiment",
+"hook": "For most of its history, ketchup contained no tomatoes at all: it was a pungent fermented fish brine from southern China that British sailors tried and failed to copy.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Ketchup_20160918_181342_%28cropped%29.jpg/960px-Ketchup_20160918_181342_%28cropped%29.jpg",
+"caption": null,
+"credit": "Kim Holger Kelting, CC BY 4.0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Ketchup_20160918_181342_%28cropped%29.jpg",
+"opening": [
+"The bottle in your refrigerator carries a word older than the United States, and for most of its life that word had nothing to do with tomatoes. \"Ketchup\" comes from Hokkien, the Southern Min language of China's Fujian coast, where kê-chiap meant a brine made from fermented fish or shellfish. The tomato arrived roughly 150 years after English speakers first wrote the word down."
+],
+"rest": [
+"A Sauce From the Fujian Coast",
+"How Trade Carried the Word West",
+"Mushrooms, Walnuts and Oysters",
+"Enter the Tomato",
+"A Word That Outlived Its Meaning"
+],
+"subject": "ketchup"
+},
+{
+"id": "6082141e-f3a4-4b63-bbd6-aded141727a8",
+"slug": "the-paper-toy-that-hides-faces-you-cant-find-6082141e",
+"date": "2026-12-19",
+"category": "mathematics",
+"label": "Mathematics",
+"headline": "The Paper Toy That Hides Faces You Can't Find",
+"hook": "A strip of paper folded into a hexagon can show six different faces, and some of them stay hidden unless you flex it in exactly the right way.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Hexahexaflexagon_-_two_sides_-_01.jpg/960px-Hexahexaflexagon_-_two_sides_-_01.jpg",
+"caption": null,
+"credit": "Anna Frodesiak, CC0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Hexahexaflexagon_-_two_sides_-_01.jpg",
+"opening": [
+"In 1939, a British graduate student named Arthur H. Stone arrived at Princeton University with a problem. His English notebook paper was about an inch too wide for his American binder. He trimmed the strips off, and to pass the time he started folding them. He creased one strip into equilateral triangles and wrapped it into a hexagon. When he pinched two corners together and opened the center, the hexagon turned inside out like a flower and showed a face that had not been there before."
+],
+"rest": [
+"Six faces from one strip",
+"The flexagon committee",
+"Why the faces hide"
+],
+"subject": "hexaflexagon"
+},
+{
+"id": "bd802b5e-abd1-4761-83f3-c22889107547",
+"slug": "eshu-the-yoruba-trickster-who-rules-the-crossroads-bd802b5e",
+"date": "2026-12-19",
+"category": "mythology",
+"label": "Mythology & Folklore",
+"headline": "Eshu, the Yoruba Trickster Who Rules the Crossroads",
+"hook": "One of the most famous stories about Eshu turns on a hat that is red on one side and black on the other, and it ends a lifelong friendship in an afternoon.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Jogo_de_Ikin_Orossi.JPG/960px-Jogo_de_Ikin_Orossi.JPG",
+"caption": null,
+"credit": "Toluaye, Public domain",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Jogo_de_Ikin_Orossi.JPG",
+"opening": [
+"Two farmers in Yorubaland, in what is now southwestern Nigeria, were such close friends that people said they shared one heart. Their fields sat on either side of a road. One day Eshu walked down it wearing a hat painted red on one side and black on the other. Afterward, one friend swore the stranger wore a red hat; the other insisted it was black. They called each other liars and came to blows. Eshu then returned, showed them the hat, and laughed."
+],
+"rest": [
+"The Messenger at the Crossroads",
+"A Lesson That Depends on Where You Stand",
+"Across the Atlantic"
+],
+"subject": "èṣù"
+},
+{
+"id": "7598de9b-0093-4d73-ba43-c15462a18d9e",
+"slug": "the-bus-seat-nobody-owns-but-everyone-knows-is-taken-7598de9b",
+"date": "2026-12-19",
+"category": "sociology",
+"label": "Sociology",
+"headline": "The Bus Seat Nobody Owns but Everyone Knows Is Taken",
+"hook": "No ticket, sign or rule gives anyone a particular seat on a city bus, yet thousands of riders keep the same one for years, and other passengers quietly leave it empty for them.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Erving_Goffman_circa_1940.jpg/960px-Erving_Goffman_circa_1940.jpg",
+"caption": null,
+"credit": "Unknown authorUnknown author, Public domain",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Erving_Goffman_circa_1940.jpg",
+"opening": [
+"On the 7:42 bus, the third seat on the left belongs to a woman in a green coat. She has never been told it is hers, and no one has ever been told to keep off it. Still, on most mornings it is empty when she boards, even if the bus is half full. Scenes like this repeat on commuter routes from Boston to Berlin. They are among the clearest everyday examples of how people build order without anyone writing it down."
+],
+"rest": [
+"Territory without a deed",
+"The art of ignoring each other",
+"Familiar strangers",
+"Why the same seat?",
+"The driver as witness"
+],
+"subject": "social norm"
+},
 {
 "id": "15a2d213-aff5-417f-8080-85f4e5429ef7",
 "slug": "why-kalahari-hunters-mock-the-best-kills-15a2d213",
