@@ -1359,6 +1359,15 @@
 "6082141e-f3a4-4b63-bbd6-aded141727a8",
 "bd802b5e-abd1-4761-83f3-c22889107547",
 "7598de9b-0093-4d73-ba43-c15462a18d9e"
+],
+"2026-12-20": [
+"9abc2fff-c05c-4357-b934-9019cec903c8",
+"9d74a20c-3d59-4122-b27b-0032f8251283",
+"002295ac-d07e-4e7f-8fec-61cbe698cb59",
+"2e9a526d-98b7-4f0f-877e-bf74105ecd5a",
+"606c4fb0-a1f5-4ddd-b15a-7e1fb794c433",
+"f9fb3818-dd75-4fa1-aeb0-0d8bbdf6c5f8",
+"9485dd17-4bf8-4a44-85bc-e22dfd341458"
 ]
 },
 "full_days": {
@@ -1483,9 +1492,178 @@
 "2026-11-16": "2026-12-16",
 "2026-11-17": "2026-12-17",
 "2026-11-18": "2026-12-18",
-"2026-11-19": "2026-12-19"
+"2026-11-19": "2026-12-19",
+"2026-11-20": "2026-12-20"
 },
 "facts": [
+{
+"id": "9abc2fff-c05c-4357-b934-9019cec903c8",
+"slug": "the-dome-that-looked-hung-from-heaven-kept-trying-to-fall-9abc2fff",
+"date": "2026-12-20",
+"category": "architecture",
+"label": "Architecture",
+"headline": "The Dome That Looked Hung From Heaven Kept Trying to Fall",
+"hook": "Byzantine writers claimed the Hagia Sophia's dome hung from heaven on a golden chain, yet it collapsed just 21 years after completion, and engineers have been propping it up ever since.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Mosaic_of_Justinianus_I_-_Basilica_San_Vitale_%28Ravenna%29.jpg/960px-Mosaic_of_Justinianus_I_-_Basilica_San_Vitale_%28Ravenna%29.jpg",
+"caption": null,
+"credit": "Petar Milošević, CC BY-SA 4.0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Mosaic_of_Justinianus_I_-_Basilica_San_Vitale_%28Ravenna%29.jpg",
+"opening": [
+"When the Hagia Sophia opened in Constantinople in 537, its dome seemed to float. Forty windows ringed its base, so light poured in beneath the shell and hid the supports. The court historian Procopius wrote that it did not appear to rest on solid masonry at all, but to be suspended from heaven by a golden chain. It was a lovely image. It was also wrong, and the building spent the next 1,500 years proving it."
+],
+"rest": [
+"Built Fast, Built Bold",
+"The First Collapse",
+"Patch, Brace, Repeat",
+"Still Under Watch"
+],
+"subject": "hagia sophia"
+},
+{
+"id": "9d74a20c-3d59-4122-b27b-0032f8251283",
+"slug": "kintsugi-turns-a-broken-bowl-into-a-golden-map-of-its-past-9d74a20c",
+"date": "2026-12-20",
+"category": "artsculture",
+"label": "Arts & Culture",
+"headline": "Kintsugi Turns a Broken Bowl Into a Golden Map of Its Past",
+"hook": "In Japan, a cracked tea bowl repaired with gold can become worth more than it was before it broke, and the repair is never hidden.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Tea_bowl%2C_Korea%2C_Joseon_dynasty%2C_16th_century_AD%2C_Mishima-hakeme_type%2C_buncheong_ware%2C_stoneware_with_white_engobe_and_translucent%2C_greenish-gray_glaze%2C_gold_lacquer_-_Ethnological_Museum%2C_Berlin_-_DSC02061.JPG/960px-thumbnail.jpg",
+"caption": null,
+"credit": "Daderot, CC0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Tea_bowl%2C_Korea%2C_Joseon_dynasty%2C_16th_century_AD%2C_Mishima-hakeme_type%2C_buncheong_ware%2C_stoneware_with_white_engobe_and_translucent%2C_greenish-gray_glaze%2C_gold_lacquer_-_Ethnological_Museum%2C_Berlin_-_DSC02061.JPG",
+"opening": [
+"Most repairs try to disappear. A good glue job on a mug is one you can't find. Kintsugi, the Japanese art of mending ceramics, does the opposite. It fills cracks with lacquer dusted in powdered gold, so every fracture becomes a bright, branching line that traces exactly where the object failed. The name means \"golden joinery,\" and the philosophy behind it is that damage belongs to an object's story rather than ending it.",
+"The practice took shape in Japan roughly 500 years ago. Since then it has moved from the tea rooms of warlords to museum galleries and, more recently, to self-help books and craft kits sold online. Along the way, its meaning has stretched, though the underlying technique has changed remarkably little."
+],
+"rest": [
+"A Shogun's Ugly Staples",
+"Why a Crack Became Beautiful",
+"The Bowl That Saved a Life",
+"Sap, Patience and a Little Gold",
+"From Tea Rooms to Self-Help Shelves"
+],
+"subject": "kintsugi"
+},
+{
+"id": "002295ac-d07e-4e7f-8fec-61cbe698cb59",
+"slug": "spin-a-pool-of-mercury-and-it-becomes-a-telescope-mirror-002295ac",
+"date": "2026-12-20",
+"category": "chemistry",
+"label": "Chemistry",
+"headline": "Spin a Pool of Mercury and It Becomes a Telescope Mirror",
+"hook": "A shallow dish of liquid metal, spun at a steady speed, curves itself into a mirror good enough to see distant galaxies.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Liquid_Mirror_Telescope.jpg/960px-Liquid_Mirror_Telescope.jpg",
+"caption": null,
+"credit": "NASA Orbital Debris Program Office, Public domain",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Liquid_Mirror_Telescope.jpg",
+"opening": [
+"Pour water on a table and it spreads into a thin film. Pour mercury and it gathers into shining, rounded beads. Mercury's surface tension is about 485 millinewtons per meter, roughly six to seven times that of water. Its atoms pull on each other far more strongly than they pull on glass or wood, so the metal refuses to wet most surfaces. A larger puddle flattens under its own weight, but its edges stay rounded and its top becomes a nearly perfect mirror."
+],
+"rest": [
+"Let physics grind the lens",
+"The idea came back"
+],
+"subject": "liquid"
+},
+{
+"id": "606c4fb0-a1f5-4ddd-b15a-7e1fb794c433",
+"slug": "dinosaur-bones-keep-a-diary-you-can-read-like-tree-rings-606c4fb0",
+"date": "2026-12-20",
+"category": "paleontology",
+"label": "Dinosaurs & Fossils",
+"headline": "Dinosaur Bones Keep a Diary You Can Read Like Tree Rings",
+"hook": "A slice of fossil thinner than a sheet of paper can reveal how old a dinosaur was when it died, how fast it grew, and whether it was still a teenager.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Museum_of_the_Rockies.JPG/960px-Museum_of_the_Rockies.JPG",
+"caption": null,
+"credit": "Jllm06, Public domain",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Museum_of_the_Rockies.JPG",
+"opening": [
+"Most fossils are studied from the outside: the shape of a skull, the length of a thighbone, the curve of a claw. But some of the most revealing information about dinosaurs is locked inside the bone itself. Cut a fossil leg bone in half, grind a slice until light shines through it, and put it under a microscope, and you will often see thin dark lines circling the bone like the rings of a tree trunk. Each one marks a year in the animal's life."
+],
+"rest": [
+"Lines of arrested growth",
+"How a T. rex became king",
+"Settling the Nanotyrannus fight",
+"Not every bone tells the whole story",
+"A life history in stone"
+],
+"subject": "bone histology"
+},
+{
+"id": "2e9a526d-98b7-4f0f-877e-bf74105ecd5a",
+"slug": "silent-movies-never-had-one-true-speed-2e9a526d",
+"date": "2026-12-20",
+"category": "film",
+"label": "Film & TV",
+"headline": "Silent Movies Never Had One True Speed",
+"hook": "Before 1927, the speed of a movie depended partly on the arm of the person cranking the projector, and theater managers sometimes ordered them to hurry.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Projecteur_cin%C3%A9matographique_35mm.jpg/960px-Projecteur_cin%C3%A9matographique_35mm.jpg",
+"caption": null,
+"credit": "This photo was taken by Roman Bonnefoy ( Romanceor [parlons-en]). Feel free to u, CC BY-SA 3.0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Projecteur_cin%C3%A9matographique_35mm.jpg",
+"opening": [
+"Modern movies run at a fixed 24 frames per second, a standard so universal that few people think about it. For the first three decades of cinema, there was no such rule. Cameras and many projectors were turned by hand, and the speed of the picture depended on whoever held the crank."
+],
+"rest": [
+"A speed set by hand",
+"The projectionist's thumb on the scale",
+"Sound locks the clock",
+"Why old films look wrong today"
+],
+"subject": "hand-cranked film projector"
+},
+{
+"id": "f9fb3818-dd75-4fa1-aeb0-0d8bbdf6c5f8",
+"slug": "your-brain-will-adopt-a-rubber-hand-in-minutes-f9fb3818",
+"date": "2026-12-20",
+"category": "psychology",
+"label": "Psychology",
+"headline": "Your Brain Will Adopt a Rubber Hand in Minutes",
+"hook": "Stroke a fake hand in sync with your hidden real one, and within minutes your brain may decide the rubber limb belongs to you.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Hand%2C_fingers_-_back.jpg/960px-Hand%2C_fingers_-_back.jpg",
+"caption": null,
+"credit": "Genusfotografen (Tomas Gunnarsson) / Wikimedia, CC BY-SA 4.0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Hand%2C_fingers_-_back.jpg",
+"opening": [
+"The rubber hand illusion is often described as a 1960s discovery, but it was first published in 1998. That year, psychologists Matthew Botvinick and Jonathan Cohen of the University of Pittsburgh and Carnegie Mellon University reported it in the journal Nature, under the title \"Rubber hands 'feel' touch that eyes see.\""
+],
+"rest": [
+"The setup",
+"What it reveals"
+],
+"subject": "rubber hand illusion"
+},
+{
+"id": "9485dd17-4bf8-4a44-85bc-e22dfd341458",
+"slug": "the-long-jump-that-broke-the-measuring-device-and-stood-for-9485dd17",
+"date": "2026-12-20",
+"category": "sports",
+"label": "Sports & Athletics",
+"headline": "The Long Jump That Broke the Measuring Device and Stood for 23 Years",
+"hook": "Bob Beamon jumped so far in Mexico City that the electronic measuring device couldn't reach his landing spot, and nobody beat his mark for almost 23 years.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Ralph_Boston_1960.jpg/960px-Ralph_Boston_1960.jpg",
+"caption": null,
+"credit": "Mario De Biassi/Angelo Cozzi (Mondadori Publishers), Public domain",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Ralph_Boston_1960.jpg",
+"opening": [
+"On the afternoon of October 18, 1968, a 22-year-old from Queens, New York, sprinted down the runway at the Estadio Olímpico Universitario in Mexico City, hit the takeoff board, and flew. Bob Beamon came down 29 feet 2½ inches (8.90 m) away. The world record he broke had stood at 27 feet 4¾ inches (8.35 m). He had added almost 22 inches (55 cm) to it in a single jump.",
+"To understand how strange that was, consider the history. Since Jesse Owens set the mark at 8.13 meters in 1935, the long jump record had crept up by about 8.5 inches (22 cm) over 33 years. Beamon more than doubled that progress in roughly six seconds of running and flying."
+],
+"rest": [
+"The Jump Nobody Could Measure",
+"What Thin Air Gives a Jumper",
+"A Summer of Records at Altitude",
+"The Record That Outlived Its Era"
+],
+"subject": "long jump"
+},
 {
 "id": "fbc15046-5e0a-4d02-befa-bf7d5cc56ebd",
 "slug": "the-arrow-straight-roads-of-chaco-canyon-lead-somewhere-fbc15046",
