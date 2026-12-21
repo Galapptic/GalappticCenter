@@ -1368,6 +1368,15 @@
 "606c4fb0-a1f5-4ddd-b15a-7e1fb794c433",
 "f9fb3818-dd75-4fa1-aeb0-0d8bbdf6c5f8",
 "9485dd17-4bf8-4a44-85bc-e22dfd341458"
+],
+"2026-12-21": [
+"d4e09184-3104-4868-be2f-5a5c63d3b121",
+"487b1f80-2d76-4a82-a814-72aa4a1bec13",
+"56127bf3-1426-4c12-8a8c-77d1f57f8f9a",
+"bededbfd-debb-4e2d-94ac-080d7d826d4a",
+"58ab088b-2b12-40c7-9c9e-0b0461dfab0c",
+"b1ebb90b-9f2b-44a5-ada4-a7104da1da56",
+"1bbe1f6d-5211-4fff-89a2-8af8cac8bfee"
 ]
 },
 "full_days": {
@@ -1493,9 +1502,177 @@
 "2026-11-17": "2026-12-17",
 "2026-11-18": "2026-12-18",
 "2026-11-19": "2026-12-19",
-"2026-11-20": "2026-12-20"
+"2026-11-20": "2026-12-20",
+"2026-11-21": "2026-12-21"
 },
 "facts": [
+{
+"id": "d4e09184-3104-4868-be2f-5a5c63d3b121",
+"slug": "in-svalbard-the-sun-disappears-for-nearly-four-months-d4e09184",
+"date": "2026-12-21",
+"category": "astronomy",
+"label": "Astronomy",
+"headline": "In Svalbard the Sun Disappears for Nearly Four Months",
+"hook": "From late October to mid-February, the 2,500 people of Longyearbyen never see the sun rise, and at the darkest point even noon looks like late evening.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Longyearbyen-spisshus-2022.jpg/960px-Longyearbyen-spisshus-2022.jpg",
+"caption": null,
+"credit": "Bjørn Christian Tørrissen, CC BY-SA 4.0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Longyearbyen-spisshus-2022.jpg",
+"opening": [
+"Longyearbyen, the main town of Norway's Svalbard archipelago, sits at 78 degrees north, about 800 miles (1,300 km) from the North Pole. Around October 26 each year, the sun sets and does not rise again until about February 15. That is roughly 112 days of polar night, nearly four months with the sun entirely below the horizon."
+],
+"rest": [
+"Blame the tilt",
+"Darkness as a laboratory",
+"Living without sunrise"
+],
+"subject": "polar night"
+},
+{
+"id": "487b1f80-2d76-4a82-a814-72aa4a1bec13",
+"slug": "the-first-stock-market-was-built-around-a-corporation-with-487b1f80",
+"date": "2026-12-21",
+"category": "economics",
+"label": "Economics",
+"headline": "The First Stock Market Was Built Around a Corporation With an Army",
+"hook": "The world's first publicly traded company could wage war, mint coins, and execute prisoners, yet its shareholders had almost no say in how it was run and could only get their money back by selling to a stranger.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Replica_VOC-schip_Amsterdam.jpg/960px-Replica_VOC-schip_Amsterdam.jpg",
+"caption": null,
+"credit": "Eddo Hartmann, CC BY 3.0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Replica_VOC-schip_Amsterdam.jpg",
+"opening": [
+"On March 20, 1602, the States General of the Dutch Republic chartered the Verenigde Oostindische Compagnie, the United East India Company, known by its initials VOC. Its founders wanted it to bring pepper, nutmeg, and cloves home from Asia. Over the next two centuries it would also invent much of the machinery of modern finance, and it would build a colonial empire with its own soldiers, fortresses, and courts of law.",
+"The VOC's charter gave it a 21-year Dutch monopoly on trade east of the Cape of Good Hope and west of the Strait of Magellan. It also gave the company rights that usually belonged only to governments. The VOC could sign treaties, build forts, raise armies, wage defensive war, and appoint governors. A merchant company had been licensed to act like a state."
+],
+"rest": [
+"Anyone Could Buy In",
+"A Market Before Any Protections",
+"Spices Taken by Force",
+"An Empire on a Balance Sheet",
+"The Long Decline"
+],
+"subject": "dutch east india company"
+},
+{
+"id": "56127bf3-1426-4c12-8a8c-77d1f57f8f9a",
+"slug": "the-25-year-old-who-mapped-greenland-and-vanished-in-a-fjord-56127bf3",
+"date": "2026-12-21",
+"category": "exploration",
+"label": "Explorers & Expeditions",
+"headline": "The 25-Year-Old Who Mapped Greenland and Vanished in a Fjord",
+"hook": "Gino Watkins led one of the most ambitious Arctic expeditions of his era before most people finish graduate school, and then disappeared in a single afternoon, leaving only an empty kayak drifting in a Greenland fjord.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Cirrus_Moth_G-EBLV.jpg/960px-Cirrus_Moth_G-EBLV.jpg",
+"caption": null,
+"credit": "TSRL, CC BY-SA 3.0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Cirrus_Moth_G-EBLV.jpg",
+"opening": [
+"In July 1930, a 23-year-old Londoner named Henry George \"Gino\" Watkins sailed into East Greenland with 13 companions, two small biplanes and a question nobody could yet answer: could airliners fly from Britain to North America over the top of the world? Much of Greenland's coastline and its vast ice cap appeared on maps only as guesses. Watkins planned to replace those guesses with measurements."
+],
+"rest": [
+"An Air Route Over the Ice",
+"Learning From the Inuit",
+"An Empty Kayak",
+"What He Left Behind"
+],
+"subject": "greenland ice sheet"
+},
+{
+"id": "bededbfd-debb-4e2d-94ac-080d7d826d4a",
+"slug": "a-paris-workshop-hand-painted-color-onto-a-trip-to-the-moon-bededbfd",
+"date": "2026-12-21",
+"category": "film",
+"label": "Film & TV",
+"headline": "A Paris Workshop Hand-Painted Color Onto A Trip to the Moon",
+"hook": "Decades before color film existed, a crew of women in Paris brushed color onto more than 13,000 tiny frames of A Trip to the Moon, one dye at a time.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/M%C3%A9li%C3%A8s_portrait_%28cropped%29.png/960px-M%C3%A9li%C3%A8s_portrait_%28cropped%29.png",
+"caption": null,
+"credit": "Georges Méliès, Public domain",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:M%C3%A9li%C3%A8s_portrait_%28cropped%29.png",
+"opening": [
+"Georges Méliès's 1902 fantasy, with its rocket lodged in the eye of the Man in the Moon, is remembered as a black-and-white classic. But some audiences in 1902 saw it in vivid color. That color came from no camera. It was painted on by hand."
+],
+"rest": [
+"One color per painter",
+"Lost, then found"
+],
+"subject": "a trip to the moon"
+},
+{
+"id": "58ab088b-2b12-40c7-9c9e-0b0461dfab0c",
+"slug": "the-sami-language-reads-snow-like-a-map-58ab088b",
+"date": "2026-12-21",
+"category": "geography",
+"label": "Geography",
+"headline": "The Sami Language Reads Snow Like a Map",
+"hook": "To a reindeer herder in Arctic Norway, \"snow\" is far too vague a word to be useful, so the Sami language has about 180 more precise ones.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/%D0%A1%D1%82%D0%BE%D0%B9%D0%B1%D0%B8%D1%89%D0%B5_%D0%BD%D0%B5%D0%BD%D1%86%D0%B5%D0%B2.jpg/960px-%D0%A1%D1%82%D0%BE%D0%B9%D0%B1%D0%B8%D1%89%D0%B5_%D0%BD%D0%B5%D0%BD%D1%86%D0%B5%D0%B2.jpg",
+"caption": null,
+"credit": "Sergey.vlad.popov, CC BY-SA 4.0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:%D0%A1%D1%82%D0%BE%D0%B9%D0%B1%D0%B8%D1%89%D0%B5_%D0%BD%D0%B5%D0%BD%D1%86%D0%B5%D0%B2.jpg",
+"opening": [
+"The Sami are the Indigenous people of Sápmi, a region stretching across northern Norway, Sweden, Finland, and Russia's Kola Peninsula. Sami linguist Ole Henrik Magga, who grew up in a reindeer-herding family in Kautokeino, Norway, counted about 180 words connected to snow and ice in Northern Sami, the most widely spoken Sami language. He found roughly 1,000 more for reindeer."
+],
+"rest": [
+"Words That Do a Job",
+"A Vocabulary Under Pressure"
+],
+"subject": "sami people"
+},
+{
+"id": "b1ebb90b-9f2b-44a5-ada4-a7104da1da56",
+"slug": "vietnams-ancient-bronze-drums-were-heirlooms-worth-more-b1ebb90b",
+"date": "2026-12-21",
+"category": "history",
+"label": "History",
+"headline": "Vietnam's Ancient Bronze Drums Were Heirlooms Worth More Than Gold",
+"hook": "Some 2,000 years ago, a single bronze drum could cost a family the equivalent of dozens of buffalo, and owners kept them in the family or took them to the grave rather than give them up.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/H%C3%B2n_Tr%E1%BB%91ng_m%C3%A1i..jpg/960px-H%C3%B2n_Tr%E1%BB%91ng_m%C3%A1i..jpg",
+"caption": null,
+"credit": "Ratmanhme282020, CC BY-SA 4.0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:H%C3%B2n_Tr%E1%BB%91ng_m%C3%A1i..jpg",
+"opening": [
+"In 1924, a farmer near the village of Đông Sơn, on the Ma River in northern Vietnam's Thanh Hóa province, found bronze objects eroding from a riverbank. French archaeologists who excavated the site gave its name to an entire civilization, the Dong Son culture. It flourished in the Red River and Ma River valleys from roughly 1000 BC until the first centuries AD. Its most famous creation is the bronze drum: a hollow, waisted cylinder topped by a flat face cast with stars, birds, boats and people.",
+"These drums were made to be heard, but above all they were made to be owned. They traveled across Southeast Asia, were buried with chiefs, and were handed from parent to child for generations. Some ethnic groups in the region were still treating them as treasured heirlooms in the 20th century."
+],
+"rest": [
+"Casting a masterpiece",
+"Power you could hear",
+"Across the seas",
+"Heirlooms for 2,000 years"
+],
+"subject": "dong son bronze drum"
+},
+{
+"id": "1bbe1f6d-5211-4fff-89a2-8af8cac8bfee",
+"slug": "why-your-eyes-miss-the-gorilla-in-plain-sight-1bbe1f6d",
+"date": "2026-12-21",
+"category": "psychology",
+"label": "Psychology",
+"headline": "Why Your Eyes Miss the Gorilla in Plain Sight",
+"hook": "Half the people in a famous Harvard experiment never noticed a person in a gorilla suit thumping their chest on screen, and you probably would have missed it too.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Gorille_des_plaines_de_l%27ouest_%C3%A0_l%27Espace_Zoologique.jpg/960px-Gorille_des_plaines_de_l%27ouest_%C3%A0_l%27Espace_Zoologique.jpg",
+"caption": null,
+"credit": "Thurundir, CC BY-SA 4.0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Gorille_des_plaines_de_l%27ouest_%C3%A0_l%27Espace_Zoologique.jpg",
+"opening": [
+"Show people a crowded photo of a savanna with a lion lurking in the grass, and many will spot it, feel satisfied and stop looking. A second lion a few inches away often goes unseen. Radiologists call this \"satisfaction of search,\" and it belongs to a larger family of mental blind spots. The best known is inattentional blindness: when your attention is locked on one thing, the brain can quietly drop everything else from your experience, even things right in front of your eyes."
+],
+"rest": [
+"The gorilla nobody saw",
+"Seeing is not looking",
+"Experts are not immune",
+"When the blind spot matters",
+"A useful editor"
+],
+"subject": "inattentional blindness"
+},
 {
 "id": "9abc2fff-c05c-4357-b934-9019cec903c8",
 "slug": "the-dome-that-looked-hung-from-heaven-kept-trying-to-fall-9abc2fff",
