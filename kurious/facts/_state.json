@@ -1377,6 +1377,15 @@
 "58ab088b-2b12-40c7-9c9e-0b0461dfab0c",
 "b1ebb90b-9f2b-44a5-ada4-a7104da1da56",
 "1bbe1f6d-5211-4fff-89a2-8af8cac8bfee"
+],
+"2026-12-22": [
+"9252e3f5-02bf-4689-9e6b-b89fb5bb6474",
+"a6100eff-72dc-458c-9988-08426542272c",
+"9edfa7ba-63fb-496c-8c83-43d6a0259d07",
+"8a409eb2-6080-4dde-b0f4-2eb61c2c3771",
+"c2c7c0f9-c6f3-4e02-afbb-cae7d399f7d7",
+"a63a5366-d815-403d-aa06-f600e6ff07ed",
+"4a029942-882e-4a0c-9d6e-94cbc4cb1f8f"
 ]
 },
 "full_days": {
@@ -1503,9 +1512,173 @@
 "2026-11-18": "2026-12-18",
 "2026-11-19": "2026-12-19",
 "2026-11-20": "2026-12-20",
-"2026-11-21": "2026-12-21"
+"2026-11-21": "2026-12-21",
+"2026-11-22": "2026-12-22"
 },
 "facts": [
+{
+"id": "9252e3f5-02bf-4689-9e6b-b89fb5bb6474",
+"slug": "starbucks-takes-its-name-from-a-whaling-ships-first-mate-9252e3f5",
+"date": "2026-12-22",
+"category": "business",
+"label": "Business & Brands",
+"headline": "Starbucks Takes Its Name From a Whaling Ship's First Mate",
+"hook": "The world's biggest coffee chain is named after a minor character in Moby-Dick, and it nearly ended up called Pequod instead.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Starbucks_street_musician.jpg/960px-Starbucks_street_musician.jpg",
+"caption": null,
+"credit": "John Anderson, CC BY-SA 2.0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Starbucks_street_musician.jpg",
+"opening": [
+"In 1971, three friends who met as students at the University of San Francisco, English teacher Jerry Baldwin, history teacher Zev Siegl and writer Gordon Bowker, opened a small shop in Seattle selling whole-bean coffee, tea and spices. They did not sell brewed drinks by the cup. They needed a name, and Herman Melville's 1851 novel Moby-Dick supplied it, by a roundabout route."
+],
+"rest": [
+"Almost the Pequod",
+"The Siren in the Woodcut",
+"Where to See Her Original Form"
+],
+"subject": "starbucks"
+},
+{
+"id": "a6100eff-72dc-458c-9988-08426542272c",
+"slug": "the-tulip-bulb-that-cost-as-much-as-an-amsterdam-mansion-a6100eff",
+"date": "2026-12-22",
+"category": "economics",
+"label": "Economics",
+"headline": "The Tulip Bulb That Cost as Much as an Amsterdam Mansion",
+"hook": "In the winter of 1637, a single flower bulb could be priced like a canal house in Amsterdam, and within days the market for it simply stopped existing.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/%D7%A6%D7%91%D7%A2%D7%95%D7%A0%D7%99%D7%9D.JPG/960px-%D7%A6%D7%91%D7%A2%D7%95%D7%A0%D7%99%D7%9D.JPG",
+"caption": null,
+"credit": "Dina L, CC0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:%D7%A6%D7%91%D7%A2%D7%95%D7%A0%D7%99%D7%9D.JPG",
+"opening": [
+"In the 1630s the Dutch Republic was the richest place in Europe. Its ships dominated global trade, and Amsterdam merchants had money to spend and status to display. One of their favorite displays was a flower. Tulips had arrived from the Ottoman Empire in the late 1500s, and by the 1630s a rare bulb had become a luxury object, prized much as a painting or a jewel would be."
+],
+"rest": [
+"Beauty from a virus",
+"Trading in the wind",
+"A smaller disaster than the legend"
+],
+"subject": "tulip mania"
+},
+{
+"id": "9edfa7ba-63fb-496c-8c83-43d6a0259d07",
+"slug": "the-1803-case-where-the-supreme-court-handed-itself-its-9edfa7ba",
+"date": "2026-12-22",
+"category": "law",
+"label": "Law & Justice",
+"headline": "The 1803 Case Where the Supreme Court Handed Itself Its Greatest Power",
+"hook": "The power that lets nine unelected judges cancel acts of Congress appears nowhere in the Constitution. Chief Justice John Marshall claimed it in a lawsuit over an undelivered piece of paper, and in that same ruling he gave the plaintiff nothing.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/960px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg",
+"caption": null,
+"credit": "Joe Ravi, CC BY-SA 3.0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg",
+"opening": [
+"On February 24, 1803, the US Supreme Court met in a cramped committee room in the basement of the unfinished Capitol, because it had no building of its own. Chief Justice John Marshall read an opinion in Marbury v. Madison. On its surface the case was a squabble over a minor government job. By the time he finished, the Court had claimed the authority to void laws passed by Congress. The Constitution does not explicitly grant that power."
+],
+"rest": [
+"Midnight Judges",
+"A Trap With No Good Exit",
+"Striking Down a Law",
+"Was It Really New?",
+"The Long Shadow"
+],
+"subject": "marbury v. madison"
+},
+{
+"id": "8a409eb2-6080-4dde-b0f4-2eb61c2c3771",
+"slug": "the-oldest-killer-still-lives-inside-a-quarter-of-humanity-8a409eb2",
+"date": "2026-12-22",
+"category": "medicine",
+"label": "Medicine",
+"headline": "The Oldest Killer Still Lives Inside a Quarter of Humanity",
+"hook": "Roughly 2 billion people alive today carry the bacterium behind tuberculosis, the infectious disease that has likely killed more humans than any other.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Tuberculosis-x-ray-1.jpg/960px-Tuberculosis-x-ray-1.jpg",
+"caption": null,
+"credit": "Unknown authorUnknown author, Public domain",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Tuberculosis-x-ray-1.jpg",
+"opening": [
+"Tuberculosis has stalked humans for at least 9,000 years. Its telltale damage shows up in the spines of Egyptian mummies, and some estimates suggest it has killed over a billion people in the past two centuries alone. In 19th-century Europe and the US, it caused roughly one in four deaths and was nicknamed \"consumption\" for the way it wasted its victims away."
+],
+"rest": [
+"Finding the culprit",
+"Hiding in plain sight"
+],
+"subject": "tuberculosis"
+},
+{
+"id": "c2c7c0f9-c6f3-4e02-afbb-cae7d399f7d7",
+"slug": "isis-pieced-her-husband-back-together-and-brought-him-back-c2c7c0f9",
+"date": "2026-12-22",
+"category": "mythology",
+"label": "Mythology & Folklore",
+"headline": "Isis Pieced Her Husband Back Together and Brought Him Back From the Dead",
+"hook": "Ancient Egypt's most beloved goddess searched the length of the Nile for her husband's scattered body, bound it with linen into the first mummy, and breathed enough life back into it to conceive a son.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Portrait_of_a_philosopher%2C_maybe_Plutarch%2C_2nd_century_BC%2C_AM_Delphi%2C_0135.jpg/960px-Portrait_of_a_philosopher%2C_maybe_Plutarch%2C_2nd_century_BC%2C_AM_Delphi%2C_0135.jpg",
+"caption": null,
+"credit": "Zde, CC BY-SA 4.0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Portrait_of_a_philosopher%2C_maybe_Plutarch%2C_2nd_century_BC%2C_AM_Delphi%2C_0135.jpg",
+"opening": [
+"Few stories in the ancient world lasted as long as the one about Isis and Osiris. Egyptians told versions of it for more than 2,000 years, and worshippers carried it as far as Britain and the Rhine. It explained how kings should rule, why the Nile flooded each summer, and what happened to a person after death. At its center is a grieving wife who refused to accept that death was final."
+],
+"rest": [
+"A murder among the gods",
+"The first mummy",
+"A son for the throne",
+"Why the story endured"
+],
+"subject": "isis"
+},
+{
+"id": "a63a5366-d815-403d-aa06-f600e6ff07ed",
+"slug": "the-philosopher-who-wanted-morality-to-be-a-math-problem-a63a5366",
+"date": "2026-12-22",
+"category": "philosophy",
+"label": "Philosophy",
+"headline": "The Philosopher Who Wanted Morality to Be a Math Problem",
+"hook": "Jeremy Bentham believed every moral question could be settled by adding up pleasure and pain, and he still sits, stuffed and clothed, in a London university hallway.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Jeremy_Bentham_by_Henry_William_Pickersgill.jpg/960px-Jeremy_Bentham_by_Henry_William_Pickersgill.jpg",
+"caption": null,
+"credit": "Henry William Pickersgill, Public domain",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Jeremy_Bentham_by_Henry_William_Pickersgill.jpg",
+"opening": [
+"Utilitarianism makes a bold promise. To find the right thing to do, you count up the happiness and suffering each option would cause, then choose the one that produces the most good overall. Motives, traditions and divine commands don't settle the matter. Only consequences count."
+],
+"rest": [
+"A calculator for conscience",
+"The trouble with adding up"
+],
+"subject": "utilitarianism"
+},
+{
+"id": "4a029942-882e-4a0c-9d6e-94cbc4cb1f8f",
+"slug": "the-coldest-matter-ever-made-turns-thousands-of-atoms-into-4a029942",
+"date": "2026-12-22",
+"category": "physics",
+"label": "Physics",
+"headline": "The Coldest Matter Ever Made Turns Thousands of Atoms Into One",
+"hook": "In 1995, two physicists in Colorado chilled a cloud of rubidium atoms to 170 billionths of a degree above absolute zero, and the atoms stopped behaving like individuals and started behaving like a single giant wave.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/MOT_setup.png/960px-MOT_setup.png",
+"caption": null,
+"credit": "Jan Krieger, translated into English by User:Dumbledore, Public domain",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:MOT_setup.png",
+"opening": [
+"On June 5, 1995, in a basement lab at JILA in Boulder, Colorado, Eric Cornell and Carl Wieman watched a fuzzy cloud of about 2,000 rubidium atoms suddenly sprout a sharp, dense spike at its center. That spike was a new state of matter, one that had existed only on paper for 70 years. The atoms in it had lost their separate identities. Together they formed what physicists call a Bose–Einstein condensate: thousands of particles sharing one quantum state and acting as a single super-atom."
+],
+"rest": [
+"A prediction from a letter in Dhaka",
+"Why cold makes atoms blur",
+"Getting colder than space",
+"What one giant particle can do"
+],
+"subject": "bose–einstein condensate"
+},
 {
 "id": "d4e09184-3104-4868-be2f-5a5c63d3b121",
 "slug": "in-svalbard-the-sun-disappears-for-nearly-four-months-d4e09184",
