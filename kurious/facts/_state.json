@@ -1386,6 +1386,15 @@
 "c2c7c0f9-c6f3-4e02-afbb-cae7d399f7d7",
 "a63a5366-d815-403d-aa06-f600e6ff07ed",
 "4a029942-882e-4a0c-9d6e-94cbc4cb1f8f"
+],
+"2026-12-23": [
+"e214de62-310f-4a15-a5a2-2dd67659fbd5",
+"88108585-9bcb-4c79-8113-db5956c4e60a",
+"9c52ffc7-e02a-4520-9e31-e9973b0db4d4",
+"eeff093a-8c22-4478-8d9e-4eec5051ccb6",
+"ceb2b44a-a0c6-485d-91bb-c4b74a29d2aa",
+"2015391e-7ed7-4ff0-b4c0-7e9e21ea2983",
+"ea36616d-2710-4db6-b354-fb1a18b323f2"
 ]
 },
 "full_days": {
@@ -1513,9 +1522,176 @@
 "2026-11-19": "2026-12-19",
 "2026-11-20": "2026-12-20",
 "2026-11-21": "2026-12-21",
-"2026-11-22": "2026-12-22"
+"2026-11-22": "2026-12-22",
+"2026-11-23": "2026-12-23"
 },
 "facts": [
+{
+"id": "e214de62-310f-4a15-a5a2-2dd67659fbd5",
+"slug": "a-maya-bark-book-still-knows-when-eclipses-are-coming-e214de62",
+"date": "2026-12-23",
+"category": "anthropology",
+"label": "Anthropology",
+"headline": "A Maya Bark Book Still Knows When Eclipses Are Coming",
+"hook": "Centuries before telescopes, Maya astronomers built an eclipse table so well designed that, with periodic updates, it could have kept working for hundreds of years.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Dresden_Codex_pp.58-62_78.jpg/960px-Dresden_Codex_pp.58-62_78.jpg",
+"caption": null,
+"credit": "Unknown authorUnknown author, Public domain",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Dresden_Codex_pp.58-62_78.jpg",
+"opening": [
+"The Maya did not carve their math into bark. They painted it on bark. Scribes pounded the inner bark of fig trees into paper, coated it with lime plaster, and folded it into screen-fold books called codices. They carved their calendars in stone, on stelae and temple monuments across sites like Copán, Palenque, and Chichén Itzá. The most famous surviving codex, now in Dresden, Germany, was probably painted in the 1200s or 1300s and contains one of the ancient world's great scientific tools."
+],
+"rest": [
+"A table of warnings",
+"Four books left"
+],
+"subject": "maya calendar"
+},
+{
+"id": "88108585-9bcb-4c79-8113-db5956c4e60a",
+"slug": "no-two-gamelan-orchestras-in-bali-sound-exactly-alike-88108585",
+"date": "2026-12-23",
+"category": "artsculture",
+"label": "Arts & Culture",
+"headline": "No Two Gamelan Orchestras in Bali Sound Exactly Alike",
+"hook": "In Indonesia, a set of bronze gongs is forged to be slightly out of tune with every other set on Earth, and that is exactly the point.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Gamelan_Player_1.JPG/960px-Gamelan_Player_1.JPG",
+"caption": null,
+"credit": "Gunawan Kartapranata, CC BY-SA 3.0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Gamelan_Player_1.JPG",
+"opening": [
+"A Western orchestra tunes to a shared standard: the A above middle C, usually set at 440 vibrations per second. An oboe in Chicago can sit in with a string section in Vienna. A gamelan, the bronze percussion orchestra of Java and Bali, works on the opposite principle. Each set is forged and tuned as a single, closed family of instruments. Its pitches belong to that ensemble alone, and a gong borrowed from the next village over will sound wrong."
+],
+"rest": [
+"Tuned as one body",
+"The shimmer of paired instruments",
+"A sound that belongs to a place"
+],
+"subject": "gamelan"
+},
+{
+"id": "9c52ffc7-e02a-4520-9e31-e9973b0db4d4",
+"slug": "beneath-the-forest-floor-trees-trade-through-fungal-threads-9c52ffc7",
+"date": "2026-12-23",
+"category": "biology",
+"label": "Biology",
+"headline": "Beneath the Forest Floor, Trees Trade Through Fungal Threads",
+"hook": "A Douglas fir can pass carbon to a birch it has never touched, through a web of fungus finer than a human hair, though scientists still argue fiercely over how much that web really does.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Biogradska_suma.jpg/960px-Biogradska_suma.jpg",
+"caption": null,
+"credit": "Snežana Trifunović, CC BY-SA 3.0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Biogradska_suma.jpg",
+"opening": [
+"Pull up a seedling in almost any forest and the roots will come up wrapped in a pale fuzz. That fuzz is fungus, and it is not an infection. Roughly 80 to 90 percent of land plant species live in partnership with mycorrhizal fungi. The name comes from the Greek for \"fungus\" and \"root.\" The fungi thread into or around root cells, and the two organisms swap goods across the boundary.",
+"The trade is simple. Fungal filaments, called hyphae, are far thinner than roots and can reach into tiny soil pores that roots cannot. They bring back water, phosphorus and nitrogen. In return, the plant pays in sugar made by photosynthesis. Estimates suggest a tree may send 10 to 20 percent of the carbon it fixes underground to its fungal partners. A single teaspoon of healthy forest soil can hold several miles of hyphae."
+],
+"rest": [
+"An alliance older than trees",
+"The experiment that started it",
+"Warnings through the soil",
+"Not everyone shares fairly",
+"How much does the web really do?"
+],
+"subject": "mycorrhiza"
+},
+{
+"id": "eeff093a-8c22-4478-8d9e-4eec5051ccb6",
+"slug": "the-reaction-that-pulls-bread-from-thin-air-eeff093a",
+"date": "2026-12-23",
+"category": "chemistry",
+"label": "Chemistry",
+"headline": "The Reaction That Pulls Bread From Thin Air",
+"hook": "Roughly half the nitrogen in your body passed through a factory first, captured from the air by a reaction two German chemists tamed more than a century ago.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Atacama.png/960px-Atacama.png",
+"caption": null,
+"credit": "NASA, Public domain",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Atacama.png",
+"opening": [
+"Every breath you take is about 78 percent nitrogen, yet plants starve for it. Nitrogen gas is two atoms locked together by a triple bond, one of the strongest in chemistry, and most living things cannot break it. Crops need nitrogen to build proteins and DNA, and for most of history farmers could only supply it with manure, crop rotation, or bird droppings mined from Pacific islands."
+],
+"rest": [
+"A Looming Famine",
+"Haber's Tabletop Breakthrough",
+"Feeding Billions, Fueling War"
+],
+"subject": "haber process"
+},
+{
+"id": "ea36616d-2710-4db6-b354-fb1a18b323f2",
+"slug": "fossil-feathers-reveal-the-true-colors-of-dinosaurs-ea36616d",
+"date": "2026-12-23",
+"category": "paleontology",
+"label": "Dinosaurs & Fossils",
+"headline": "Fossil Feathers Reveal the True Colors of Dinosaurs",
+"hook": "Tucked inside fossil feathers are pigment packets so small they need an electron microscope, and they have let scientists paint dinosaurs in their real colors for the first time.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Yixian_Formation_-_Lujiatun_Unit_outcrop.png/960px-Yixian_Formation_-_Lujiatun_Unit_outcrop.png",
+"caption": null,
+"credit": "Gang Han, Jordan C. Mallon, Aaron J. Lussier, Xiao-Chun Wu, Robert Mitchell & Li, CC BY 4.0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Yixian_Formation_-_Lujiatun_Unit_outcrop.png",
+"opening": [
+"For most of the history of paleontology, the color of a dinosaur was pure guesswork. Bones say nothing about skin, and museum artists filled the gap with lizard greens and elephant grays. That changed in 2010, when two teams found that some fossilized feathers still hold the microscopic structures that once gave them color. Because of that discovery, we now know that at least a few dinosaurs had rusty stripes, iridescent black plumage, and pale bellies."
+],
+"rest": [
+"The Pigment Packets",
+"The First Colored Dinosaur",
+"Shimmer, Camouflage and Show",
+"What the Method Can't See"
+],
+"subject": "sinosauropteryx"
+},
+{
+"id": "ceb2b44a-a0c6-485d-91bb-c4b74a29d2aa",
+"slug": "grand-prismatic-springs-rainbow-is-a-map-of-microbial-ceb2b44a",
+"date": "2026-12-23",
+"category": "earthspace",
+"label": "Earth & Space",
+"headline": "Grand Prismatic Spring's Rainbow Is a Map of Microbial Neighborhoods",
+"hook": "The blazing orange and gold rings around Yellowstone's largest hot spring aren't minerals at all: they're living mats of microbes, each color marking the exact temperature its residents can stand.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Aerial_image_of_Grand_Prismatic_Spring_%28view_from_the_south%29.jpg/960px-Aerial_image_of_Grand_Prismatic_Spring_%28view_from_the_south%29.jpg",
+"caption": null,
+"credit": "Carsten Steger, CC BY-SA 4.0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_Grand_Prismatic_Spring_%28view_from_the_south%29.jpg",
+"opening": [
+"Grand Prismatic Spring, in Yellowstone's Midway Geyser Basin, is about 370 feet (113 m) across, the largest hot spring in the United States. Water wells up from its center at roughly 189°F (87°C) and cools as it spreads toward the edges. That temperature gradient is the whole secret behind its colors."
+],
+"rest": [
+"Blue in the middle, fire at the rim",
+"A living thermometer"
+],
+"subject": "grand prismatic spring"
+},
+{
+"id": "2015391e-7ed7-4ff0-b4c0-7e9e21ea2983",
+"slug": "china-printed-paper-money-six-centuries-before-europe-did-2015391e",
+"date": "2026-12-23",
+"category": "economics",
+"label": "Economics",
+"headline": "China Printed Paper Money Six Centuries Before Europe Did",
+"hook": "Merchants in 11th-century Sichuan were trading printed paper notes backed by iron coins while Europe would not see a bank-issued banknote until 1661.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/%E9%9B%AA%E5%B1%B1%E4%B8%8B%E7%9A%84%E6%88%90%E9%83%BD%E5%B8%82%E5%A4%A9%E9%99%85%E7%BA%BF_Chengdu_skyline_with_snow_capped_mountains.jpg/960px-%E9%9B%AA%E5%B1%B1%E4%B8%8B%E7%9A%84%E6%88%90%E9%83%BD%E5%B8%82%E5%A4%A9%E9%99%85%E7%BA%BF_Chengdu_skyline_with_snow_capped_mountains.jpg",
+"caption": null,
+"credit": "FISU, CC BY 3.0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:%E9%9B%AA%E5%B1%B1%E4%B8%8B%E7%9A%84%E6%88%90%E9%83%BD%E5%B8%82%E5%A4%A9%E9%99%85%E7%BA%BF_Chengdu_skyline_with_snow_capped_mountains.jpg",
+"opening": [
+"In the early 1000s, a merchant in Chengdu who wanted to buy a bolt of silk faced a heavy problem. Sichuan used iron coins rather than bronze, and they were worth so little that a single string of 1,000 of them weighed around 13 pounds (6 kg) or more. Buying anything substantial meant hauling cartloads of metal along mountain roads. The fix that Sichuan's traders came up with would reshape how the world thinks about money.",
+"Their answer was paper. Local merchant houses began accepting deposits of iron coins and handing back printed certificates that promised repayment. These notes were called jiaozi, roughly \"exchange medium.\" They traveled far more easily than the coins behind them, and soon people were spending the certificates themselves, never bothering to cash them in."
+],
+"rest": [
+"From Private Receipt to State Currency",
+"Why China, and Why Then",
+"The First Inflation Crisis",
+"Marco Polo's Astonishment",
+"Europe's Long Delay"
+],
+"subject": "jiaozi (currency)"
+},
 {
 "id": "9252e3f5-02bf-4689-9e6b-b89fb5bb6474",
 "slug": "starbucks-takes-its-name-from-a-whaling-ships-first-mate-9252e3f5",
