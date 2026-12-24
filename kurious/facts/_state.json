@@ -1395,6 +1395,15 @@
 "ceb2b44a-a0c6-485d-91bb-c4b74a29d2aa",
 "2015391e-7ed7-4ff0-b4c0-7e9e21ea2983",
 "ea36616d-2710-4db6-b354-fb1a18b323f2"
+],
+"2026-12-24": [
+"64afea61-500a-4df2-841c-e32011026ea9",
+"60964fae-b288-45ce-8e28-f98036b3256e",
+"5a59598d-3524-4d2a-be1d-1ebb5d16d634",
+"95e92473-64ff-4f00-a5ef-a2ec9a8022d1",
+"d0aa5238-5a6b-4b3a-be0c-cbdeec005e3a",
+"a42b64f3-c66b-42c8-a7f2-4ddd38a9abf1",
+"d4bc45fc-1e7b-452c-bead-a016f3e05446"
 ]
 },
 "full_days": {
@@ -1523,9 +1532,177 @@
 "2026-11-20": "2026-12-20",
 "2026-11-21": "2026-12-21",
 "2026-11-22": "2026-12-22",
-"2026-11-23": "2026-12-23"
+"2026-11-23": "2026-12-23",
+"2026-11-24": "2026-12-24"
 },
 "facts": [
+{
+"id": "64afea61-500a-4df2-841c-e32011026ea9",
+"slug": "hummingbirds-fly-backward-by-twisting-their-wings-in-figure-64afea61",
+"date": "2026-12-24",
+"category": "biology",
+"label": "Biology",
+"headline": "Hummingbirds Fly Backward by Twisting Their Wings in Figure Eights",
+"hook": "A hummingbird can fly backward, upside down for a moment, and hang motionless in midair, all because its shoulder works more like a swivel than a hinge.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Rufous_Hummingbird%2C_male_01.jpg/960px-Rufous_Hummingbird%2C_male_01.jpg",
+"caption": null,
+"credit": "VJAnderson, CC BY-SA 4.0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Rufous_Hummingbird%2C_male_01.jpg",
+"opening": [
+"Most birds get almost all their lift on the downstroke and simply recover on the way up. Hummingbirds don't waste the return trip. Their wings sweep forward, then flip nearly upside down and sweep back, tracing a flattened figure eight. Each stroke, forward and backward, pushes air down and holds the bird aloft."
+],
+"rest": [
+"A wing built like a hand",
+"The price of hovering"
+],
+"subject": "hummingbird"
+},
+{
+"id": "60964fae-b288-45ce-8e28-f98036b3256e",
+"slug": "amsterdams-richest-money-was-a-guilder-you-could-never-hold-60964fae",
+"date": "2026-12-24",
+"category": "economics",
+"label": "Economics",
+"headline": "Amsterdam's Richest Money Was a Guilder You Could Never Hold",
+"hook": "In 17th-century Amsterdam, the most trusted money in Europe had no coins at all. It existed only as entries in a bank's ledgers, and merchants paid extra to own it.",
+"image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Euro_M%C3%BCnzgeld_und_Portmonee_mit_gr%C3%BCnem_Pfeil_%28Geld%2C_Kleingeld%2C_M%C3%BCnzen%29.jpg/960px-Euro_M%C3%BCnzgeld_und_Portmonee_mit_gr%C3%BCnem_Pfeil_%28Geld%2C_Kleingeld%2C_M%C3%BCnzen%29.jpg",
+"caption": null,
+"credit": "www.elbpresse.de, CC BY-SA 4.0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Euro_M%C3%BCnzgeld_und_Portmonee_mit_gr%C3%BCnem_Pfeil_%28Geld%2C_Kleingeld%2C_M%C3%BCnzen%29.jpg",
+"opening": [
+"In the early 1600s, Amsterdam's merchants had a problem: too many coins. Dozens of foreign and domestic currencies circulated through the port, many of them clipped, worn, or debased. A merchant paid in silver might receive less metal than the coin's face value promised. With trade booming, that uncertainty was costly."
+],
+"rest": [
+"A bank built on ledgers",
+"Better than the real thing"
+],
+"subject": "amsterdam exchange bank"
+},
+{
+"id": "5a59598d-3524-4d2a-be1d-1ebb5d16d634",
+"slug": "kilimanjaro-rises-alone-three-miles-straight-up-from-the-5a59598d",
+"date": "2026-12-24",
+"category": "geography",
+"label": "Geography",
+"headline": "Kilimanjaro Rises Alone, Three Miles Straight Up From the Plains",
+"hook": "Mount Everest is taller, but no mountain on Earth climbs as far on its own as Kilimanjaro, which lifts about 16,100 feet (4,900 m) straight off the African plains with no range to lean on.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Mawenzi-from-Kibohut_800600.jpg/960px-Mawenzi-from-Kibohut_800600.jpg",
+"caption": null,
+"credit": "ProfessorX, Public domain",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Mawenzi-from-Kibohut_800600.jpg",
+"opening": [
+"Most of the world's great peaks are part of a crowd. Everest is one summit among many in the Himalayas, where the ground is already high before the climbing starts. Kilimanjaro, in northeastern Tanzania near the Kenyan border, stands by itself. Its summit, Uhuru Peak, reaches 19,341 feet (5,895 m), and the savanna at its base sits roughly 3,000 feet (900 m) above sea level. That leaves about 16,100 feet (4,900 m) of mountain rising alone from the plain."
+],
+"rest": [
+"Built by Fire, Not Folding",
+"Five Climates in One Climb",
+"Reaching the Roof of Africa"
+],
+"subject": "mount kilimanjaro"
+},
+{
+"id": "95e92473-64ff-4f00-a5ef-a2ec9a8022d1",
+"slug": "the-humble-bobby-pin-started-life-holding-hats-not-hair-95e92473",
+"date": "2026-12-24",
+"category": "inventions",
+"label": "Inventions",
+"headline": "The Humble Bobby Pin Started Life Holding Hats, Not Hair",
+"hook": "The little metal clip rattling around your bathroom drawer was shaped by Edwardian hats, a 1920s haircut scandal, and a world war that nearly made it disappear.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Bobby_pin.jpg/960px-Bobby_pin.jpg",
+"caption": null,
+"credit": "Larry D. Moore, CC BY 4.0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Bobby_pin.jpg",
+"opening": [
+"Few objects are as ordinary as the bobby pin. It costs a fraction of a cent to make, vanishes into couch cushions by the dozen, and almost nobody gives it a second thought. Yet its shape, its name and its place in nearly every American home trace back to an earlier problem than hairstyling: keeping a hat on a woman's head."
+],
+"rest": [
+"Pins for hats, pins for hair",
+"The haircut that changed everything",
+"Hats again, but smaller",
+"Small design, clever details",
+"Rationed, then everywhere"
+],
+"subject": "bobby pin"
+},
+{
+"id": "d0aa5238-5a6b-4b3a-be0c-cbdeec005e3a",
+"slug": "the-map-problem-that-only-a-computer-could-solve-d0aa5238",
+"date": "2026-12-24",
+"category": "mathematics",
+"label": "Mathematics",
+"headline": "The Map Problem That Only a Computer Could Solve",
+"hook": "In 1976, two mathematicians proved a 124-year-old conjecture by letting a computer check cases for over 1,000 hours, and some of their colleagues have never quite forgiven them.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/The_Great_Globe%2C_Guyot_Hall%2C_Princeton_University.jpg/960px-The_Great_Globe%2C_Guyot_Hall%2C_Princeton_University.jpg",
+"caption": null,
+"credit": "David Keddie, CC BY-SA 4.0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:The_Great_Globe%2C_Guyot_Hall%2C_Princeton_University.jpg",
+"opening": [
+"In October 1852, a young London law graduate named Francis Guthrie was coloring a map of the counties of England. He noticed that four colors were enough to make sure no two bordering counties shared one. He wondered whether four colors would always be enough for any map, no matter how tangled. His brother Frederick passed the question to the mathematician Augustus De Morgan, who could not answer it. Neither could anyone else for the next 124 years."
+],
+"rest": [
+"Simple to Ask, Brutal to Answer",
+"1,936 Cases and a Mainframe",
+"Is It Really a Proof?"
+],
+"subject": "four color theorem"
+},
+{
+"id": "a42b64f3-c66b-42c8-a7f2-4ddd38a9abf1",
+"slug": "every-sunny-day-shows-you-a-sun-that-is-eight-minutes-old-a42b64f3",
+"date": "2026-12-24",
+"category": "physics",
+"label": "Physics",
+"headline": "Every Sunny Day Shows You a Sun That Is Eight Minutes Old",
+"hook": "If the Sun vanished right now, it would keep shining in your sky for another eight minutes and twenty seconds, and you would have no way of knowing.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Full_cycle_of_a_Sunset_on_the_high_plains_of_the_Mojave_Desert.jpg/960px-Full_cycle_of_a_Sunset_on_the_high_plains_of_the_Mojave_Desert.jpg",
+"caption": null,
+"credit": "Jessie Eastland, CC BY-SA 3.0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Full_cycle_of_a_Sunset_on_the_high_plains_of_the_Mojave_Desert.jpg",
+"opening": [
+"Sunlight feels immediate. You step outside, it warms your face, and it seems to be arriving from the Sun right now. It isn't. The light hitting your skin left the Sun's surface about 8 minutes and 20 seconds ago. In that time it crossed roughly 93 million miles (150 million km) of nearly empty space, moving at about 186,000 miles (300,000 km) per second.",
+"So the Sun you see is a recording, and it is always slightly out of date. The same is true of everything you look at. The difference is only in how old the light is."
+],
+"rest": [
+"The arithmetic of a delay",
+"The first person to time light",
+"Older light than you think",
+"A universe seen in the past tense",
+"Why the delay is fundamental"
+],
+"subject": "speed of light"
+},
+{
+"id": "d4bc45fc-1e7b-452c-bead-a016f3e05446",
+"slug": "the-1904-olympic-marathon-was-a-sweltering-poisoned-car-d4bc45fc",
+"date": "2026-12-24",
+"category": "sports",
+"label": "Sports & Athletics",
+"headline": "The 1904 Olympic Marathon Was a Sweltering, Poisoned, Car-Assisted Mess",
+"hook": "The first man across the finish line of the 1904 Olympic marathon had ridden about 11 miles in a car, and the actual winner was being kept upright with rat poison.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Marathon_Hicks1904.jpg/960px-Marathon_Hicks1904.jpg",
+"caption": null,
+"credit": "Unknown authorUnknown author, Public domain",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Marathon_Hicks1904.jpg",
+"opening": [
+"At 3:03 p.m. on August 30, 1904, thirty-two men lined up at Francis Field in St. Louis, Missouri, to run the Olympic marathon. The temperature was around 90°F (32°C). The course ran about 24.85 miles (40 km) over unpaved country roads and seven hills. Fewer than half the field would finish. The race that followed remains the strangest in Olympic history, and it reshaped how the sport thinks about heat, water and doping."
+],
+"rest": [
+"An Olympics Bolted onto a World's Fair",
+"The Man Who Took the Car",
+"A Winner Kept Going on Strychnine",
+"The Mailman, the Orchard and the Dogs",
+"What the Heat Was Really Doing",
+"The Race That Nearly Ended the Event"
+],
+"subject": "1904 summer olympics marathon"
+},
 {
 "id": "e214de62-310f-4a15-a5a2-2dd67659fbd5",
 "slug": "a-maya-bark-book-still-knows-when-eclipses-are-coming-e214de62",
