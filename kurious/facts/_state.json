@@ -1404,6 +1404,15 @@
 "d0aa5238-5a6b-4b3a-be0c-cbdeec005e3a",
 "a42b64f3-c66b-42c8-a7f2-4ddd38a9abf1",
 "d4bc45fc-1e7b-452c-bead-a016f3e05446"
+],
+"2026-12-25": [
+"0039b9d9-cf4d-49ef-92d3-df9b00ca1a82",
+"070f27fe-93f9-42bb-8c4d-adc2fb27594a",
+"a4073186-d3f7-4989-b21d-a6bc5dc78c06",
+"42469a5b-2ce0-4076-a8f2-dd5e349b6141",
+"fa2c1355-8a85-41c9-a6d3-10f17f935f0d",
+"2e0f5499-1777-4fdf-aa44-8b5ff6c26962",
+"db16fd0c-c4d3-4129-9840-ea81d47dd84d"
 ]
 },
 "full_days": {
@@ -1533,9 +1542,179 @@
 "2026-11-21": "2026-12-21",
 "2026-11-22": "2026-12-22",
 "2026-11-23": "2026-12-23",
-"2026-11-24": "2026-12-24"
+"2026-11-24": "2026-12-24",
+"2026-11-25": "2026-12-25"
 },
 "facts": [
+{
+"id": "0039b9d9-cf4d-49ef-92d3-df9b00ca1a82",
+"slug": "three-men-read-genesis-to-earth-from-lunar-orbit-0039b9d9",
+"date": "2026-12-25",
+"category": "astronomy",
+"label": "Astronomy",
+"headline": "Three Men Read Genesis to Earth From Lunar Orbit",
+"hook": "On Christmas Eve 1968, about a billion people heard the first words of the Bible read aloud from a spacecraft circling the Moon, and the broadcast led to a lawsuit that went all the way to the Supreme Court.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Apollo_11_Launch_-_GPN-2000-000630.jpg/960px-Apollo_11_Launch_-_GPN-2000-000630.jpg",
+"caption": null,
+"credit": "NASA, Public domain",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Apollo_11_Launch_-_GPN-2000-000630.jpg",
+"opening": [
+"On December 24, 1968, Frank Borman, Jim Lovell and Bill Anders were roughly 240,000 miles (386,000 km) from home, the first humans ever to leave Earth's orbit. On their ninth lap around the Moon, with a grainy black-and-white camera pointed at the cratered surface sliding past 70 miles (112 km) below, they took turns reading the first ten verses of the Book of Genesis. It was the most-watched broadcast in history up to that point."
+],
+"rest": [
+"A Gamble in a Bad Year",
+"Choosing the Words",
+"The Picture That Came With It",
+"A Lawsuit Over Scripture",
+"What Came Home"
+],
+"subject": "apollo 8"
+},
+{
+"id": "070f27fe-93f9-42bb-8c4d-adc2fb27594a",
+"slug": "how-a-chicago-illustrator-gave-santa-claus-his-face-for-070f27fe",
+"date": "2026-12-25",
+"category": "business",
+"label": "Business & Brands",
+"headline": "How a Chicago Illustrator Gave Santa Claus His Face for Coca-Cola",
+"hook": "Coca-Cola didn't invent the red-suited Santa, but a Swedish-American painter working for the company from 1931 to 1964 fixed his warm, grandfatherly face in the world's imagination.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Jaroslav_%C4%8Cerm%C3%A1k_%281831_-_1878%29_-_Sv._Mikul%C3%A1%C5%A1_%28cropped%29.jpg/960px-Jaroslav_%C4%8Cerm%C3%A1k_%281831_-_1878%29_-_Sv._Mikul%C3%A1%C5%A1_%28cropped%29.jpg",
+"caption": null,
+"credit": "Jaroslav Čermák, Public domain",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Jaroslav_%C4%8Cerm%C3%A1k_%281831_-_1878%29_-_Sv._Mikul%C3%A1%C5%A1_%28cropped%29.jpg",
+"opening": [
+"Ask almost anyone to picture Santa Claus and the same figure appears: a broad, rosy-cheeked man with a full white beard, twinkling eyes, a red suit trimmed with white fur, and a wide black belt. That image feels ancient, but its most influential version was painted in a Chicago studio during the Great Depression, on commission from a soft-drink company that wanted people to buy cold drinks in December.",
+"The painter was Haddon Sundblom, and between 1931 and 1964 he created Santa portraits for Coca-Cola's holiday advertising every year. Those ads ran in magazines such as The Saturday Evening Post, Ladies' Home Journal and National Geographic, and later on billboards and store displays. Over three decades they turned one artist's idea of Santa into the default."
+],
+"rest": [
+"A Santa Still in Flux",
+"Why a Soda Company Wanted Santa",
+"The Painter Behind the Beard",
+"Thirty-Three Years of Christmas",
+"Myth Versus Influence"
+],
+"subject": "haddon sundblom"
+},
+{
+"id": "a4073186-d3f7-4989-b21d-a6bc5dc78c06",
+"slug": "department-stores-built-the-christmas-shopping-season-on-a4073186",
+"date": "2026-12-25",
+"category": "economics",
+"label": "Economics",
+"headline": "Department Stores Built the Christmas Shopping Season on Credit",
+"hook": "In 1939, a department store executive persuaded the President of the United States to move Thanksgiving so Americans would have an extra week to shop, and charge accounts helped make that week worth fighting for.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/NYC-manhattan-macys.jpg/960px-NYC-manhattan-macys.jpg",
+"caption": null,
+"credit": "Balou46, CC BY-SA 4.0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:NYC-manhattan-macys.jpg",
+"opening": [
+"For most of the 1800s, Christmas in America was a modest affair. Gifts were small, often homemade, and bought in the last few days of December, if at all. Historian Stephen Nissenbaum, in his 1996 book The Battle for Christmas, traced how merchants spent the late 19th century working to turn the holiday into the year's great buying event. Department stores, the new retail palaces of the industrial city, led that effort."
+],
+"rest": [
+"Santa Moves Into the Store",
+"Buy Now, Pay Later",
+"The Year Thanksgiving Moved",
+"The Legacy in Your Wallet"
+],
+"subject": "christmas shopping"
+},
+{
+"id": "42469a5b-2ce0-4076-a8f2-dd5e349b6141",
+"slug": "the-first-christmas-tree-lights-came-from-edisons-inner-42469a5b",
+"date": "2026-12-25",
+"category": "inventions",
+"label": "Inventions",
+"headline": "The First Christmas Tree Lights Came From Edison's Inner Circle",
+"hook": "The first electric Christmas tree lit up a Manhattan parlor in 1882, and its descendants shared a maddening flaw for decades: when one bulb died, the whole strand went dark.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/A1_Christmas_Tree_photo.jpg/960px-A1_Christmas_Tree_photo.jpg",
+"caption": null,
+"credit": "William Warby, CC BY 2.0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:A1_Christmas_Tree_photo.jpg",
+"opening": [
+"In December 1882, three years after Thomas Edison demonstrated a practical incandescent bulb, a reporter visited a house on East 36th Street in New York City and found something no one had seen before. A Christmas tree glowed with 80 small electric bulbs in red, white and blue. The tree slowly turned on a motorized base, and the lights blinked as it rotated.",
+"The owner was Edward Hibberd Johnson, Edison's longtime associate and a vice president of the Edison Electric Light Company. He had the bulbs wired by hand, and the reporter, William Augustus Croffut of the Detroit Post and Tribune, wrote that he could hardly imagine anything prettier. Most other papers ignored it, and many people dismissed it as a publicity stunt."
+],
+"rest": [
+"A Luxury for the Wired Few",
+"The Weakest Link",
+"How the Problem Got Fixed"
+],
+"subject": "christmas lights"
+},
+{
+"id": "fa2c1355-8a85-41c9-a6d3-10f17f935f0d",
+"slug": "europes-christmas-holly-doubled-as-a-risky-folk-medicine-fa2c1355",
+"date": "2026-12-25",
+"category": "medicine",
+"label": "Medicine",
+"headline": "Europe's Christmas Holly Doubled as a Risky Folk Medicine",
+"hook": "A dozen raw holly berries were once prescribed as a morning purge, the same berries poison centers now get calls about every December.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Ilex-aquifolium_%28Europaeische_Stechpalme-1%29.jpg/960px-Ilex-aquifolium_%28Europaeische_Stechpalme-1%29.jpg",
+"caption": null,
+"credit": "Jürgen Howaldt, CC BY-SA 2.0 de",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Ilex-aquifolium_%28Europaeische_Stechpalme-1%29.jpg",
+"opening": [
+"European holly, Ilex aquifolium, is now mostly something to hang on a door. For most of recorded history, though, the glossy evergreen with scarlet berries was also a medicine cabinet. Healers across Britain, France, Germany, and the Mediterranean used its berries, leaves, and bark against colic, fevers, gout, and dysentery. The cures were real in one sense: holly is pharmacologically active. That is exactly why they were dangerous."
+],
+"rest": [
+"A Plant Older Than Christmas",
+"Culpeper's Dozen Berries",
+"What's Actually in the Berries",
+"Holly's Caffeinated Cousins",
+"From Remedy to Decoration"
+],
+"subject": "ilex aquifolium"
+},
+{
+"id": "2e0f5499-1777-4fdf-aa44-8b5ff6c26962",
+"slug": "a-cricket-ball-swings-because-its-seam-trips-the-air-2e0f5499",
+"date": "2026-12-25",
+"category": "sports",
+"label": "Sports & Athletics",
+"headline": "A Cricket Ball Swings Because Its Seam Trips the Air",
+"hook": "A ball bowled at 85 mph can curve nearly a foot in midair, and the whole trick comes down to a ridge of stitching about a millimeter high.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/JIMMY_ANDERSON.jpg/960px-JIMMY_ANDERSON.jpg",
+"caption": null,
+"credit": "NAPARAZZI, CC BY-SA 2.0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:JIMMY_ANDERSON.jpg",
+"opening": [
+"A cricket ball's leather halves are joined by a raised seam of six rows of stitching. Swing bowlers grip it so the seam points about 20 degrees toward the slips, then release it so it spins backward along that line. As the ball travels, the seam faces the oncoming air on one side only, and that asymmetry is enough to bend its path by as much as 30 inches (76 cm) between bowler and batter."
+],
+"rest": [
+"Rough Air Clings Longer",
+"Why Players Polish One Side"
+],
+"subject": "cricket ball"
+},
+{
+"id": "db16fd0c-c4d3-4129-9840-ea81d47dd84d",
+"slug": "every-old-tv-picture-began-with-a-glowing-wire-in-a-vacuum-db16fd0c",
+"date": "2026-12-25",
+"category": "technology",
+"label": "Technology",
+"headline": "Every Old TV Picture Began With a Glowing Wire in a Vacuum",
+"hook": "For more than half a century, every image on every television screen was painted by a beam of electrons boiled off a red-hot wire and flung at the glass faster than the eye could follow.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Museum_f%C3%BCr_Kommunikation_-_Depot_Heusenstamm_-_Technik_12_-_Flickr_-_KlausNahr.jpg/960px-Museum_f%C3%BCr_Kommunikation_-_Depot_Heusenstamm_-_Technik_12_-_Flickr_-_KlausNahr.jpg",
+"caption": null,
+"credit": "Klaus Nahr from Germany, CC BY-SA 2.0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Museum_f%C3%BCr_Kommunikation_-_Depot_Heusenstamm_-_Technik_12_-_Flickr_-_KlausNahr.jpg",
+"opening": [
+"At the narrow back of a cathode ray tube sat a tiny filament, heated until it glowed like a toaster coil. That heat shook electrons loose from a metal cathode, a process called thermionic emission. A high voltage, often 25,000 volts in a color set, then hurled them forward through a near-perfect vacuum toward the screen."
+],
+"rest": [
+"Painting With a Beam",
+"From Lab Curiosity to Living Room",
+"Heavy, Hot, and Gone"
+],
+"subject": "cathode-ray tube"
+},
 {
 "id": "64afea61-500a-4df2-841c-e32011026ea9",
 "slug": "hummingbirds-fly-backward-by-twisting-their-wings-in-figure-64afea61",
