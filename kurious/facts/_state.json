@@ -1413,6 +1413,15 @@
 "fa2c1355-8a85-41c9-a6d3-10f17f935f0d",
 "2e0f5499-1777-4fdf-aa44-8b5ff6c26962",
 "db16fd0c-c4d3-4129-9840-ea81d47dd84d"
+],
+"2026-12-26": [
+"d1ffbb9a-056d-4fff-9b46-3be8334ee837",
+"b60f6566-cd2e-4f79-a11c-8fe01889d25e",
+"4e8c6019-1178-4186-b448-77687b7add53",
+"c3897456-aef4-4762-992e-b7c489a49f73",
+"f0a82efe-0d9b-4043-83fe-f1de7e888b2d",
+"b2b7694c-224b-40fa-8087-3f6b3246b778",
+"4a4e430c-1019-4448-b158-d655564d1558"
 ]
 },
 "full_days": {
@@ -1543,9 +1552,178 @@
 "2026-11-22": "2026-12-22",
 "2026-11-23": "2026-12-23",
 "2026-11-24": "2026-12-24",
-"2026-11-25": "2026-12-25"
+"2026-11-25": "2026-12-25",
+"2026-11-26": "2026-12-26"
 },
 "facts": [
+{
+"id": "d1ffbb9a-056d-4fff-9b46-3be8334ee837",
+"slug": "how-gothic-builders-saved-their-cathedrals-by-leaning-on-d1ffbb9a",
+"date": "2026-12-26",
+"category": "architecture",
+"label": "Architecture",
+"headline": "How Gothic Builders Saved Their Cathedrals by Leaning on Thin Air",
+"hook": "The stone arms that make Gothic cathedrals look weightless began as a fix for walls that were starting to push outward under their own soaring roofs.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/L%C3%BCbeck_Marienkirche_Strebeb%C3%B6gen.jpg/960px-L%C3%BCbeck_Marienkirche_Strebeb%C3%B6gen.jpg",
+"caption": null,
+"credit": "Andreas Praefcke, CC BY 3.0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:L%C3%BCbeck_Marienkirche_Strebeb%C3%B6gen.jpg",
+"opening": [
+"Walk around the east end of Notre-Dame de Paris and the building seems to be held up by a ring of stone arms. Each one leaps across the side aisles and presses against the upper wall, 50 feet or more above the ground. These are flying buttresses, and they have become a shorthand for Gothic architecture itself. They were not born as decoration. They came out of a hard problem that medieval masons met again and again: a tall stone vault always pushes sideways, and the walls holding it up tend to lean, crack, and spread.",
+"The story usually told is simple. Builders raised their vaults too high, the walls began to bulge, and someone propped them up with arches. The real history is more interesting. It runs from emergency repair to deliberate design within roughly a single generation."
+],
+"rest": [
+"The problem with stone ceilings",
+"Walls that started to lean",
+"What Notre-Dame's stones reveal",
+"From fix to signature",
+"When the formula broke",
+"Tested by fire"
+],
+"subject": "flying buttress"
+},
+{
+"id": "b60f6566-cd2e-4f79-a11c-8fe01889d25e",
+"slug": "europa-hides-more-water-than-all-of-earths-oceans-b60f6566",
+"date": "2026-12-26",
+"category": "astronomy",
+"label": "Astronomy",
+"headline": "Europa Hides More Water Than All of Earth's Oceans",
+"hook": "A moon smaller than our own carries roughly twice as much liquid water as every ocean on Earth, locked under a cracked shell of ice 390 million miles from the Sun.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Europa_-_Perijove_45_%28cropped%29.png/960px-Europa_-_Perijove_45_%28cropped%29.png",
+"caption": null,
+"credit": "NASA/JPL-Caltech/SwRI/MSSS/Kevin M. Gill, CC BY 2.0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Europa_-_Perijove_45_%28cropped%29.png",
+"opening": [
+"Europa is a modest world. At about 1,940 miles (3,120 km) across, it is slightly smaller than Earth's Moon. Yet beneath its bright, fractured surface lies what may be the largest body of liquid water in the solar system outside the giant planets. Scientists estimate its global ocean runs 40 to 100 miles (60 to 150 km) deep. That depth, wrapped around an entire moon, adds up to perhaps two to three times the volume of all Earth's oceans combined.",
+"The water was not seen directly. It was deduced, piece by piece, from a cracked surface, a strange magnetic signal and the arithmetic of tides."
+],
+"rest": [
+"A moon Galileo found",
+"Ice that behaves like pack ice",
+"The magnetic clue",
+"Why it hasn't frozen",
+"The search for life"
+],
+"subject": "europa (moon)"
+},
+{
+"id": "4e8c6019-1178-4186-b448-77687b7add53",
+"slug": "how-tupperware-turned-living-rooms-into-the-worlds-busiest-4e8c6019",
+"date": "2026-12-26",
+"category": "business",
+"label": "Business & Brands",
+"headline": "How Tupperware Turned Living Rooms Into the World's Busiest Stores",
+"hook": "The plastic bowls that won a place in the Museum of Modern Art were flops on store shelves until a divorced Detroit mother with a ninth-grade education began selling them at parties.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Polyethylene_balls1.jpg/960px-Polyethylene_balls1.jpg",
+"caption": null,
+"credit": "Lluis tgn, CC BY-SA 3.0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Polyethylene_balls1.jpg",
+"opening": [
+"In the late 1940s, Tupperware had a problem that most inventors would envy: the product was excellent and nobody bought it. Shoppers in department stores saw a pastel plastic bowl with a lid and had no idea why it was special. The magic was in the seal, and a seal has to be demonstrated. The solution came from the women who were already selling it in their neighbors' living rooms."
+],
+"rest": [
+"A chemist's leftover sludge",
+"Enter Brownie Wise",
+"Why the party worked",
+"From empire to bankruptcy"
+],
+"subject": "tupperware"
+},
+{
+"id": "c3897456-aef4-4762-992e-b7c489a49f73",
+"slug": "your-rubiks-cube-hides-more-patterns-than-earth-has-sand-c3897456",
+"date": "2026-12-26",
+"category": "games",
+"label": "Games & Puzzles",
+"headline": "Your Rubik's Cube Hides More Patterns Than Earth Has Sand",
+"hook": "A toy you can hold in one hand can be scrambled into about 43 quintillion different arrangements, several times more than the estimated number of sand grains on every beach and desert on the planet.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Rubiks_cube_solved.jpg/960px-Rubiks_cube_solved.jpg",
+"caption": null,
+"credit": "Mike Gonzalez (TheCoffee), CC BY-SA 3.0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Rubiks_cube_solved.jpg",
+"opening": [
+"The exact number is 43,252,003,274,489,856,000. That is how many distinct ways the stickers of a standard 3×3×3 Rubik's Cube can be arranged by legal twists. Researchers at the University of Hawaii once estimated that Earth's beaches and deserts hold roughly 7.5 quintillion grains of sand. The cube beats that figure by a factor of nearly six."
+],
+"rest": [
+"Where the number comes from",
+"Never more than 20 moves"
+],
+"subject": "rubik's cube"
+},
+{
+"id": "f0a82efe-0d9b-4043-83fe-f1de7e888b2d",
+"slug": "the-plague-doctors-beak-was-a-perfume-stuffed-air-filter-f0a82efe",
+"date": "2026-12-26",
+"category": "history",
+"label": "History",
+"headline": "The Plague Doctor's Beak Was a Perfume-Stuffed Air Filter",
+"hook": "The most famous image of the Black Death was invented almost 300 years after it ended, and its terrifying beak was full of flowers and spices.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Paul_F%C3%BCrst%2C_Der_Doctor_Schnabel_von_Rom_%28Holl%C3%A4nder_version%29.png/960px-Paul_F%C3%BCrst%2C_Der_Doctor_Schnabel_von_Rom_%28Holl%C3%A4nder_version%29.png",
+"caption": null,
+"credit": "I. Columbina, ad vivum delineavit. Paulus Fürst Excud〈i〉t., Public domain",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Paul_F%C3%BCrst%2C_Der_Doctor_Schnabel_von_Rom_%28Holl%C3%A4nder_version%29.png",
+"opening": [
+"The long-beaked mask looks like pure nightmare, but it was built on a medical theory. Seventeenth-century physicians believed plague spread through miasma, or corrupted, foul-smelling air. If bad air carried disease, they reasoned, good-smelling air might block it. So the beak became a filter, packed with aromatic substances that the wearer breathed through."
+],
+"rest": [
+"What Went in the Beak",
+"Not Medieval, Not Renaissance"
+],
+"subject": "plague doctor"
+},
+{
+"id": "b2b7694c-224b-40fa-8087-3f6b3246b778",
+"slug": "every-night-ra-sailed-through-the-underworld-to-bring-back-b2b7694c",
+"date": "2026-12-26",
+"category": "mythology",
+"label": "Mythology & Folklore",
+"headline": "Every Night, Ra Sailed Through the Underworld to Bring Back the Sun",
+"hook": "Ancient Egyptians believed sunrise was never guaranteed: each night the sun god had to sail through a dark river of the dead and fight a giant serpent just to make it to morning.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/GEM_Khufus_Boat_front_2025.jpg/960px-GEM_Khufus_Boat_front_2025.jpg",
+"caption": null,
+"credit": "Matthäus Wander, CC0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:GEM_Khufus_Boat_front_2025.jpg",
+"opening": [
+"To the ancient Egyptians, sunset was not the end of the sun's day. It was the start of its most dangerous journey. Ra, the sun god, sailed west across the sky in a boat called the Mandjet, the \"Boat of Millions of Years.\" At dusk he switched to a night barque, the Mesektet, and descended into the Duat, the underworld. There, over twelve hours of darkness, he crossed a realm of rivers, fiery lakes and monsters before being reborn in the east at dawn."
+],
+"rest": [
+"Why a boat?",
+"A map of the night",
+"The serpent in the dark",
+"Death, every single night"
+],
+"subject": "ra"
+},
+{
+"id": "4a4e430c-1019-4448-b158-d655564d1558",
+"slug": "a-higher-price-tag-makes-the-same-wine-taste-better-4a4e430c",
+"date": "2026-12-26",
+"category": "psychology",
+"label": "Psychology",
+"headline": "A Higher Price Tag Makes the Same Wine Taste Better",
+"hook": "When researchers told people one wine cost $90 and the identical wine cost $10, the volunteers' brains registered more pleasure from the expensive one.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Brooklyn_Museum_-_Monk_Testing_Wine_-_Antonio_Casanova_y_Estorach.jpg/960px-Brooklyn_Museum_-_Monk_Testing_Wine_-_Antonio_Casanova_y_Estorach.jpg",
+"caption": null,
+"credit": "Antonio Salvador Casanova y Estorach, Public domain",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_Monk_Testing_Wine_-_Antonio_Casanova_y_Estorach.jpg",
+"opening": [
+"In 2008, a team at the California Institute of Technology slid 20 volunteers into a brain scanner and gave them sips of Cabernet Sauvignon through a tube. They were told they were tasting five different wines, each identified only by its price. In fact there were just three wines, and two of them appeared twice under different price tags. One was introduced as both a $5 bottle and a $45 bottle. Another was presented as $10 and as $90."
+],
+"rest": [
+"The brain believes the label",
+"Experts fall for it too",
+"Why expectation flavors everything"
+],
+"subject": "wine tasting"
+},
 {
 "id": "0039b9d9-cf4d-49ef-92d3-df9b00ca1a82",
 "slug": "three-men-read-genesis-to-earth-from-lunar-orbit-0039b9d9",
