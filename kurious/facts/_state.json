@@ -1422,6 +1422,15 @@
 "f0a82efe-0d9b-4043-83fe-f1de7e888b2d",
 "b2b7694c-224b-40fa-8087-3f6b3246b778",
 "4a4e430c-1019-4448-b158-d655564d1558"
+],
+"2026-12-27": [
+"c1e31c9d-74f4-4cb3-9250-65adb2d34ee0",
+"afa7ffb4-c742-4e4c-9813-8d0fe949aa1e",
+"4d8d28c1-279e-430b-9603-9d39f242c0f5",
+"5bfcb3eb-3a93-4911-83be-46e41f553eb6",
+"1260aa84-e0d1-471a-baee-5197fad51da2",
+"25e03295-6cd3-4db8-8281-98e36a65d6fb",
+"47e2184f-a878-4d53-ab05-08dc5cc6e33f"
 ]
 },
 "full_days": {
@@ -1553,9 +1562,176 @@
 "2026-11-23": "2026-12-23",
 "2026-11-24": "2026-12-24",
 "2026-11-25": "2026-12-25",
-"2026-11-26": "2026-12-26"
+"2026-11-26": "2026-12-26",
+"2026-11-27": "2026-12-27"
 },
 "facts": [
+{
+"id": "c1e31c9d-74f4-4cb3-9250-65adb2d34ee0",
+"slug": "newfoundland-ran-on-salt-cod-instead-of-cash-c1e31c9d",
+"date": "2026-12-27",
+"category": "economics",
+"label": "Economics",
+"headline": "Newfoundland Ran on Salt Cod Instead of Cash",
+"hook": "For generations, many Newfoundland fishing families went whole years without touching money, because their dried cod did the job instead.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Atlantic_Cod%2C_Atlantischer_Kabeljau_%28Gadus_morhua%29.jpg/960px-Atlantic_Cod%2C_Atlantischer_Kabeljau_%28Gadus_morhua%29.jpg",
+"caption": null,
+"credit": "Wilhelm Thomas Fiege, CC BY-SA 4.0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Atlantic_Cod%2C_Atlantischer_Kabeljau_%28Gadus_morhua%29.jpg",
+"opening": [
+"The fish that bought things in Newfoundland wasn't frozen. It was split, salted, and dried on wooden racks called flakes until it was hard enough to ship across the Atlantic without spoiling. From the 1700s into the 20th century, that salt cod worked as the island's real currency, though no paper money or tokens stood in for it."
+],
+"rest": [
+"Paid in fish, paid in debt",
+"Breaking the cycle"
+],
+"subject": "atlantic cod"
+},
+{
+"id": "afa7ffb4-c742-4e4c-9813-8d0fe949aa1e",
+"slug": "the-byzantine-superweapon-nobody-can-rebuild-afa7ffb4",
+"date": "2026-12-27",
+"category": "history",
+"label": "History",
+"headline": "The Byzantine Superweapon Nobody Can Rebuild",
+"hook": "For more than 700 years, Byzantium's navy sprayed a fire that burned on water, and then the recipe vanished so completely that modern chemists still argue over what was in it.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Greekfire-madridskylitzes1.jpg/960px-Greekfire-madridskylitzes1.jpg",
+"caption": null,
+"credit": "Unknown authorUnknown author, Public domain",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Greekfire-madridskylitzes1.jpg",
+"opening": [
+"In 672 CE, a Greek-speaking architect named Kallinikos fled Heliopolis in Syria and arrived in Constantinople with something the Byzantine Empire badly needed. Arab fleets were pressing toward the capital. Kallinikos reportedly brought a liquid fire that could be pumped through bronze tubes and kept burning even on the sea. The Byzantines called it \"sea fire\" or \"liquid fire.\" Crusaders later called it Greek fire."
+],
+"rest": [
+"A flamethrower at sea",
+"Secrecy that worked too well",
+"The best guesses"
+],
+"subject": "greek fire"
+},
+{
+"id": "4d8d28c1-279e-430b-9603-9d39f242c0f5",
+"slug": "the-dublin-bet-that-supposedly-gave-us-the-word-quiz-4d8d28c1",
+"date": "2026-12-27",
+"category": "language",
+"label": "Language",
+"headline": "The Dublin Bet That Supposedly Gave Us the Word Quiz",
+"hook": "According to a story repeated for two centuries, a Dublin theater manager bet he could make a nonsense word famous within a day, paid street children to chalk it on walls, and won. The trouble is that almost none of it can be proven.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Dublin_-_aerial_-_2025-07-07_01.jpg/960px-Dublin_-_aerial_-_2025-07-07_01.jpg",
+"caption": null,
+"credit": "瑞丽江的河水, CC BY-SA 4.0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Dublin_-_aerial_-_2025-07-07_01.jpg",
+"opening": [
+"The tale goes like this. In 1791, Richard Daly, manager of Dublin's Theatre Royal in Crow Street, made a wager over drinks. He claimed he could put a word with no meaning into the mouths of everyone in the city within 24 hours. That night he hired a crew of street urchins, handed them chalk, and sent them out to scrawl four letters on walls, doors and shutters across Dublin: Q-U-I-Z.",
+"By morning, the story says, the whole city was asking what a quiz was. Some guessed it was a hoax and others thought it was a new insult. Daly collected his winnings, and English supposedly gained a word."
+],
+"rest": [
+"A story that showed up late",
+"What \"quiz\" used to mean",
+"From mockery to questions",
+"Why the legend survives"
+],
+"subject": "quiz"
+},
+{
+"id": "5bfcb3eb-3a93-4911-83be-46e41f553eb6",
+"slug": "the-5-000-year-road-from-willow-bark-to-aspirin-5bfcb3eb",
+"date": "2026-12-27",
+"category": "medicine",
+"label": "Medicine",
+"headline": "The 5,000-Year Road From Willow Bark to Aspirin",
+"hook": "Long before Bayer trademarked aspirin in 1899, Sumerian healers were pressing willow remedies into clay, and it took five millennia, a country vicar, and a dye company to turn that bark into the world's most-used pill.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Salix_alba_leaves.jpg/960px-Salix_alba_leaves.jpg",
+"caption": null,
+"credit": "MPF, CC BY-SA 3.0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Salix_alba_leaves.jpg",
+"opening": [
+"Every year, people swallow an estimated 100 billion aspirin tablets. Few of them know they are taking a refined descendant of tree bark, or that the medicine's story begins in the river valleys of ancient Mesopotamia. The active idea behind aspirin, that something in the willow tree eases pain and fever, is among the oldest continuously used pieces of medical knowledge on Earth."
+],
+"rest": [
+"Remedies in clay",
+"A vicar tastes the bark",
+"Chemists find the molecule",
+"Bayer's breakthrough",
+"How it actually works"
+],
+"subject": "willow"
+},
+{
+"id": "1260aa84-e0d1-471a-baee-5197fad51da2",
+"slug": "sailors-didnt-bottle-seawater-to-navigate-but-they-did-1260aa84",
+"date": "2026-12-27",
+"category": "ocean",
+"label": "Oceans",
+"headline": "Sailors Didn't Bottle Seawater to Navigate, but They Did Taste It",
+"hook": "No good record shows sailors carrying sealed bottles of seawater to find land, yet the sea's saltiness, temperature and mud really did tell them where they were.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Mar_de_Siete_Colores_-_West_%288331578284%29.jpg/960px-Mar_de_Siete_Colores_-_West_%288331578284%29.jpg",
+"caption": null,
+"credit": "Joao Carlos Medau from Campinas, Brazil, CC BY 2.0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Mar_de_Siete_Colores_-_West_%288331578284%29.jpg",
+"opening": [
+"A popular claim says old sailors carried sealed bottles of seawater and compared them with the water around them to judge how far they were from shore. Historians of navigation have found no evidence for the practice. A bottle of water can't hold a 'reading', and before the 1800s nobody aboard could measure salinity precisely. The real story is better: sailors read the ocean directly, and sometimes its saltiness was the clue."
+],
+"rest": [
+"The Freshwater Sea",
+"What Sailors Actually Used"
+],
+"subject": "seawater"
+},
+{
+"id": "25e03295-6cd3-4db8-8281-98e36a65d6fb",
+"slug": "why-a-face-youve-seen-once-already-seems-trustworthy-25e03295",
+"date": "2026-12-27",
+"category": "psychology",
+"label": "Psychology",
+"headline": "Why a Face You've Seen Once Already Seems Trustworthy",
+"hook": "A glance too brief to remember can still make your brain decide a stranger is a good person.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Hermandad_-_friendship.jpg/960px-Hermandad_-_friendship.jpg",
+"caption": null,
+"credit": "Rufino, CC BY-SA 2.0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Hermandad_-_friendship.jpg",
+"opening": [
+"Show people a photo of a stranger, wait a little, then show the same face again among new ones. Most will rate the repeated face as more likable and more trustworthy. They have learned nothing about that person's character. They have simply seen the face before, and the brain counts that as evidence."
+],
+"rest": [
+"The man who named it",
+"You don't even have to notice",
+"Why familiar feels safe",
+"The catch"
+],
+"subject": "mere-exposure effect"
+},
+{
+"id": "47e2184f-a878-4d53-ab05-08dc5cc6e33f",
+"slug": "when-starting-blocks-were-cheating-and-the-crouch-looked-47e2184f",
+"date": "2026-12-27",
+"category": "sports",
+"label": "Sports & Athletics",
+"headline": "When Starting Blocks Were Cheating and the Crouch Looked Absurd",
+"hook": "In 1930 an American sprinter ran 100 yards faster than anyone in history, and officials threw out the record because his feet had pushed off two pieces of wood.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/London_2012_Olympic_100m_final_start.jpg/960px-London_2012_Olympic_100m_final_start.jpg",
+"caption": null,
+"credit": "Darren Wilkinson from Chester-le-Street, England, CC BY-SA 2.0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:London_2012_Olympic_100m_final_start.jpg",
+"opening": [
+"Every elite sprint today begins the same way: hands behind the line, feet braced against metal pedals, hips rising on the command \"set.\" It looks inevitable, like the only sensible way to start a race. It isn't. The crouch began as an oddity that drew laughs, and the blocks that now anchor it were banned from record-setting for years. The modern start was assembled piece by piece, through argument, experiment and rule-making."
+],
+"rest": [
+"Standing Up to Run",
+"Why Crouching Works",
+"Digging Holes in the Track",
+"The Record That Didn't Count",
+"Rules That Shaped the Stance"
+],
+"subject": "starting block"
+},
 {
 "id": "d1ffbb9a-056d-4fff-9b46-3be8334ee837",
 "slug": "how-gothic-builders-saved-their-cathedrals-by-leaning-on-d1ffbb9a",
