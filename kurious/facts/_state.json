@@ -1431,6 +1431,15 @@
 "1260aa84-e0d1-471a-baee-5197fad51da2",
 "25e03295-6cd3-4db8-8281-98e36a65d6fb",
 "47e2184f-a878-4d53-ab05-08dc5cc6e33f"
+],
+"2026-12-28": [
+"08b87751-ebb8-4a13-b193-395148b223f8",
+"ca9879e4-ddca-4d76-86fc-5069f8b062b9",
+"56d230ea-778a-435b-b636-3722396c409e",
+"712a341a-a3ea-4afe-993e-e46bf31cefe9",
+"6a63fd3c-a310-46e0-bc5b-a2e736dd98c7",
+"3ed00a07-6804-49e6-95f3-675d3e62ebfd",
+"e868d7d5-94a2-4172-aad5-f2c0f32081e9"
 ]
 },
 "full_days": {
@@ -1563,9 +1572,175 @@
 "2026-11-24": "2026-12-24",
 "2026-11-25": "2026-12-25",
 "2026-11-26": "2026-12-26",
-"2026-11-27": "2026-12-27"
+"2026-11-27": "2026-12-27",
+"2026-11-28": "2026-12-28"
 },
 "facts": [
+{
+"id": "08b87751-ebb8-4a13-b193-395148b223f8",
+"slug": "how-cigarettes-became-money-behind-barbed-wire-08b87751",
+"date": "2026-12-28",
+"category": "economics",
+"label": "Economics",
+"headline": "How Cigarettes Became Money Behind Barbed Wire",
+"hook": "In German prison camps and the ruins of postwar Germany, the most reliable currency wasn't the Reichsmark but the cigarette, and its value rose and fell every day with the camp market.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Cigarette_DS.jpg/960px-Cigarette_DS.jpg",
+"caption": null,
+"credit": "Augustus Binu : flickr, CC BY-SA 3.0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Cigarette_DS.jpg",
+"opening": [
+"When Richard A. Radford came home from a German prisoner-of-war camp, he did what an economist would do. He wrote it up. His 1945 paper in the journal Economica, \"The Economic Organisation of a P.O.W. Camp,\" described a complete market economy built from Red Cross parcels, and at its center was an unlikely coin: the cigarette."
+],
+"rest": [
+"From barter to money",
+"Prices that moved every day",
+"The cigarette economy outside the wire"
+],
+"subject": "cigarette"
+},
+{
+"id": "ca9879e4-ddca-4d76-86fc-5069f8b062b9",
+"slug": "how-polynesian-navigators-crossed-the-pacific-without-a-ca9879e4",
+"date": "2026-12-28",
+"category": "exploration",
+"label": "Explorers & Expeditions",
+"headline": "How Polynesian Navigators Crossed the Pacific Without a Single Map",
+"hook": "In 1976, a canoe sailed 2,500 miles from Hawaii to Tahiti guided only by waves, birds, and stars, proving an ancient art still worked.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Hokule%27a.jpg/960px-Hokule%27a.jpg",
+"caption": null,
+"credit": "Phil Uhl, CC BY-SA 3.0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Hokule%27a.jpg",
+"opening": [
+"Between about 1000 BCE and 1250 CE, Polynesian voyagers settled the largest region any people had ever colonized: a triangle of ocean bounded by Hawaii, New Zealand, and Rapa Nui (Easter Island), roughly 10 million square miles (26 million sq km). They did it in double-hulled canoes, with no compass, no sextant, and no written charts."
+],
+"rest": [
+"Reading the Ocean",
+"The Proof"
+],
+"subject": "polynesian navigation"
+},
+{
+"id": "56d230ea-778a-435b-b636-3722396c409e",
+"slug": "why-icelanders-can-still-read-their-thousand-year-old-sagas-56d230ea",
+"date": "2026-12-28",
+"category": "language",
+"label": "Language",
+"headline": "Why Icelanders Can Still Read Their Thousand-Year-Old Sagas",
+"hook": "A teenager in Reykjavik can open a 13th-century saga and follow the story, something no English speaker can do with Beowulf.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Snorre_Sturluson-Christian_Krohg.jpg/960px-Snorre_Sturluson-Christian_Krohg.jpg",
+"caption": null,
+"credit": "Christian Krohg, Public domain",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Snorre_Sturluson-Christian_Krohg.jpg",
+"opening": [
+"Old Norse sailed to Iceland with settlers from Norway around 874. Back on the mainland, the language kept changing and eventually split into Norwegian, Danish and Swedish, which dropped most of their old noun endings along the way. In Iceland it barely moved. Modern Icelandic still has four grammatical cases and three genders. Its spelling and grammar are close enough to the medieval sagas that schoolchildren read them in the original, with some help on vocabulary."
+],
+"rest": [
+"Isolation, then insistence",
+"Not quite frozen"
+],
+"subject": "icelandic language"
+},
+{
+"id": "712a341a-a3ea-4afe-993e-e46bf31cefe9",
+"slug": "why-sunflower-seeds-count-themselves-in-fibonacci-numbers-712a341a",
+"date": "2026-12-28",
+"category": "mathematics",
+"label": "Mathematics",
+"headline": "Why Sunflower Seeds Count Themselves in Fibonacci Numbers",
+"hook": "Count the spirals on a sunflower head and you will almost always land on 34 and 55, or 55 and 89, consecutive members of a number sequence published in 1202.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Sunflower_sky_backdrop.jpg/960px-Sunflower_sky_backdrop.jpg",
+"caption": null,
+"credit": "Fir0002, GFDL 1.2",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Sunflower_sky_backdrop.jpg",
+"opening": [
+"Look closely at the face of a ripe sunflower and the seeds seem to swirl. Trace them one way and you find a set of spirals curving clockwise. Trace them the other way and a second set curves counterclockwise. Count both and something odd happens. The totals are rarely random. On a typical large head they come out as 34 and 55, or 55 and 89. Giant heads can reach 89 and 144.",
+"Those numbers belong to the Fibonacci sequence, in which each term is the sum of the two before it: 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144. The sequence takes its name from Leonardo of Pisa, known as Fibonacci, who used it in his 1202 book Liber Abaci for a puzzle about breeding rabbits. Indian mathematicians had described it centuries earlier while studying poetic meter. Nobody involved was thinking about flowers."
+],
+"rest": [
+"One seed at a time",
+"Where the spirals come from",
+"Turing's last project",
+"Why a plant would care"
+],
+"subject": "sunflower"
+},
+{
+"id": "6a63fd3c-a310-46e0-bc5b-a2e736dd98c7",
+"slug": "the-drum-that-can-sing-a-melody-6a63fd3c",
+"date": "2026-12-28",
+"category": "music",
+"label": "Music",
+"headline": "The Drum That Can Sing a Melody",
+"hook": "A timpanist can retune a giant copper drum in under a second with one foot, which is fast enough to play a tune.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/2010Jul1-PercussionByVernBarber.JPG/960px-2010Jul1-PercussionByVernBarber.JPG",
+"caption": null,
+"credit": "Villwock, CC BY-SA 3.0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:2010Jul1-PercussionByVernBarber.JPG",
+"opening": [
+"Most drums make a thud or a crack. Timpani make notes. Each of the big copper kettledrums at the back of an orchestra produces a definite pitch, and thanks to a pedal at its base, that pitch can be changed in a fraction of a second. A modern player can slide from a low D up to an A while the note is still ringing, or pick out a short melody on a single drum."
+],
+"rest": [
+"Tightening the skin",
+"Enter the pedal",
+"Composers take notice"
+],
+"subject": "timpani"
+},
+{
+"id": "3ed00a07-6804-49e6-95f3-675d3e62ebfd",
+"slug": "namibias-skeleton-coast-swallows-ships-and-hides-their-gold-3ed00a07",
+"date": "2026-12-28",
+"category": "ocean",
+"label": "Oceans",
+"headline": "Namibia's Skeleton Coast Swallows Ships and Hides Their Gold",
+"hook": "In 2008, diamond miners draining a stretch of Namibian seabed found something they weren't looking for: a 475-year-old Portuguese ship carrying more than 2,000 gold coins.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/South_Atlantic_Gyre.png/960px-South_Atlantic_Gyre.png",
+"caption": null,
+"credit": "Jack · talk ·, Public domain",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:South_Atlantic_Gyre.png",
+"opening": [
+"Along Namibia's Atlantic shoreline, the Namib Desert runs straight into one of the most dangerous seas on Earth. Rusted hulls lie half-buried in sand dunes, some of them far from the water. The bones of whales and seals once littered the beaches, and the coast's grim name stuck. Indigenous San people are often quoted as calling this place \"the land God made in anger.\" Portuguese sailors had their own name for it: the Gates of Hell.",
+"For five centuries, ships have run aground here, and the wrecks have drawn a second wave of visitors: castaways, rescuers, scavengers and treasure hunters. Most found only sand and rust. One discovery, made by accident, turned out to be among the richest shipwreck finds ever recorded in sub-Saharan Africa."
+],
+"rest": [
+"Why ships die here",
+"The ships that ended up in the desert",
+"The Dunedin Star and the rescue that kept failing",
+"Chasing the treasure",
+"The diamond ship"
+],
+"subject": "shipwreck"
+},
+{
+"id": "e868d7d5-94a2-4172-aad5-f2c0f32081e9",
+"slug": "how-a-bending-pole-turned-vaulters-into-human-projectiles-e868d7d5",
+"date": "2026-12-28",
+"category": "sports",
+"label": "Sports & Athletics",
+"headline": "How a Bending Pole Turned Vaulters Into Human Projectiles",
+"hook": "For half a century the world's best pole vaulters were stuck below 16 feet, until a pole that bent like a fishing rod sent them soaring past 20.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Fierljeppen_in_Linschoten.jpg/960px-Fierljeppen_in_Linschoten.jpg",
+"caption": null,
+"credit": "Peter van der Sluijs, CC BY-SA 4.0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Fierljeppen_in_Linschoten.jpg",
+"opening": [
+"The men's high jump world record is 8 feet ½ inch (2.45 m), set by Cuba's Javier Sotomayor in 1993. That is roughly the ceiling of what a human body can do with legs alone. In September 2025, Sweden's Armand \"Mondo\" Duplantis cleared a bar at 20 feet 8 inches (6.30 m) at the World Championships in Tokyo. The extra 12 feet comes from a pole that bends almost double and then snaps straight. Getting there took more than a century of experimenting with sticks."
+],
+"rest": [
+"From Canal Jumping to Bamboo",
+"The Pole That Bent",
+"What the Spring Actually Does",
+"Records Built on Springs"
+],
+"subject": "pole vault"
+},
 {
 "id": "c1e31c9d-74f4-4cb3-9250-65adb2d34ee0",
 "slug": "newfoundland-ran-on-salt-cod-instead-of-cash-c1e31c9d",
