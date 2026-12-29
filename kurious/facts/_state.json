@@ -1440,6 +1440,15 @@
 "6a63fd3c-a310-46e0-bc5b-a2e736dd98c7",
 "3ed00a07-6804-49e6-95f3-675d3e62ebfd",
 "e868d7d5-94a2-4172-aad5-f2c0f32081e9"
+],
+"2026-12-29": [
+"9807fd7b-e2a2-4a80-849c-d441c6bd726f",
+"de7ddb81-6450-4c5c-a174-46d9892dd179",
+"6215b724-7904-4a38-aa42-7788d8dfe6ea",
+"05814a89-beda-4307-900a-b007f017297f",
+"a86ed702-ce2e-4e2f-8089-627c2f82ba25",
+"47cb379b-50cb-4090-91f4-f3cf7dc08da2",
+"36fbac07-ab21-427b-bbff-747bf35b8676"
 ]
 },
 "full_days": {
@@ -1573,9 +1582,176 @@
 "2026-11-25": "2026-12-25",
 "2026-11-26": "2026-12-26",
 "2026-11-27": "2026-12-27",
-"2026-11-28": "2026-12-28"
+"2026-11-28": "2026-12-28",
+"2026-11-29": "2026-12-29"
 },
 "facts": [
+{
+"id": "9807fd7b-e2a2-4a80-849c-d441c6bd726f",
+"slug": "how-spanish-silver-coins-became-money-in-ming-china-9807fd7b",
+"date": "2026-12-29",
+"category": "economics",
+"label": "Economics",
+"headline": "How Spanish Silver Coins Became Money in Ming China",
+"hook": "In the 1500s a Chinese merchant in Canton might trust a coin struck in Mexico more than one from his own empire, because China's hunger for silver had quietly stitched the world's economies together for the first time.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Reyes_Cat%C3%B3licos_8_reales_28829.jpg/960px-Reyes_Cat%C3%B3licos_8_reales_28829.jpg",
+"caption": null,
+"credit": "Unknown authorUnknown author, ordered by Catholic Monarchs, CC BY-SA 3.0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Reyes_Cat%C3%B3licos_8_reales_28829.jpg",
+"opening": [
+"The coin was called the piece of eight: a Spanish silver peso worth eight reales and holding a little under an ounce (about 25 g) of nearly pure silver. It was minted mostly in the Americas, carried across two oceans and spent from Seville to Guangzhou. Chinese traders tested it, stamped it with their own inspection marks and accepted it as readily as any silver they knew. The story is often placed in \"medieval Europe,\" but it belongs to the early modern era, roughly 1550 to 1800. Its real engine was not Europe at all. It was Ming China."
+],
+"rest": [
+"A mountain made of money",
+"Why China wanted it so badly",
+"The galleon that closed the circle",
+"Chopped, weighed and trusted",
+"The long echo"
+],
+"subject": "spanish dollar"
+},
+{
+"id": "de7ddb81-6450-4c5c-a174-46d9892dd179",
+"slug": "caligulas-horse-lived-in-a-marble-stall-and-almost-became-de7ddb81",
+"date": "2026-12-29",
+"category": "history",
+"label": "History",
+"headline": "Caligula's Horse Lived in a Marble Stall and Almost Became Consul",
+"hook": "Incitatus had an ivory manger, jeweled collars and his own household staff, and if one Roman historian is right, he was headed for the highest office in Rome.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Suetonius_etching_%28cropped%29.jpg/960px-Suetonius_etching_%28cropped%29.jpg",
+"caption": null,
+"credit": "Achille Réveil, Public domain",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Suetonius_etching_%28cropped%29.jpg",
+"opening": [
+"Gaius Caesar, better known by his childhood nickname Caligula (\"little boot\"), ruled Rome from 37 to 41 CE. His favorite racehorse was named Incitatus, roughly \"Speedy.\" According to the historian Suetonius, writing about 80 years later, the horse slept in a marble stall, ate from an ivory manger, wore purple blankets and a collar of precious stones, and had a house with furniture and slaves to entertain guests in his name."
+],
+"rest": [
+"The Consulship That Never Was",
+"Madness or Mockery?"
+],
+"subject": "caligula"
+},
+{
+"id": "6215b724-7904-4a38-aa42-7788d8dfe6ea",
+"slug": "the-self-winding-watch-owes-its-start-to-a-seesaw-6215b724",
+"date": "2026-12-29",
+"category": "inventions",
+"label": "Inventions",
+"headline": "The Self-Winding Watch Owes Its Start to a Seesaw",
+"hook": "The first practical automatic wristwatch was patented in Switzerland in 1923, but its inventor was an English repairman who said the idea came from watching children on a seesaw.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Grenchen_waldrand.JPG/960px-Grenchen_waldrand.JPG",
+"caption": null,
+"credit": "Ch-info.ch, CC BY 3.0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Grenchen_waldrand.JPG",
+"opening": [
+"Self-winding pocket watches existed by the 1770s, thanks to Swiss watchmaker Abraham-Louis Perrelet. Pocket watches sit still most of the day, though, so they never caught on. The wrist turned out to be the perfect place for one, because it moves constantly."
+],
+"rest": [
+"A repairman's hunch",
+"Swiss-made, then sunk"
+],
+"subject": "perpetual watch"
+},
+{
+"id": "05814a89-beda-4307-900a-b007f017297f",
+"slug": "the-dwarf-made-hammer-that-turned-thunder-into-a-story-05814a89",
+"date": "2026-12-29",
+"category": "mythology",
+"label": "Mythology & Folklore",
+"headline": "The Dwarf-Made Hammer That Turned Thunder Into a Story",
+"hook": "Thor's hammer Mjölnir was the finest weapon the Norse gods owned, yet it came out of a dwarf's forge flawed, because a shapeshifting god in the form of a fly bit the smith's brother mid-blast.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Claes_Kurck_Sk%C3%A5ne_hammer_-_HST_DIG55488_original_%28cropped%29.jpg/960px-Claes_Kurck_Sk%C3%A5ne_hammer_-_HST_DIG55488_original_%28cropped%29.jpg",
+"caption": null,
+"credit": "Ola Myrin, Statens historiska museum/SHM, CC BY 4.0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Claes_Kurck_Sk%C3%A5ne_hammer_-_HST_DIG55488_original_%28cropped%29.jpg",
+"opening": [
+"Thor's hammer is so familiar from comic books and movies that it is easy to forget it began as a story about a bet, a haircut and a fly. The fullest account comes from the Icelandic scholar Snorri Sturluson, who wrote it down around 1220 in the Prose Edda. By then Iceland had been officially Christian for two centuries, but the old tales of the gods were still remembered, recited and alluded to in skaldic poetry."
+],
+"rest": [
+"A prank, a wager and a fly",
+"What the hammer could do",
+"A god who was thunder",
+"Hammers in the ground"
+],
+"subject": "mjölnir"
+},
+{
+"id": "a86ed702-ce2e-4e2f-8089-627c2f82ba25",
+"slug": "the-giant-squid-has-eyes-as-big-as-dinner-plates-a86ed702",
+"date": "2026-12-29",
+"category": "ocean",
+"label": "Oceans",
+"headline": "The Giant Squid Has Eyes as Big as Dinner Plates",
+"hook": "The largest eyes in the animal kingdom, nearly a foot across, may exist for a single purpose: seeing a sperm whale coming before it's too late.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Giant_squid_Ranheim.jpg/960px-Giant_squid_Ranheim.jpg",
+"caption": null,
+"credit": "NTNU Vitenskapsmuseet, CC BY 2.0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Giant_squid_Ranheim.jpg",
+"opening": [
+"The giant squid, Architeuthis dux, carries eyes up to about 11 inches (27 cm) across, roughly the size of a dinner plate. Its close relative the colossal squid has eyes just as large. No other living animal comes close. A blue whale, the largest animal that has ever lived, has eyes about 6 inches (15 cm) wide. A swordfish, famous for its big eyes, manages around 3.5 inches (9 cm)."
+],
+"rest": [
+"A puzzle of diminishing returns",
+"Watching for a glowing ghost",
+"Finally seen alive"
+],
+"subject": "giant squid"
+},
+{
+"id": "47cb379b-50cb-4090-91f4-f3cf7dc08da2",
+"slug": "the-least-skilled-are-often-the-most-sure-of-themselves-47cb379b",
+"date": "2026-12-29",
+"category": "psychology",
+"label": "Psychology",
+"headline": "The Least Skilled Are Often the Most Sure of Themselves",
+"hook": "In a famous Cornell study, people who scored in the bottom 12 percent on a logic test believed they had beaten most of their peers, and the reason why is still debated.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Ithaca_Commons_%28New_York%29.jpg/960px-Ithaca_Commons_%28New_York%29.jpg",
+"caption": null,
+"credit": "Kenneth C. Zirkel, CC BY-SA 4.0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Ithaca_Commons_%28New_York%29.jpg",
+"opening": [
+"On January 6, 1995, a man named McArthur Wheeler robbed two banks in Pittsburgh in broad daylight. He wore no mask and smiled at the security cameras. When police arrested him that night, he was genuinely baffled. \"But I wore the juice,\" he reportedly said. Wheeler believed that rubbing lemon juice on his face would make him invisible to cameras, because lemon juice works as invisible ink. He had even tested the idea with a Polaroid photo, which came out blank, probably because he aimed the camera badly.",
+"The story caught the eye of David Dunning, a social psychologist at Cornell University in Ithaca, New York. Wheeler's mistake was not only that he was wrong. He lacked the very knowledge he would have needed to see that he was wrong. Dunning wondered whether that trap was rare, or whether it was quietly at work in ordinary people every day."
+],
+"rest": [
+"Unskilled and unaware",
+"The double burden",
+"The experts' blind spot",
+"What the effect is not",
+"Is it just statistics?",
+"Turning it on yourself"
+],
+"subject": "dunning–kruger effect"
+},
+{
+"id": "36fbac07-ab21-427b-bbff-747bf35b8676",
+"slug": "the-truth-about-the-1908-olympic-tug-of-war-scandal-36fbac07",
+"date": "2026-12-29",
+"category": "sports",
+"label": "Sports & Athletics",
+"headline": "The Truth About the 1908 Olympic Tug of War Scandal",
+"hook": "The most bitter fight of the 1908 Olympic tug of war wasn't a muddy brawl. It was an argument over boots, and it sent the American team home after a single pull.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Le_White_City_Stadium_de_Londres%2C_pour_les_JO_de_1908.jpg/960px-Le_White_City_Stadium_de_Londres%2C_pour_les_JO_de_1908.jpg",
+"caption": null,
+"credit": "Unknown authorUnknown author, Public domain",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Le_White_City_Stadium_de_Londres%2C_pour_les_JO_de_1908.jpg",
+"opening": [
+"A popular story says the 1908 Olympic tug of war final collapsed into a brawl after British police officers fell in the mud, and that the sport was banned for good. None of that happened. The real controversy came in the first round, it involved footwear rather than fists, and tug of war stayed on the Olympic program for 12 more years."
+],
+"rest": [
+"A sport for policemen",
+"The boots",
+"Why it disappeared"
+],
+"subject": "tug of war"
+},
 {
 "id": "08b87751-ebb8-4a13-b193-395148b223f8",
 "slug": "how-cigarettes-became-money-behind-barbed-wire-08b87751",
@@ -6398,11 +6574,11 @@
 "label": "Business & Brands",
 "headline": "A Schoolboy's $5 Doodle Became Mr. Peanut",
 "hook": "One of the most recognizable mascots in American advertising started as a schoolboy's sketch, and Planters paid him five dollars for it.",
-"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Downtown_Wilkes_Barre_along_the_Susquehanna_River.jpg/960px-Downtown_Wilkes_Barre_along_the_Susquehanna_River.jpg",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Mrpeanut1916.jpg/960px-Mrpeanut1916.jpg",
 "caption": null,
-"credit": "Umrok, CC BY-SA 4.0",
+"credit": "Antonio Gentile, Public domain",
 "cover": true,
-"credit_url": "https://commons.wikimedia.org/wiki/File:Downtown_Wilkes_Barre_along_the_Susquehanna_River.jpg",
+"credit_url": "https://commons.wikimedia.org/wiki/File:Mrpeanut1916.jpg",
 "opening": [
 "In 1916, a peanut company in Suffolk, Virginia, asked local schoolchildren to draw a mascot. The winner was a boy named Antonio Gentile, usually described as 12 or 13 years old. He drew a peanut with arms, legs, and a cheerful face, and the company paid him $5. More than a century later, that peanut still wears a top hat and monocle on jars sold across the country. He has driven his own car, been voiced by movie stars, and been killed off and brought back to life in a Super Bowl ad."
 ],
