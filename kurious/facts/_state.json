@@ -1449,6 +1449,15 @@
 "a86ed702-ce2e-4e2f-8089-627c2f82ba25",
 "47cb379b-50cb-4090-91f4-f3cf7dc08da2",
 "36fbac07-ab21-427b-bbff-747bf35b8676"
+],
+"2026-12-30": [
+"601c4a0d-92ce-4275-ac1b-4ee5980404fb",
+"7502e784-f3c4-4885-94a7-eedd2ccba35c",
+"5e1c9d28-afbf-471f-b206-8475752c85e8",
+"70ca84e7-9a79-4ebc-bf98-6f7a8edd2be7",
+"e8ea1a59-deeb-430c-928b-7118ff34d878",
+"db2ed9c5-6887-4e07-8ce5-a4b5a274703f",
+"90171366-2d1f-48d0-85b8-0c8957d37c18"
 ]
 },
 "full_days": {
@@ -1583,9 +1592,178 @@
 "2026-11-26": "2026-12-26",
 "2026-11-27": "2026-12-27",
 "2026-11-28": "2026-12-28",
-"2026-11-29": "2026-12-29"
+"2026-11-29": "2026-12-29",
+"2026-11-30": "2026-12-30"
 },
 "facts": [
+{
+"id": "601c4a0d-92ce-4275-ac1b-4ee5980404fb",
+"slug": "the-bagpipe-tried-for-treason-at-york-601c4a0d",
+"date": "2026-12-30",
+"category": "artsculture",
+"label": "Arts & Culture",
+"headline": "The Bagpipe Tried for Treason at York",
+"hook": "In 1746 an English court ruled that the bagpipe was a weapon, and sent a piper to the gallows for carrying one.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/HighlandersPiperMajor.jpg/960px-HighlandersPiperMajor.jpg",
+"caption": null,
+"credit": "Chris 73 at en.wikipedia, Public domain",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:HighlandersPiperMajor.jpg",
+"opening": [
+"On April 16, 1746, on a boggy moor near Inverness, the Jacobite army of Charles Edward Stuart was destroyed in under an hour by government troops under the Duke of Cumberland. Culloden was the last pitched battle fought on British soil. What followed was a deliberate campaign to dismantle Highland clan culture, and the music of the pipes was caught in it."
+],
+"rest": [
+"An Instrument of War",
+"The Law After Culloden",
+"Recruited by the Enemy"
+],
+"subject": "great highland bagpipe"
+},
+{
+"id": "7502e784-f3c4-4885-94a7-eedd2ccba35c",
+"slug": "pringles-begin-with-a-can-and-work-backward-to-the-chip-7502e784",
+"date": "2026-12-30",
+"category": "business",
+"label": "Business & Brands",
+"headline": "Pringles Begin With a Can and Work Backward to the Chip",
+"hook": "Procter & Gamble didn't start Pringles by perfecting a potato chip. It started with the container, then reengineered the potato itself until every chip could stack inside it like a playing card in a deck.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Potato-Chips.jpg/960px-Potato-Chips.jpg",
+"caption": null,
+"credit": "Evan-Amos for those who dont know, this guy wrote this, Public domain",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Potato-Chips.jpg",
+"opening": [
+"In the mid-1950s, Procter & Gamble, the Cincinnati company behind Tide and Crest, went looking for a new food business. It surveyed shoppers about potato chips and heard the same complaints over and over. Bags were half full of air. Chips arrived broken. Bags went greasy and stale soon after opening. The obvious move was a better-tasting chip. P&G set out instead to make a chip that would arrive intact.",
+"That reframing made Pringles less a snack recipe and more a packaging problem. Its answer was to stop treating chips as random, fragile objects. If every chip had exactly the same size and shape, they could be nested in a tight stack, protected by a rigid tube and shipped without breaking."
+],
+"rest": [
+"A Chemist and a Tube",
+"Rebuilding the Potato",
+"The Saddle Shape",
+"Launch and a Labeling Fight",
+"A Shape That Outlasted Its Owner"
+],
+"subject": "pringles"
+},
+{
+"id": "5e1c9d28-afbf-471f-b206-8475752c85e8",
+"slug": "no-toy-ball-invented-the-dice-free-board-game-5e1c9d28",
+"date": "2026-12-30",
+"category": "games",
+"label": "Games & Puzzles",
+"headline": "No Toy Ball Invented the Dice-Free Board Game",
+"hook": "A popular claim credits a 19th-century toy ball with the first modern dice-free board game, but the real story starts thousands of years earlier and runs straight through India.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Radha-Krishna_chess.jpg/960px-Radha-Krishna_chess.jpg",
+"caption": null,
+"credit": "Darkness1089 at English Wikipedia, Public domain",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Radha-Krishna_chess.jpg",
+"opening": [
+"Here is a claim that circulates in trivia lists: a 19th-century toy ball was the world's first modern dice-free board game. It falls apart on inspection. A ball is not a board game, and no historian credits one with anything of the kind. Board games without dice are also far older than the 1800s. The real history is better than the myth. It is a long contest between luck and skill, and some of its most important moves happened in India."
+],
+"rest": [
+"Dice came first, or nearly",
+"India's experiment with chance",
+"What the 1800s actually invented",
+"Why the myth sticks"
+],
+"subject": "ludo (board game)"
+},
+{
+"id": "70ca84e7-9a79-4ebc-bf98-6f7a8edd2be7",
+"slug": "cut-a-mobius-strip-down-the-middle-and-it-refuses-to-split-70ca84e7",
+"date": "2026-12-30",
+"category": "mathematics",
+"label": "Mathematics",
+"headline": "Cut a Möbius Strip Down the Middle and It Refuses to Split",
+"hook": "Slice a Möbius strip lengthwise and you don't get two loops, you get one longer loop with two full twists.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/M%C3%B6bius_Strip.jpg/960px-M%C3%B6bius_Strip.jpg",
+"caption": null,
+"credit": "David Benbennick, CC BY-SA 2.0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:M%C3%B6bius_Strip.jpg",
+"opening": [
+"Take a strip of paper, give one end a half-twist, and tape the ends together. You now hold a surface with only one side and only one edge. Run a pencil down the middle and you'll trace the entire strip, \"front\" and \"back,\" before returning to your starting point, without ever lifting the pencil or crossing an edge."
+],
+"rest": [
+"Two discoverers, one year",
+"The scissors trick",
+"Useful, not just weird"
+],
+"subject": "möbius strip"
+},
+{
+"id": "e8ea1a59-deeb-430c-928b-7118ff34d878",
+"slug": "some-sand-dunes-hum-like-giant-cellos-when-their-slopes-e8ea1a59",
+"date": "2026-12-30",
+"category": "physics",
+"label": "Physics",
+"headline": "Some Sand Dunes Hum Like Giant Cellos When Their Slopes Slide",
+"hook": "A dry dune in the desert can produce a single note loud enough to hear more than 6 miles (10 km) away, and it stays on pitch for minutes.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Mojave_National_Preserve_Kelso_Dunes_%2849461666752%29.jpg/960px-Mojave_National_Preserve_Kelso_Dunes_%2849461666752%29.jpg",
+"caption": null,
+"credit": "Joshua Tree National Park, Public domain",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Mojave_National_Preserve_Kelso_Dunes_%2849461666752%29.jpg",
+"opening": [
+"Marco Polo heard it crossing the Gobi in the 13th century and blamed evil spirits. Charles Darwin recorded a similar story in Chile. The sound is real: on about 35 dunes worldwide, sand sliding down a steep face produces a low, steady drone between roughly 70 and 105 hertz. That is about the range of a cello's lowest strings, and it can reach 105 decibels, as loud as a lawn mower."
+],
+"rest": [
+"Where the note comes from",
+"How to hear one"
+],
+"subject": "singing sand"
+},
+{
+"id": "db2ed9c5-6887-4e07-8ce5-a4b5a274703f",
+"slug": "the-paths-that-walkers-draw-when-planners-get-it-wrong-db2ed9c5",
+"date": "2026-12-30",
+"category": "sociology",
+"label": "Sociology",
+"headline": "The Paths That Walkers Draw When Planners Get It Wrong",
+"hook": "Some of the best-designed walkways in the world were never designed at all: thousands of shoes cut them into the grass, and the planners simply paved what the walkers had already drawn.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Desire_Path_Example.jpg/960px-Desire_Path_Example.jpg",
+"caption": null,
+"credit": "Reed102, CC BY-SA 4.0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Desire_Path_Example.jpg",
+"opening": [
+"Every park and campus has one: a strip of bare, packed dirt slicing diagonally across a lawn, a few feet from a perfectly good sidewalk. Planners call it a desire line, or desire path. It is the route people actually want to take, worn in by the people who took it. Most institutions respond with fences and \"Keep Off the Grass\" signs. A smaller number did something stranger. They took the hint and poured concrete exactly where the dirt was.",
+"Those paved desire lines are among the most honest maps in any city. Nobody surveyed them or sketched them at a drafting table. Their shape is simply the sum of thousands of people deciding, one step at a time, how they would rather get from here to there."
+],
+"rest": [
+"A map drawn by feet",
+"The planner who hated donkeys",
+"Paving the evidence",
+"Reading the snow",
+"Who gets to draw the map"
+],
+"subject": "desire path"
+},
+{
+"id": "90171366-2d1f-48d0-85b8-0c8957d37c18",
+"slug": "ski-jumpers-fly-farther-by-turning-their-suits-into-wings-90171366",
+"date": "2026-12-30",
+"category": "sports",
+"label": "Sports & Athletics",
+"headline": "Ski Jumpers Fly Farther by Turning Their Suits Into Wings",
+"hook": "In ski jumping, a few extra centimeters of fabric can be worth several meters of distance, and that's why officials measure suits as closely as they measure hills.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Bakken2.jpg/960px-Bakken2.jpg",
+"caption": null,
+"credit": "Gislus, CC BY-SA 3.0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Bakken2.jpg",
+"opening": [
+"A ski jumper leaves the takeoff at roughly 55 miles per hour (90 km/h) and spends several seconds in the air. Over that stretch, gravity pulls them down while the air underneath pushes back. Every jumper is trying to fall as slowly as possible, and the most valuable tool for that isn't the skis. It's the suit."
+],
+"rest": [
+"A body built like a glider",
+"Rules measured in centimeters",
+"When the seams become scandal",
+"How far the wings can carry"
+],
+"subject": "ski jumping"
+},
 {
 "id": "9807fd7b-e2a2-4a80-849c-d441c6bd726f",
 "slug": "how-spanish-silver-coins-became-money-in-ming-china-9807fd7b",
