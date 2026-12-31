@@ -1458,6 +1458,15 @@
 "e8ea1a59-deeb-430c-928b-7118ff34d878",
 "db2ed9c5-6887-4e07-8ce5-a4b5a274703f",
 "90171366-2d1f-48d0-85b8-0c8957d37c18"
+],
+"2026-12-31": [
+"65c7c7d9-1a89-40c3-ae0c-25d138387ea9",
+"0e45489c-e00d-40eb-9932-58aa09b61b08",
+"3ec42eb1-e38e-48dc-96e6-cd2b2e592050",
+"fec56738-08ef-4582-a890-9ba6c362d22d",
+"26bd1e8b-7769-4b99-b70a-edf24432c626",
+"1921cfc0-acb2-4218-a33b-cdc40028f373",
+"561f9ff0-762d-4c54-900e-00f821ad1b8f"
 ]
 },
 "full_days": {
@@ -1593,9 +1602,179 @@
 "2026-11-27": "2026-12-27",
 "2026-11-28": "2026-12-28",
 "2026-11-29": "2026-12-29",
-"2026-11-30": "2026-12-30"
+"2026-11-30": "2026-12-30",
+"2026-12-01": "2026-12-31"
 },
 "facts": [
+{
+"id": "65c7c7d9-1a89-40c3-ae0c-25d138387ea9",
+"slug": "a-stone-circle-in-the-sahara-tracked-the-sun-7-000-years-ago-65c7c7d9",
+"date": "2026-12-31",
+"category": "anthropology",
+"label": "Anthropology",
+"headline": "A Stone Circle in the Sahara Tracked the Sun 7,000 Years Ago",
+"hook": "Two thousand years before Stonehenge, cattle herders in what is now Egypt's empty desert lined up stones to frame the summer solstice sunrise.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Calendar_aswan.JPG/960px-Calendar_aswan.JPG",
+"caption": null,
+"credit": "Raymbetz, CC BY-SA 3.0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Calendar_aswan.JPG",
+"opening": [
+"About 62 miles (100 km) west of Abu Simbel, in one of the driest places on Earth, lies a ring of upright stones roughly 13 feet (4 m) across. It is called Nabta Playa, and it may be the oldest known astronomical monument in the world, built around 7,000 years ago."
+],
+"rest": [
+"A Green Sahara",
+"Framing the Sun"
+],
+"subject": "nabta playa"
+},
+{
+"id": "26bd1e8b-7769-4b99-b70a-edf24432c626",
+"slug": "ancient-shells-reveal-earth-once-had-shorter-days-26bd1e8b",
+"date": "2026-12-31",
+"category": "paleontology",
+"label": "Dinosaurs & Fossils",
+"headline": "Ancient Shells Reveal Earth Once Had Shorter Days",
+"hook": "Dinosaur-era seashells were laid down in daily layers, and counting them reveals a time when a year held more than 370 days.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Pleuroceras_solare%2C_Little_Switzerland%2C_Bavaria%2C_Germany.jpg/960px-Pleuroceras_solare%2C_Little_Switzerland%2C_Bavaria%2C_Germany.jpg",
+"caption": null,
+"credit": "Llez (H. Zell)., CC BY-SA 3.0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Pleuroceras_solare%2C_Little_Switzerland%2C_Bavaria%2C_Germany.jpg",
+"opening": [
+"For more than 300 million years, the seas were full of coiled shells. Ammonites, distant cousins of today's squid and octopus, first appeared around 400 million years ago in the Devonian period. They thrived through the Mesozoic, the age of dinosaurs, and vanished with them 66 million years ago. Some were the size of a coin. One German species, Parapuzosia seppenradensis, grew a shell about 6 feet (1.8 m) across.",
+"Their fossils are so common that rock shops sell them by the bin. Yet each shell holds a quiet record. An ammonite built its home a sliver at a time, and the shell kept the rhythm of that growth."
+],
+"rest": [
+"A shell that keeps time",
+"Why the count keeps changing",
+"Reading the clock in stone"
+],
+"subject": "ammonoidea"
+},
+{
+"id": "0e45489c-e00d-40eb-9932-58aa09b61b08",
+"slug": "when-a-cart-killed-someone-england-made-the-cart-pay-0e45489c",
+"date": "2026-12-31",
+"category": "law",
+"label": "Law & Justice",
+"headline": "When a Cart Killed Someone, England Made the Cart Pay",
+"hook": "For more than 600 years, English law treated killer objects almost like culprits, seizing runaway carts, mill wheels, and eventually even steam locomotives and turning their value into charity.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Windsor_Castle_at_Sunset_-_Nov_2006.jpg/960px-Windsor_Castle_at_Sunset_-_Nov_2006.jpg",
+"caption": null,
+"credit": "Diliff, CC BY 2.5",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Windsor_Castle_at_Sunset_-_Nov_2006.jpg",
+"opening": [
+"A man falls from a hay cart and is crushed under its wheel. A child drowns after tumbling from a boat. A miller is caught in his own water wheel. In medieval England, each of these deaths triggered the same legal question: what object caused it? Whatever the answer was, whether the cart, the boat, or the wheel, it was declared a deodand and forfeited to the Crown.",
+"The word comes from the Latin deo dandum, \"to be given to God.\" In principle, the object or its cash value was handed over for pious uses, such as alms for the poor or masses for the soul of a person who had died suddenly, unconfessed and unprepared."
+],
+"rest": [
+"Putting the Object on Trial",
+"Ancient Roots, Practical Uses",
+"Then Came the Railways",
+"From Forfeiture to Compensation",
+"The Ghost in American Law"
+],
+"subject": "deodand"
+},
+{
+"id": "3ec42eb1-e38e-48dc-96e6-cd2b2e592050",
+"slug": "the-serpent-is-a-snake-shaped-bass-horn-that-sang-in-3ec42eb1",
+"date": "2026-12-31",
+"category": "music",
+"label": "Music",
+"headline": "The Serpent Is a Snake-Shaped Bass Horn That Sang in Churches for 250 Years",
+"hook": "For two and a half centuries, French choirs took their pitch from a wooden snake covered in leather, played with a brass mouthpiece and fingered like a recorder.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Manifattura_italiana%2C_Serpentone%2C_fine_sec._XVIII._Museo_Civico_di_Modena%2C_foto_P._Terzi.jpg/960px-Manifattura_italiana%2C_Serpentone%2C_fine_sec._XVIII._Museo_Civico_di_Modena%2C_foto_P._Terzi.jpg",
+"caption": null,
+"credit": "Paolo Terzi, CC BY-SA 3.0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Manifattura_italiana%2C_Serpentone%2C_fine_sec._XVIII._Museo_Civico_di_Modena%2C_foto_P._Terzi.jpg",
+"opening": [
+"The serpent looks like a joke someone carved out of a tree branch. It is a wooden tube about 8 feet (2.4 m) long, bent into three or four tight S-curves, wrapped in black leather and fitted with a cup-shaped mouthpiece. It has six finger holes and, in its original form, no keys at all. Yet this odd instrument anchored sacred music in France for roughly 250 years and later found a place in military bands and Beethoven-era orchestras."
+],
+"rest": [
+"A canon's invention",
+"Brass without the brass",
+"From the choir loft to the parade ground",
+"Replaced by its descendants",
+"The snake is back"
+],
+"subject": "serpent (instrument)"
+},
+{
+"id": "fec56738-08ef-4582-a890-9ba6c362d22d",
+"slug": "the-real-whirlpool-behind-homers-ship-swallowing-monster-fec56738",
+"date": "2026-12-31",
+"category": "ocean",
+"label": "Oceans",
+"headline": "The Real Whirlpool Behind Homer's Ship-Swallowing Monster Charybdis",
+"hook": "The monster that nearly drowned Odysseus still churns today, in a 2-mile-wide channel between mainland Italy and Sicily, where ferries cross it every hour.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Johann_Heinrich_F%C3%BCssli_054.jpg/960px-Johann_Heinrich_F%C3%BCssli_054.jpg",
+"caption": null,
+"credit": "Henry Fuseli, Public domain",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Johann_Heinrich_F%C3%BCssli_054.jpg",
+"opening": [
+"In Book 12 of the Odyssey, the sorceress Circe warns Odysseus about a narrow passage guarded by two horrors. On one side, a six-headed monster named Scylla snatches sailors from the deck. On the other, Charybdis swallows the sea three times a day and spews it back out, dragging down any ship caught in the act. Circe's advice is grim. Hug Scylla's cliff and lose six men rather than risk Charybdis and lose everyone.",
+"Ancient readers didn't treat this as pure fantasy. From at least the fifth century BCE, Greek writers placed the scene in the Strait of Messina, the channel separating the toe of Italy from Sicily. The water there really does boil, spin and reverse direction several times a day. Homer, or the oral tradition behind him, seems to have taken a sailors' nightmare and given it a mouth."
+],
+"rest": [
+"A Bottleneck Between Two Seas",
+"Water That Climbs Out of the Deep",
+"Scylla Has an Address Too",
+"How Dangerous Is It Really?",
+"Myth as a Sailing Chart"
+],
+"subject": "charybdis"
+},
+{
+"id": "1921cfc0-acb2-4218-a33b-cdc40028f373",
+"slug": "how-crystals-turned-x-rays-into-maps-of-atoms-1921cfc0",
+"date": "2026-12-31",
+"category": "physics",
+"label": "Physics",
+"headline": "How Crystals Turned X-Rays Into Maps of Atoms",
+"hook": "In 1912, a beam of invisible light passed through a crystal of copper sulfate and scattered into a pattern of spots that revealed, for the first time, how atoms are arranged inside solid matter.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Quartz_Br%C3%A9sil.jpg/960px-Quartz_Br%C3%A9sil.jpg",
+"caption": null,
+"credit": "Didier Descouens, CC BY-SA 4.0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Quartz_Br%C3%A9sil.jpg",
+"opening": [
+"When Wilhelm Röntgen discovered X-rays in 1895, nobody knew what they were. Max von Laue, a physicist in Munich, suspected they were light waves with extremely short wavelengths. If he was right, the regularly spaced atoms in a crystal might act like a grating and scatter the rays into a pattern. In 1912, his colleagues Walter Friedrich and Paul Knipping aimed X-rays at a copper sulfate crystal. The photographic plate behind it showed a neat array of dots. Laue won the 1914 Nobel Prize in Physics."
+],
+"rest": [
+"A father, a son and one equation",
+"From salt to DNA"
+],
+"subject": "x-ray crystallography"
+},
+{
+"id": "561f9ff0-762d-4c54-900e-00f821ad1b8f",
+"slug": "the-first-bicycle-had-no-pedals-and-riders-ran-sitting-down-561f9ff0",
+"date": "2026-12-31",
+"category": "technology",
+"label": "Technology",
+"headline": "The First Bicycle Had No Pedals and Riders Ran Sitting Down",
+"hook": "For nearly half a century after the bicycle was invented, nobody pedaled one: riders shoved themselves along the road with their feet.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Mount_Tambora_Volcano%2C_Sumbawa_Island%2C_Indonesia.jpg/960px-Mount_Tambora_Volcano%2C_Sumbawa_Island%2C_Indonesia.jpg",
+"caption": null,
+"credit": "This image was taken by the NASA Expedition 20 crew., Public domain",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Mount_Tambora_Volcano%2C_Sumbawa_Island%2C_Indonesia.jpg",
+"opening": [
+"In June 1817, a German civil servant named Karl Drais rolled out of Mannheim on a wooden machine with two wheels in a line, a padded seat and a steering bar. It had no pedals, no chain and no cranks. Drais sat astride it and kicked against the ground, gliding between strides. He covered about 9 miles (14 km) to a coaching inn and back in roughly an hour, faster than a brisk walk and about as fast as a horse-drawn mail coach."
+],
+"rest": [
+"A Horse That Didn't Eat",
+"A Brief Craze in London",
+"The Long Wait for Pedals",
+"Drais Gets the Last Laugh"
+],
+"subject": "velocipede"
+},
 {
 "id": "601c4a0d-92ce-4275-ac1b-4ee5980404fb",
 "slug": "the-bagpipe-tried-for-treason-at-york-601c4a0d",
@@ -6489,11 +6668,11 @@
 "label": "History",
 "headline": "Castle defenders never boiled sand, but they did heat it",
 "hook": "Sand can't boil until it's hotter than molten iron, yet the real story of what fell through a castle's murder holes is stranger and more practical than the legend.",
-"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/SubmergedEgyptianHarbour_TyreSour_Lebanon_RomanDeckert04112019.jpg/960px-SubmergedEgyptianHarbour_TyreSour_Lebanon_RomanDeckert04112019.jpg",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Murder_holes%2C_Hever.jpg/960px-Murder_holes%2C_Hever.jpg",
 "caption": null,
-"credit": "RomanDeckert, CC BY-SA 4.0",
+"credit": "Martinvl, CC BY-SA 4.0",
 "cover": true,
-"credit_url": "https://commons.wikimedia.org/wiki/File:SubmergedEgyptianHarbour_TyreSour_Lebanon_RomanDeckert04112019.jpg",
+"credit_url": "https://commons.wikimedia.org/wiki/File:Murder_holes%2C_Hever.jpg",
 "opening": [
 "Walk through the gatehouse of almost any big medieval castle, look up, and you may see them: square or round openings in the vaulted ceiling, staring down at the passage where attackers would have crowded. Tour guides call them murder holes, and the story usually told about them is vivid. Defenders poured boiling oil, boiling water or boiling sand on the men below.",
 "Part of that story holds up. Part of it is a mix-up between physics and folklore. The real history of murder holes says a lot about how sieges actually worked, which was less like a movie and more like a grim exercise in logistics."
@@ -6515,11 +6694,11 @@
 "label": "Mathematics",
 "headline": "Fold a Sheet of Paper 103 Times and Outgrow the Universe",
 "hook": "A sheet of paper as thin as a page in this magazine would, after just 103 folds, stretch farther than the entire observable universe, and the reason is a doubling trick our brains are built to underestimate.",
-"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Burj_Khalifa_%28worlds_tallest_building%29_and_the_Dubai_skyline_%2825781049892%29.jpg/960px-Burj_Khalifa_%28worlds_tallest_building%29_and_the_Dubai_skyline_%2825781049892%29.jpg",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Falzart_Nr_01_%28fcm%29.JPG/960px-Falzart_Nr_01_%28fcm%29.JPG",
 "caption": null,
-"credit": "imran shahabuddin, CC BY 2.0",
+"credit": "Frank C. Müller, Frankfurt am Main, CC BY-SA 4.0",
 "cover": true,
-"credit_url": "https://commons.wikimedia.org/wiki/File:Burj_Khalifa_%28worlds_tallest_building%29_and_the_Dubai_skyline_%2825781049892%29.jpg",
+"credit_url": "https://commons.wikimedia.org/wiki/File:Falzart_Nr_01_%28fcm%29.JPG",
 "opening": [
 "Take an ordinary sheet of printer paper, about 0.004 inches (0.1 mm) thick. Fold it in half and it is twice as thick. Fold it again and it is four times as thick. Each fold doubles the stack, and that one simple rule is enough to carry the paper past the Moon, past the Sun, beyond the galaxy, and finally past the edge of everything astronomers can see. It takes only 103 folds.",
 "You could never actually do it, for reasons we'll get to. But as a thought experiment, paper folding is one of the cleanest demonstrations of exponential growth ever devised, and it shows how badly human intuition handles repeated doubling."
