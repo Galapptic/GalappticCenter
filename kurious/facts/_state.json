@@ -1467,6 +1467,15 @@
 "26bd1e8b-7769-4b99-b70a-edf24432c626",
 "1921cfc0-acb2-4218-a33b-cdc40028f373",
 "561f9ff0-762d-4c54-900e-00f821ad1b8f"
+],
+"2027-01-01": [
+"52af39e1-c516-4efd-a6b8-5dbec4476cf9",
+"7c97f487-573c-49a3-91a6-8c5d5c717b43",
+"d2b6cbec-020b-4d46-a666-9d86fdd84a11",
+"d9b4f8dd-9c79-4ba8-b6e6-9f6a86213b2c",
+"d8f090bf-ee6f-43ad-9460-4552d40ce244",
+"53cb1bac-43c8-4ba8-b24f-c2955cf789c4",
+"319d2f76-a44c-4432-914d-9624eead7e08"
 ]
 },
 "full_days": {
@@ -1603,9 +1612,181 @@
 "2026-11-28": "2026-12-28",
 "2026-11-29": "2026-12-29",
 "2026-11-30": "2026-12-30",
-"2026-12-01": "2026-12-31"
+"2026-12-01": "2026-12-31",
+"2026-12-02": "2027-01-01"
 },
 "facts": [
+{
+"id": "d9b4f8dd-9c79-4ba8-b6e6-9f6a86213b2c",
+"slug": "the-bronte-children-wrote-whole-worlds-in-books-smaller-d9b4f8dd",
+"date": "2027-01-01",
+"category": "literature",
+"label": "Books & Literature",
+"headline": "The Brontë Children Wrote Whole Worlds in Books Smaller Than Matchboxes",
+"hook": "Before Jane Eyre and Wuthering Heights, the Brontë siblings filled dozens of books barely 2 inches tall with wars, newspapers and poems, written for an army of toy soldiers.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Bront%C3%AB_Parsonage.jpg/960px-Bront%C3%AB_Parsonage.jpg",
+"caption": null,
+"credit": "DeFacto, CC BY-SA 4.0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Bront%C3%AB_Parsonage.jpg",
+"opening": [
+"In June 1826, the Reverend Patrick Brontë came home to Haworth, a village in West Yorkshire, with a box of 12 wooden soldiers for his son Branwell. His sisters Charlotte, Emily and Anne each claimed one. The toys became the founding citizens of an imaginary kingdom, and the four children spent the next decade writing its history."
+],
+"rest": [
+"Books for Soldiers",
+"Glass Town and Gondal",
+"Apprenticeship in Miniature"
+],
+"subject": "juvenilia (brontë)"
+},
+{
+"id": "52af39e1-c516-4efd-a6b8-5dbec4476cf9",
+"slug": "the-pet-rock-was-really-a-joke-book-that-came-with-a-rock-52af39e1",
+"date": "2027-01-01",
+"category": "business",
+"label": "Business & Brands",
+"headline": "The Pet Rock Was Really a Joke Book That Came With a Rock",
+"hook": "In 1975, more than a million Americans paid $3.95 for an ordinary beach stone, and what they were really buying was the instruction manual.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Pebble_Dash_%2815366562092%29.jpg/960px-Pebble_Dash_%2815366562092%29.jpg",
+"caption": null,
+"credit": "wardyboy400, CC BY 2.0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Pebble_Dash_%2815366562092%29.jpg",
+"opening": [
+"In the fall of 1975, department stores across the United States could not keep a particular product on their shelves. It did nothing. It needed no batteries, no food and no walks. It was a smooth gray stone about the size of an egg, nestled in straw inside a cardboard carrying box with air holes punched in the sides. It cost $3.95, roughly $23 today, and by Christmas more than a million people had bought one.",
+"The Pet Rock is often remembered as proof that Americans will buy anything. That reading misses the point. Nobody was paying for the rock, which cost its creator about a penny. They were paying for a joke, and the joke lived in a small illustrated booklet tucked inside the box."
+],
+"rest": [
+"A Bar Conversation in Los Gatos",
+"The Manual Was the Product",
+"Packaging a Pebble",
+"From Gift Show to the Tonight Show",
+"Over by February",
+"What the Rock Taught Marketers"
+],
+"subject": "pet rock"
+},
+{
+"id": "7c97f487-573c-49a3-91a6-8c5d5c717b43",
+"slug": "the-soviet-ship-that-let-the-arctic-ice-carry-it-for-812-7c97f487",
+"date": "2027-01-01",
+"category": "exploration",
+"label": "Explorers & Expeditions",
+"headline": "The Soviet Ship That Let the Arctic Ice Carry It for 812 Days",
+"hook": "In 1937 a battered steamer named Sedov froze into the Arctic pack, and instead of escaping, its 15-man crew rode the ice for more than two years across the top of the world, ending up closer to the North Pole than any ship before it.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Amundsen-Fram.jpg/960px-Amundsen-Fram.jpg",
+"caption": null,
+"credit": "UnknownUnknown , Archival Photograph by Mr. Steve Nicklas, NOS, NGS, Public domain",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Amundsen-Fram.jpg",
+"opening": [
+"In October 1937 the icebreaking steamer Georgiy Sedov was caught by early winter in the Laptev Sea, north of Siberia. Two other Soviet ships, the Sadko and the Malygin, were trapped alongside her. Icebreakers eventually reached the group in 1938 and freed the other two. The Sedov had a smashed rudder and could not follow. So she stayed, locked in a floe, and drifted wherever the Arctic Ocean pushed her.",
+"She would not see open water again until January 1940. By then the Sedov had crossed the central Arctic basin from the Siberian side to the edge of Greenland and passed within about 230 miles (370 km) of the North Pole."
+],
+"rest": [
+"An Old Idea, Tested by Accident",
+"Life Aboard a Drifting Laboratory",
+"Farther North Than the Fram",
+"The River of Ice Still Runs"
+],
+"subject": "fram (ship)"
+},
+{
+"id": "d2b6cbec-020b-4d46-a666-9d86fdd84a11",
+"slug": "england-kept-trial-by-combat-on-the-books-until-1819-d2b6cbec",
+"date": "2027-01-01",
+"category": "law",
+"label": "Law & Justice",
+"headline": "England Kept Trial by Combat on the Books Until 1819",
+"hook": "In 1818, a man accused of murder walked free from an English court because he offered to fight his accuser to the death, and the judges agreed that was his legal right.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Gerichtskampf_mair.jpg/960px-Gerichtskampf_mair.jpg",
+"caption": null,
+"credit": "Jörg Breu der Jüngere (died 1547), Paulus Hector Mair (died 1579), Public domain",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Gerichtskampf_mair.jpg",
+"opening": [
+"On the morning of May 27, 1817, the body of 20-year-old Mary Ashford was pulled from a flooded pit near Erdington, a village outside Birmingham. She had spent the previous night at a dance with a bricklayer named Abraham Thornton. He was charged with her rape and murder. At the Warwick Assizes that August, a jury took only minutes to acquit him. Many witnesses placed him miles away at the likely time of her death. The public was outraged anyway.",
+"Mary's brother, William Ashford, then used a nearly forgotten legal tool called the \"appeal of murder.\" It let a victim's next of kin bring a private prosecution even after an acquittal. Double jeopardy, it turned out, did not protect against it."
+],
+"rest": [
+"A Norman Import",
+"The Gauntlet Hits the Floor",
+"Closing the Loophole"
+],
+"subject": "trial by combat"
+},
+{
+"id": "d8f090bf-ee6f-43ad-9460-4552d40ce244",
+"slug": "the-chair-you-built-yourself-is-lying-to-you-about-your-d8f090bf",
+"date": "2027-01-01",
+"category": "psychology",
+"label": "Psychology",
+"headline": "The Chair You Built Yourself Is Lying to You About Your Goals",
+"hook": "People will pay more for a wobbly box they assembled themselves than for an identical one someone else built, and the same bias quietly inflates how good your New Year's plan looks to you.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Ikea_Hubhult.jpg/960px-Ikea_Hubhult.jpg",
+"caption": null,
+"credit": "News Oresund, CC BY 2.0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Ikea_Hubhult.jpg",
+"opening": [
+"Assemble a small flat-pack chair, the kind with a bag of dowels and an Allen key, and something odd happens. The finished chair, slightly crooked and missing one washer, starts to feel more valuable than a perfect factory-built twin. Psychologists have measured this feeling, and it reaches well beyond furniture. It helps explain why the resolutions we design ourselves look so convincing on January 1 and so flimsy by February."
+],
+"rest": [
+"Labor leads to love",
+"The catch: you have to finish",
+"What this does to your resolutions"
+],
+"subject": "goal setting"
+},
+{
+"id": "53cb1bac-43c8-4ba8-b24f-c2955cf789c4",
+"slug": "ice-dance-costumes-are-built-to-make-skaters-look-weightless-53cb1bac",
+"date": "2027-01-01",
+"category": "sports",
+"label": "Sports & Athletics",
+"headline": "Ice Dance Costumes Are Built to Make Skaters Look Weightless",
+"hook": "The flutter of an ice dancer's skirt is designed to keep moving after she stops, a small piece of physics that helps sell the illusion that she never touches the ice.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Virtue%2C_Moir_-_2018_Olympics_-_Flag.jpg/960px-Virtue%2C_Moir_-_2018_Olympics_-_Flag.jpg",
+"caption": null,
+"credit": "David W. Carmichael, CC BY-SA 3.0",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Virtue%2C_Moir_-_2018_Olympics_-_Flag.jpg",
+"opening": [
+"Ice dance is the figure skating discipline without big jumps. It has no quadruple jumps and no throws. It is judged heavily on edges, unison, and the sense that two people are carried across the ice by music rather than muscle. That leaves costume designers with an unusual brief. Their clothes don't just decorate the program. They help create the impression that the skaters weigh nothing at all."
+],
+"rest": [
+"Physics Starts the Trick",
+"Fabric That Lags Behind",
+"The Invisible Parts",
+"Rules and Risks",
+"Built Like Sportswear",
+"Why It Matters to Judges"
+],
+"subject": "ice dance"
+},
+{
+"id": "319d2f76-a44c-4432-914d-9624eead7e08",
+"slug": "the-pope-who-deleted-ten-days-from-the-calendar-319d2f76",
+"date": "2027-01-01",
+"category": "technology",
+"label": "Technology",
+"headline": "The Pope Who Deleted Ten Days From the Calendar",
+"hook": "In 1582, millions of Europeans went to bed on Thursday, October 4, and woke up on Friday, October 15.",
+"image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Lavinia_Fontana_-_Portrait_of_Pope_Gregory_XIII.jpg/960px-Lavinia_Fontana_-_Portrait_of_Pope_Gregory_XIII.jpg",
+"caption": null,
+"credit": "Lavinia Fontana, Public domain",
+"cover": true,
+"credit_url": "https://commons.wikimedia.org/wiki/File:Lavinia_Fontana_-_Portrait_of_Pope_Gregory_XIII.jpg",
+"opening": [
+"The calendar on your wall is a patch job. It exists because of a papal bull called Inter gravissimas, signed by Pope Gregory XIII on February 24, 1582. With it, ten days simply vanished, and the January 1 New Year's Day we celebrate now runs on Gregory's rules."
+],
+"rest": [
+"Eleven minutes a year",
+"The fix",
+"Slow to catch on"
+],
+"subject": "gregorian calendar"
+},
 {
 "id": "65c7c7d9-1a89-40c3-ae0c-25d138387ea9",
 "slug": "a-stone-circle-in-the-sahara-tracked-the-sun-7-000-years-ago-65c7c7d9",
